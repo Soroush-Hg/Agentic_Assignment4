@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "opening Hobbs Cafe and managing the morning rush from 8:00 am to 12:00 pm (running initial espresso and grinder tests) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "serving customers at Hobbs Cafe (prepping milk and labeling pitchers) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕️",
+      "description": "walking to Hobbs Cafe (approaching Hobbs Cafe and slowing down) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:57:10"
+  }
+}

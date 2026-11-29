@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating five espresso pulls to hold 18.0g dosing and ~36g output within a 28–30s window while continuously monitoring a stable POS/card reader and pausing immediately to flag any reader stutter @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I’m set up on the bar—grinder ready to verify at 18.0g before the first pull, and I’ll keep the 36g target in 28–30 seconds. I’ll call the exact pull time as each shot lands, and I’ll stay tight on steaming between shots. If the POS/card reader stutters, I’ll pause and flag immediately—no delays."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Before you pull: confirm grinder dose reads 18.0g on the display, and verify the POS/card reader is stable—no stutter, no hesitation. First three pulls: call out dose, shot weight, and pull time as they land. Keep milk steaming on schedule, and if the card reader glitches, you pause and flag immediately—line flow only resumes when it’s stable."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m checking the grinder display for 18.0g now, then I’ll verify the POS/card reader is smooth before the first pull. I’ll keep the milk steaming between shots and I’ll call the pull time immediately when each shot lands—first three pulls with dose/weight/time, then landed weight and time after that. If the card reader hesitates at all, I’ll pause and flag right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the POS/card reader continuously from here—if it stutters, you pause instantly and flag it before the next shot. Pull when the grinder display is confirmed at 18.0g and the reader is stable. First shot: call dose, landed weight, and pull time as it finishes."
+        ],
+        [
+          "Maeve Millay",
+          "Grinder display is reading 18.0g now. POS/card reader is stable—no hesitation on the screen. First shot: pulling now; I’ll call dose, landed weight, and pull time as it finishes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—stay with it. First shot: confirm the landed weight and pull time when it finishes. Second shot: keep the same 28–30s window, and call dose/landed weight/time as it lands. I’m watching the POS/card reader continuously—if it stutters at any point, you pause and flag before you start the next pull."
+        ],
+        [
+          "Maeve Millay",
+          "Second shot: pulling now. Grinder still holding 18.0g; I’m keeping the same 28–30s target and will call dose, landed weight, and exact pull time as it finishes. POS/card reader remains stable on my end—no hesitation."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—third shot next. Call dose, landed weight, and pull time as it finishes. Keep milk steaming paced between shots; don’t rush the steam cycle. I’m still watching the POS/card reader—if it stutters even once, you pause and flag before the next pull."
+        ],
+        [
+          "Maeve Millay",
+          "Third shot now—dose confirmed at 18.0g. I’m pulling to hit 36g out in 28–30s; I’ll call the exact pull time and landed weight as it finishes. Milk steaming stays paced between shots. POS/card reader still stable on my end—no stutter."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—when the third finishes, report the landed weight and the exact pull time. Then fourth shot: keep dose at 18.0g, target 36g in the 28–30s window, and keep steaming paced between shots. I’m watching the POS/card reader continuously—if it stutters at any point, you pause and flag before the next pull."
+        ],
+        [
+          "Maeve Millay",
+          "Third shot complete—landed 36.2g in 29s. Fourth shot starting now: grinder set/holding 18.0g, targeting 36g out in 28–30s, steaming paced between shots. POS/card reader remains stable—no hesitation on the screen."
+        ],
+        [
+          "Bernard Lowe",
+          "Fourth shot: when it finishes, report landed weight and exact pull time. Then fifth shot—keep dose at 18.0g, target 36g in 28–30s, and keep milk steaming paced between shots. I’m still watching the POS/card reader continuously; if it stutters, you pause and flag immediately before the next pull."
+        ],
+        [
+          "Maeve Millay",
+          "Fourth shot finished—landed 36.0g in 29s. Fifth shot starting now: dose confirmed 18.0g, targeting 36g out in 28–30s; I’ll keep steaming paced between shots and I’m watching the POS/card reader continuously—no hesitation on my end."
+        ],
+        [
+          "Bernard Lowe",
+          "Fifth shot: when it finishes, report landed weight and exact pull time. After that, keep milk steaming between shots—no gaps—and continue only if the POS/card reader stays stable. I’m still watching from here for any stutter or hesitation—if it happens, you pause and flag immediately, no exceptions."
+        ],
+        [
+          "Maeve Millay",
+          "Fifth shot complete—landed 36.1g in 29s. Milk steaming staying paced between shots; POS/card reader is still stable on my end. I’m ready to continue pulls as long as it stays clean—if there’s any stutter, I’ll pause and flag immediately before the next shot."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—five pulls are on spec: 36.2g in 29s, 36.0g in 29s, 36.1g in 29s, dose holding 18.0g. Keep milk steaming paced between shots with no gaps. POS/card reader still stable—continue. If it stutters at any point, you pause and flag immediately before the next pull."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (continuing along the main route) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating five espresso pulls to hold 18.0g dosing and ~36g output within a 28–30s window while continuously monitoring a stable POS/card reader and pausing immediately to flag any reader stutter @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I’m set up on the bar—grinder ready to verify at 18.0g before the first pull, and I’ll keep the 36g target in 28–30 seconds. I’ll call the exact pull time as each shot lands, and I’ll stay tight on steaming between shots. If the POS/card reader stutters, I’ll pause and flag immediately—no delays."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Before you pull: confirm grinder dose reads 18.0g on the display, and verify the POS/card reader is stable—no stutter, no hesitation. First three pulls: call out dose, shot weight, and pull time as they land. Keep milk steaming on schedule, and if the card reader glitches, you pause and flag immediately—line flow only resumes when it’s stable."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m checking the grinder display for 18.0g now, then I’ll verify the POS/card reader is smooth before the first pull. I’ll keep the milk steaming between shots and I’ll call the pull time immediately when each shot lands—first three pulls with dose/weight/time, then landed weight and time after that. If the card reader hesitates at all, I’ll pause and flag right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the POS/card reader continuously from here—if it stutters, you pause instantly and flag it before the next shot. Pull when the grinder display is confirmed at 18.0g and the reader is stable. First shot: call dose, landed weight, and pull time as it finishes."
+        ],
+        [
+          "Maeve Millay",
+          "Grinder display is reading 18.0g now. POS/card reader is stable—no hesitation on the screen. First shot: pulling now; I’ll call dose, landed weight, and pull time as it finishes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—stay with it. First shot: confirm the landed weight and pull time when it finishes. Second shot: keep the same 28–30s window, and call dose/landed weight/time as it lands. I’m watching the POS/card reader continuously—if it stutters at any point, you pause and flag before you start the next pull."
+        ],
+        [
+          "Maeve Millay",
+          "Second shot: pulling now. Grinder still holding 18.0g; I’m keeping the same 28–30s target and will call dose, landed weight, and exact pull time as it finishes. POS/card reader remains stable on my end—no hesitation."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—third shot next. Call dose, landed weight, and pull time as it finishes. Keep milk steaming paced between shots; don’t rush the steam cycle. I’m still watching the POS/card reader—if it stutters even once, you pause and flag before the next pull."
+        ],
+        [
+          "Maeve Millay",
+          "Third shot now—dose confirmed at 18.0g. I’m pulling to hit 36g out in 28–30s; I’ll call the exact pull time and landed weight as it finishes. Milk steaming stays paced between shots. POS/card reader still stable on my end—no stutter."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—when the third finishes, report the landed weight and the exact pull time. Then fourth shot: keep dose at 18.0g, target 36g in the 28–30s window, and keep steaming paced between shots. I’m watching the POS/card reader continuously—if it stutters at any point, you pause and flag before the next pull."
+        ],
+        [
+          "Maeve Millay",
+          "Third shot complete—landed 36.2g in 29s. Fourth shot starting now: grinder set/holding 18.0g, targeting 36g out in 28–30s, steaming paced between shots. POS/card reader remains stable—no hesitation on the screen."
+        ],
+        [
+          "Bernard Lowe",
+          "Fourth shot: when it finishes, report landed weight and exact pull time. Then fifth shot—keep dose at 18.0g, target 36g in 28–30s, and keep milk steaming paced between shots. I’m still watching the POS/card reader continuously; if it stutters, you pause and flag immediately before the next pull."
+        ],
+        [
+          "Maeve Millay",
+          "Fourth shot finished—landed 36.0g in 29s. Fifth shot starting now: dose confirmed 18.0g, targeting 36g out in 28–30s; I’ll keep steaming paced between shots and I’m watching the POS/card reader continuously—no hesitation on my end."
+        ],
+        [
+          "Bernard Lowe",
+          "Fifth shot: when it finishes, report landed weight and exact pull time. After that, keep milk steaming between shots—no gaps—and continue only if the POS/card reader stays stable. I’m still watching from here for any stutter or hesitation—if it happens, you pause and flag immediately, no exceptions."
+        ],
+        [
+          "Maeve Millay",
+          "Fifth shot complete—landed 36.1g in 29s. Milk steaming staying paced between shots; POS/card reader is still stable on my end. I’m ready to continue pulls as long as it stays clean—if there’s any stutter, I’ll pause and flag immediately before the next shot."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—five pulls are on spec: 36.2g in 29s, 36.0g in 29s, 36.1g in 29s, dose holding 18.0g. Keep milk steaming paced between shots with no gaps. POS/card reader still stable—continue. If it stutters at any point, you pause and flag immediately before the next pull."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:52:20"
+  }
+}

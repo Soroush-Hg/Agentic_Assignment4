@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. You’re walking in already flustered—great start. Listen up: we open at 8:00 sharp, so you’re on register and prep. Check the grinder settings before the first rush, confirm milk and cups are stocked behind the counter, and don’t improvise with orders—if it’s not on the board, you ask. Is that clear, or do you need it repeated?"
+        ],
+        [
+          "Maeve Millay",
+          "Clear, Bernard. I’ll get there a little early, check the grinder settings, and confirm milk and cups are stocked behind the counter before the rush. I won’t improvise—if it’s not on the board, I’ll ask first."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And when you check the grinder, don’t just glance—verify the dial and run a quick test shot. If anything’s off, you fix it before customers arrive, not while they’re standing there waiting. I’ll be at the counter at 7:55—be ready."
+        ],
+        [
+          "Maeve Millay",
+          "Got it—verify the dial, run a quick test shot, and fix anything before customers arrive. I’ll be ready by 7:55, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. And don’t wait for me to notice—if you see a problem with the grinder, milk temp, or cup stack, you flag it immediately. I don’t want surprises at 8:00. When you’re done, report to me at the counter—7:58."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll flag anything immediately—grinder dial, milk temp, or cup stack—and I’ll report to you at the counter at 7:58. I won’t wait for you to notice."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now move—don’t dawdle. And Maeve? When you run that test shot, log what you changed, even if it’s “nothing.” I don’t care about excuses at 8:03; I care that the line stays moving."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard—test shot, verify the dial, fix anything before 8:00, and I’ll log what I changed (even “nothing”). I’ll be at the counter at 7:58 and I won’t wait for you to notice."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. When you’re done, don’t disappear—stand where I can see you and be ready to take the first tickets. If the line backs up because you’re “waiting for instructions,” that’s on you. Now go."
+        ],
+        [
+          "Maeve Millay",
+          "On it, Bernard. I’m heading in now—grinder dial check and a quick test shot before 8:00, milk and cups confirmed, and I’ll be at the counter at 7:58 ready for the first tickets. I’ll log what I change, even if it’s nothing."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And Maeve—one more thing. If the test shot is even slightly off, you don’t “hope it’ll settle.” You correct it, log it, and you’re back on standby. I want the first minute of service clean, not improvised."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll correct it immediately if the test shot is even slightly off, log what I changed, and get back to standby—no hoping it settles. I’m heading in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t come back with “it seemed fine.” Either it’s dialed in and logged, or it isn’t. When you’re at the counter, say it plainly: grinder dial verified, test shot logged, milk and cups confirmed. Then take the first tickets—no hesitation."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Plainly: grinder dial verified, test shot logged, milk and cups confirmed—then I’m taking the first tickets. I’m heading to the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And when you’re at the counter, don’t talk—work. First ticket comes in, you’re already moving. If Dolores is behind, you don’t wait for me to notice; you adjust your pace and keep the line moving. Now get in there and do it right."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting in now—first ticket, I’m already moving. If Dolores is behind, I’ll adjust my pace to keep the line moving, and I won’t wait for you to notice. I’ll report plainly at the counter: grinder dial verified, test shot logged, milk and cups confirmed—then I take the first tickets."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "🍳🧳",
+      "description": "having breakfast and getting ready (checking essentials for work) @ the Ville:Dorm for Oak Hill College:kitchen:toaster",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. You’re walking in already flustered—great start. Listen up: we open at 8:00 sharp, so you’re on register and prep. Check the grinder settings before the first rush, confirm milk and cups are stocked behind the counter, and don’t improvise with orders—if it’s not on the board, you ask. Is that clear, or do you need it repeated?"
+        ],
+        [
+          "Maeve Millay",
+          "Clear, Bernard. I’ll get there a little early, check the grinder settings, and confirm milk and cups are stocked behind the counter before the rush. I won’t improvise—if it’s not on the board, I’ll ask first."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And when you check the grinder, don’t just glance—verify the dial and run a quick test shot. If anything’s off, you fix it before customers arrive, not while they’re standing there waiting. I’ll be at the counter at 7:55—be ready."
+        ],
+        [
+          "Maeve Millay",
+          "Got it—verify the dial, run a quick test shot, and fix anything before customers arrive. I’ll be ready by 7:55, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. And don’t wait for me to notice—if you see a problem with the grinder, milk temp, or cup stack, you flag it immediately. I don’t want surprises at 8:00. When you’re done, report to me at the counter—7:58."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll flag anything immediately—grinder dial, milk temp, or cup stack—and I’ll report to you at the counter at 7:58. I won’t wait for you to notice."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now move—don’t dawdle. And Maeve? When you run that test shot, log what you changed, even if it’s “nothing.” I don’t care about excuses at 8:03; I care that the line stays moving."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard—test shot, verify the dial, fix anything before 8:00, and I’ll log what I changed (even “nothing”). I’ll be at the counter at 7:58 and I won’t wait for you to notice."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. When you’re done, don’t disappear—stand where I can see you and be ready to take the first tickets. If the line backs up because you’re “waiting for instructions,” that’s on you. Now go."
+        ],
+        [
+          "Maeve Millay",
+          "On it, Bernard. I’m heading in now—grinder dial check and a quick test shot before 8:00, milk and cups confirmed, and I’ll be at the counter at 7:58 ready for the first tickets. I’ll log what I change, even if it’s nothing."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And Maeve—one more thing. If the test shot is even slightly off, you don’t “hope it’ll settle.” You correct it, log it, and you’re back on standby. I want the first minute of service clean, not improvised."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll correct it immediately if the test shot is even slightly off, log what I changed, and get back to standby—no hoping it settles. I’m heading in now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t come back with “it seemed fine.” Either it’s dialed in and logged, or it isn’t. When you’re at the counter, say it plainly: grinder dial verified, test shot logged, milk and cups confirmed. Then take the first tickets—no hesitation."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Plainly: grinder dial verified, test shot logged, milk and cups confirmed—then I’m taking the first tickets. I’m heading to the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And when you’re at the counter, don’t talk—work. First ticket comes in, you’re already moving. If Dolores is behind, you don’t wait for me to notice; you adjust your pace and keep the line moving. Now get in there and do it right."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m getting in now—first ticket, I’m already moving. If Dolores is behind, I’ll adjust my pace to keep the line moving, and I won’t wait for you to notice. I’ll report plainly at the counter: grinder dial verified, test shot logged, milk and cups confirmed—then I take the first tickets."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:53:50"
+  }
+}

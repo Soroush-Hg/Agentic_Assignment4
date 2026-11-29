@@ -1,0 +1,434 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 11:02:00",
+  "curr_tile": [
+    81,
+    19
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "unforgiving, harsh, critical, condescending",
+  "learned": "Bernard Lowe is the manager of the cafe.",
+  "currently": "Bernard is heading to the cafe to open up for the day.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 45,
+  "importance_ele_n": 21,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe and prepare to open at 7:00am",
+    "open Hobbs Cafe and manage operations from 8:00am to 4:00pm",
+    "monitor baristas and handle customer issues from 8:00am to 4:00pm",
+    "take a short break and review daily tasks from 12:00pm to 1:00pm",
+    "close Hobbs Cafe at 4:00pm",
+    "walk home at 4:00pm",
+    "have dinner at 8:00pm",
+    "wind down at home from 9:00pm to 10:00pm",
+    "get ready for bed and go to sleep at 11:00pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "completing the morning routine and getting ready to head out (washing up)",
+      10
+    ],
+    [
+      "completing the morning routine and getting ready to head out (brushing teeth)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (preparing breakfast)",
+      10
+    ],
+    [
+      "completing the morning routine and getting ready to head out (eating breakfast)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (showering)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (getting dressed)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (checking weather and route)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (gathering essentials for work)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (locking up home)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (heading out toward the cafe)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and preparing to open (walking toward Hobbs Cafe)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and preparing to open (checking opening checklist)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and preparing to open (unlocking the cafe entrance)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and preparing to open (turning on lights and signage)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and preparing to open (preheating equipment and starting brewing stations)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and preparing to open (restocking essentials and setting up display items)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and preparing to open (reviewing cleanliness and prep areas)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and preparing to open (confirming POS and payment systems are ready)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (unlocking the door)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (turning on lights and equipment)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (checking coffee grinder settings)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (starting brewing setup)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (verifying POS system and card reader)",
+      4
+    ],
+    [
+      "coordinating a tight espresso workflow—verifying grinder/POS, calling out dose/shot targets and pull times for the first three pulls, keeping milk steaming on schedule, and pausing/flagging immediately if the card reader stutters while maintaining line flow",
+      9
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (verifying POS system and card reader)",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (checking inventory levels)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (prepping pastries and display items)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (reviewing opening checklist)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (conducting opening walkthrough with baristas)",
+      10
+    ],
+    [
+      "coordinating a tight espresso workflow—confirming grinder dose (18g), targeting 36g in 28–30 seconds with timed pull calls, maintaining milk steaming between shots, and pausing/flagging immediately if the POS card reader stutters",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and managing operations (monitoring first hour service flow)",
+      10
+    ],
+    [
+      "managing operations and monitoring the baristas (checking opening checklist)",
+      1
+    ],
+    [
+      "coordinating a tight espresso workflow—confirming 18.0g dosing, targeting 36g output in 28–30 seconds across five pulls, calling out dose/shot/pull times, keeping milk steaming between shots, and continuously monitoring the POS/card reader to pause and flag any stutter immediately",
+      7
+    ],
+    [
+      "managing operations and monitoring the baristas (checking opening checklist)",
+      4
+    ],
+    [
+      "managing operations and monitoring the baristas (verifying POS system readiness)",
+      5
+    ],
+    [
+      "managing operations and monitoring the baristas (inspecting espresso machine temperature and pressure)",
+      5
+    ],
+    [
+      "managing operations and monitoring the baristas (confirming grinder calibration and stock levels)",
+      1
+    ],
+    [
+      "coordinating five espresso pulls to hold 18.0g dosing and ~36g output within a 28–30s window while continuously monitoring a stable POS/card reader and pausing immediately to flag any reader stutter",
+      10
+    ],
+    [
+      "managing operations and monitoring the baristas (reviewing barista assignments and shift responsibilities)",
+      4
+    ],
+    [
+      "managing operations and monitoring the baristas (monitoring baristas during drink preparation)",
+      5
+    ],
+    [
+      "managing operations and monitoring the baristas (correcting workflow and station organization)",
+      5
+    ],
+    [
+      "managing operations and monitoring the baristas (handling minor customer requests at the counter)",
+      5
+    ],
+    [
+      "managing operations and monitoring the baristas (conducting end-of-hour review with baristas)",
+      1
+    ],
+    [
+      "handling customer issues and keeping service running smoothly (scanning the queue and service status)",
+      5
+    ],
+    [
+      "handling customer issues and keeping service running smoothly (checking POS updates and order progress)",
+      5
+    ],
+    [
+      "handling customer issues and keeping service running smoothly (triaging customer complaints and requests)",
+      5
+    ],
+    [
+      "handling customer issues and keeping service running smoothly (addressing front-of-house issues with customers)",
+      10
+    ],
+    [
+      "handling customer issues and keeping service running smoothly (coordinating with baristas on remakes and special requests)",
+      10
+    ],
+    [
+      "handling customer issues and keeping service running smoothly (resolving payment and refund problems)",
+      5
+    ],
+    [
+      "handling customer issues and keeping service running smoothly (monitoring drink and food timing to prevent delays)",
+      5
+    ],
+    [
+      "handling customer issues and keeping service running smoothly (updating the team on priorities and next steps)",
+      3
+    ],
+    [
+      "taking a short break and reviewing daily tasks (stepping away from the floor)",
+      5
+    ],
+    [
+      "taking a short break and reviewing daily tasks (taking a short break and hydrating)",
+      10
+    ],
+    [
+      "taking a short break and reviewing daily tasks (checking the cafe status board)",
+      5
+    ],
+    [
+      "taking a short break and reviewing daily tasks (reviewing open issues from the morning)",
+      10
+    ],
+    [
+      "taking a short break and reviewing daily tasks (prioritizing tasks for the afternoon)",
+      10
+    ],
+    [
+      "taking a short break and reviewing daily tasks (confirming staffing and barista assignments)",
+      10
+    ],
+    [
+      "taking a short break and reviewing daily tasks (planning customer service focus for the next hour)",
+      5
+    ],
+    [
+      "taking a short break and reviewing daily tasks (preparing to return to the floor)",
+      5
+    ],
+    [
+      "returning to the floor and monitoring the baristas",
+      60
+    ],
+    [
+      "handling customer issues and keeping standards tight",
+      60
+    ],
+    [
+      "managing operations and checking supplies and prep",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and wrapping up the day’s operations",
+      60
+    ],
+    [
+      "walking home from Hobbs Cafe",
+      60
+    ],
+    [
+      "settling in at home and getting ready for dinner",
+      60
+    ],
+    [
+      "having dinner around 8pm",
+      60
+    ],
+    [
+      "having dinner and finishing the meal",
+      60
+    ],
+    [
+      "winding down at home with a quiet reset",
+      60
+    ],
+    [
+      "winding down at home and preparing for sleep",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "completing the morning routine and getting ready to head out",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe and preparing to open",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and managing operations",
+      60
+    ],
+    [
+      "managing operations and monitoring the baristas",
+      60
+    ],
+    [
+      "handling customer issues and keeping service running smoothly",
+      60
+    ],
+    [
+      "taking a short break and reviewing daily tasks",
+      60
+    ],
+    [
+      "returning to the floor and monitoring the baristas",
+      60
+    ],
+    [
+      "handling customer issues and keeping standards tight",
+      60
+    ],
+    [
+      "managing operations and checking supplies and prep",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and wrapping up the day’s operations",
+      60
+    ],
+    [
+      "walking home from Hobbs Cafe",
+      60
+    ],
+    [
+      "settling in at home and getting ready for dinner",
+      60
+    ],
+    [
+      "having dinner around 8pm",
+      60
+    ],
+    [
+      "having dinner and finishing the meal",
+      60
+    ],
+    [
+      "winding down at home with a quiet reset",
+      60
+    ],
+    [
+      "winding down at home and preparing for sleep",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+  "act_start_time": "February 13, 2023, 11:02:00",
+  "act_duration": 5,
+  "act_description": "managing operations and monitoring the baristas (correcting workflow and station organization)",
+  "act_pronunciatio": "🧑‍🍳",
+  "act_event": [
+    "Bernard Lowe",
+    "monitoring",
+    "baristas (correcting workflow and station organization)"
+  ],
+  "act_obj_description": "being monitored and organized",
+  "act_obj_pronunciatio": "🗂️",
+  "act_obj_event": [
+    "behind the cafe counter",
+    "is",
+    "being monitored and organized"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Maeve Millay": 1
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": null
+}

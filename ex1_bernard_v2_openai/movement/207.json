@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        14
+      ],
+      "pronunciato": "☀️🍳",
+      "description": "waking up and completing the morning routine (eating breakfast) @ the Ville:Bernard Lowe's apartment:main room:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating early-morning shift plans and reassuring each other about staying calm while commuting to Hobbs, with Bernard handling register duties @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You’re up early—everything okay? I’m heading out to Hobbs soon; see you at the shift."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yeah—everything’s okay. Just trying to get a head start so I’m not flustered later. Have a good shift, and see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll try to keep my head on straight too—Bernard’s got me on register today. See you at Hobbs, and good luck not getting flustered."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks—yeah, I’ll do my best. If Bernard throws anything weird at you, just call it out and we’ll sort it after. See you at Hobbs!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I will—thanks. And hey, if you feel yourself getting flustered, just take a breath and stick to the plan. We’ll both be fine. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Alright—deal. I’m gonna finish up breakfast and get my stuff together, then I’ll head out. See you at Hobbs!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’m gonna head out right after I’m done here—try not to let Bernard catch you off guard either. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Good call—thanks. I’ll keep it simple and just follow the steps. I’ll see you at Hobbs, Dolores. Have a smooth shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll be there a little early so we’re both set. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "I appreciate it—seriously. I’ll be there a little before my shift, so if either of you needs anything, I’ll have it sorted. See you at Hobbs, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thanks, Maeve. I’ll see you at Hobbs. I’m gonna head out once I’m packed; have a smooth walk over."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—thanks, Dolores. I’ll finish up here and head out soon. Drive/commute safe, and see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll see you at Hobbs—have a smooth shift too."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating early-morning shift plans and reassuring each other about staying calm while commuting to Hobbs, with Bernard handling register duties @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You’re up early—everything okay? I’m heading out to Hobbs soon; see you at the shift."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yeah—everything’s okay. Just trying to get a head start so I’m not flustered later. Have a good shift, and see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll try to keep my head on straight too—Bernard’s got me on register today. See you at Hobbs, and good luck not getting flustered."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks—yeah, I’ll do my best. If Bernard throws anything weird at you, just call it out and we’ll sort it after. See you at Hobbs!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I will—thanks. And hey, if you feel yourself getting flustered, just take a breath and stick to the plan. We’ll both be fine. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Alright—deal. I’m gonna finish up breakfast and get my stuff together, then I’ll head out. See you at Hobbs!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’m gonna head out right after I’m done here—try not to let Bernard catch you off guard either. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Good call—thanks. I’ll keep it simple and just follow the steps. I’ll see you at Hobbs, Dolores. Have a smooth shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll be there a little early so we’re both set. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "I appreciate it—seriously. I’ll be there a little before my shift, so if either of you needs anything, I’ll have it sorted. See you at Hobbs, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thanks, Maeve. I’ll see you at Hobbs. I’m gonna head out once I’m packed; have a smooth walk over."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—thanks, Dolores. I’ll finish up here and head out soon. Drive/commute safe, and see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll see you at Hobbs—have a smooth shift too."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:33:30"
+  }
+}
