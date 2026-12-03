@@ -12,3 +12,5 @@ repository. The specific run name needs to be changed in the file path in the si
 an output dir needs to be specified as well. 
 simulations.zip contains ex 1,2,3 compressed. 
 
+the planning old and new planning prompts are included in the ex4_plans folder
+
