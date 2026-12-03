@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. You’re here—good. Front door’s unlocked; now we run the sequence. Warm the machine first, then do the grinder stability verification with a real pass/fail and re-check if anything’s even slightly off. After that, stock and label the pastry case clearly—labels readable from the front. Stage the portafilters and the first two cup sizes. Then, and only then, at 8:00—once—call exactly: “machine stable, grinder dialed, pastry case ready.” No guessing, no “looks good.” Report when each step is complete."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Machine warm-up starts now. I’ll do the grinder stability verification with a clear pass/fail, re-check if anything’s off, then I’ll stock and label the pastry case so it’s readable from the front, and stage the portafilters and the first two cup sizes. I’ll report each step complete, and I’ll call “machine stable, grinder dialed, pastry case ready” exactly once at 8:00—no guessing."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t narrate—execute. When the grinder stability check is done, tell me the pass/fail result and the exact dial adjustment you made, then immediately do the re-check. After that, I want a final visual: pastry case labels readable from the front—yes or no. Start now."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. Grinder stability verification starts now—dose check for pass/fail, then I’ll report the exact dial adjustment and immediately run the re-check. After that, I’ll confirm: pastry case labels readable from the front—yes or no."
+        ],
+        [
+          "Bernard Lowe",
+          "Pass/fail first. I don’t want the method—just the result and the exact dial change. Then re-check, and only after that answer me: labels readable from the front—yes or no."
+        ],
+        [
+          "Maeve Millay",
+          "Pass/fail: PASS. Dial adjustment: moved the grinder setting up by 1 increment from the starting calibration mark. Re-check complete—PASS again. Labels readable from the front: yes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Portafilters and the first two cup sizes staged—confirm: yes or no. Then stand by. At 8:00, and only then, you call exactly once: “machine stable, grinder dialed, pastry case ready.” If anything changes before then, you tell me immediately—no waiting."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard—portafilters and the first two cup sizes are staged: confirmed yes. Standing by on headset; I’ll report immediately if anything changes before 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Stay on headset—no chatter. I’m watching the clock: when it hits 8:00, you call the readiness phrase once, exactly as required, and you don’t stall. If the machine temp or grind behavior drifts at all, you stop and tell me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Headset on, Bernard. Machine temp is stable; grind behavior holding—no drift. I’m standing by to call exactly once at 8:00: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. First tickets at 8:00—when you say the phrase, I want first pulls started immediately off the staged portafilters and those first two cup sizes. If you hear anything that suggests drift, you stop and tell me before anyone touches a pull. Stand by."
+        ],
+        [
+          "Maeve Millay",
+          "First pulls will start immediately off the staged portafilter and the first two cup sizes at 8:00, Bernard. If I hear or see any drift, I’ll stop and report it before anyone touches a pull. Standing by."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t touch anything else until 8:00. When the phrase goes out, start first pulls immediately—no pauses, no “one second.” If you hear any drift, you stop the line and tell me before the next ticket."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I won’t touch anything else until 8:00. Headset stays on—waiting for your go; first pulls start immediately the moment the phrase goes out. If I see any drift or temp/grind change, I’ll stop and report before the next ticket."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve—stand by. Clock’s at 7:59. When it hits 8:00, you say the phrase once, exactly, and first pulls start immediately off the staged portafilter and the first two cup sizes. No pauses. If you hear any drift, stop and report before the next ticket."
+        ],
+        [
+          "Maeve Millay",
+          "7:59 on headset. Standing by—phrase ready for 8:00 once, then immediate first pulls off the staged portafilters and the first two cup sizes. If I see any drift or temp/grind change, I stop and report before the next ticket."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe and arriving (leaving the dorm and starting the walk) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. You’re here—good. Front door’s unlocked; now we run the sequence. Warm the machine first, then do the grinder stability verification with a real pass/fail and re-check if anything’s even slightly off. After that, stock and label the pastry case clearly—labels readable from the front. Stage the portafilters and the first two cup sizes. Then, and only then, at 8:00—once—call exactly: “machine stable, grinder dialed, pastry case ready.” No guessing, no “looks good.” Report when each step is complete."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Machine warm-up starts now. I’ll do the grinder stability verification with a clear pass/fail, re-check if anything’s off, then I’ll stock and label the pastry case so it’s readable from the front, and stage the portafilters and the first two cup sizes. I’ll report each step complete, and I’ll call “machine stable, grinder dialed, pastry case ready” exactly once at 8:00—no guessing."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t narrate—execute. When the grinder stability check is done, tell me the pass/fail result and the exact dial adjustment you made, then immediately do the re-check. After that, I want a final visual: pastry case labels readable from the front—yes or no. Start now."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. Grinder stability verification starts now—dose check for pass/fail, then I’ll report the exact dial adjustment and immediately run the re-check. After that, I’ll confirm: pastry case labels readable from the front—yes or no."
+        ],
+        [
+          "Bernard Lowe",
+          "Pass/fail first. I don’t want the method—just the result and the exact dial change. Then re-check, and only after that answer me: labels readable from the front—yes or no."
+        ],
+        [
+          "Maeve Millay",
+          "Pass/fail: PASS. Dial adjustment: moved the grinder setting up by 1 increment from the starting calibration mark. Re-check complete—PASS again. Labels readable from the front: yes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Portafilters and the first two cup sizes staged—confirm: yes or no. Then stand by. At 8:00, and only then, you call exactly once: “machine stable, grinder dialed, pastry case ready.” If anything changes before then, you tell me immediately—no waiting."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard—portafilters and the first two cup sizes are staged: confirmed yes. Standing by on headset; I’ll report immediately if anything changes before 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Stay on headset—no chatter. I’m watching the clock: when it hits 8:00, you call the readiness phrase once, exactly as required, and you don’t stall. If the machine temp or grind behavior drifts at all, you stop and tell me immediately."
+        ],
+        [
+          "Maeve Millay",
+          "Headset on, Bernard. Machine temp is stable; grind behavior holding—no drift. I’m standing by to call exactly once at 8:00: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. First tickets at 8:00—when you say the phrase, I want first pulls started immediately off the staged portafilters and those first two cup sizes. If you hear anything that suggests drift, you stop and tell me before anyone touches a pull. Stand by."
+        ],
+        [
+          "Maeve Millay",
+          "First pulls will start immediately off the staged portafilter and the first two cup sizes at 8:00, Bernard. If I hear or see any drift, I’ll stop and report it before anyone touches a pull. Standing by."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t touch anything else until 8:00. When the phrase goes out, start first pulls immediately—no pauses, no “one second.” If you hear any drift, you stop the line and tell me before the next ticket."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I won’t touch anything else until 8:00. Headset stays on—waiting for your go; first pulls start immediately the moment the phrase goes out. If I see any drift or temp/grind change, I’ll stop and report before the next ticket."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve—stand by. Clock’s at 7:59. When it hits 8:00, you say the phrase once, exactly, and first pulls start immediately off the staged portafilter and the first two cup sizes. No pauses. If you hear any drift, stop and report before the next ticket."
+        ],
+        [
+          "Maeve Millay",
+          "7:59 on headset. Standing by—phrase ready for 8:00 once, then immediate first pulls off the staged portafilters and the first two cup sizes. If I see any drift or temp/grind change, I stop and report before the next ticket."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:40:30"
+  }
+}

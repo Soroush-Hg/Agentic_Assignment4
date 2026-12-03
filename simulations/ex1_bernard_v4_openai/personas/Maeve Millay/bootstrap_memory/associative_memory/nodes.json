@@ -1,0 +1,2588 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Maeve Millay",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:00am, walk to Hobbs Cafe at 7:00am, arrive and prep for work at 8:00am, work at Hobbs Cafe from 8:00am to 4:00pm, walk through Johnson Park from 4:00pm to 6:00pm, have dinner at the dorm at 8:00pm, spend time in her room from 6:00pm to 10:00pm, go to bed at 11:00pm.",
+    "original_description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:00am, walk to Hobbs Cafe at 7:00am, arrive and prep for work at 8:00am, work at Hobbs Cafe from 8:00am to 4:00pm, walk through Johnson Park from 4:00pm to 6:00pm, have dinner at the dorm at 8:00pm, spend time in her room from 6:00pm to 10:00pm, go to bed at 11:00pm.",
+    "embedding_key": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:00am, walk to Hobbs Cafe at 7:00am, arrive and prep for work at 8:00am, work at Hobbs Cafe from 8:00am to 4:00pm, walk through Johnson Park from 4:00pm to 6:00pm, have dinner at the dorm at 8:00pm, spend time in her room from 6:00pm to 10:00pm, go to bed at 11:00pm.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:03:50",
+    "expiration": "2023-03-15 07:03:50",
+    "subject": "Dolores",
+    "predicate": "reminded",
+    "object": "something",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to grab something before her shift and to take care until then.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to grab something before her shift and to take care until then.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to grab something before her shift and to take care until then.",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "dolores",
+      "reminded",
+      "something"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:04:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Maeve Millay is waking up and completing her morning routine (waking up)",
+    "original_description": "Maeve Millay is waking up and completing her morning routine (waking up)",
+    "embedding_key": "Maeve Millay is waking up and completing her morning routine (waking up)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:04:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Dolores Abernathy is getting up and completing her morning routine (waking up)",
+    "original_description": "Dolores Abernathy is getting up and completing her morning routine (waking up)",
+    "embedding_key": "Dolores Abernathy is getting up and completing her morning routine (waking up)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:18:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "washing",
+    "object": "face",
+    "description": "Maeve Millay is waking up and completing her morning routine (washing face)",
+    "original_description": "Maeve Millay is waking up and completing her morning routine (washing face)",
+    "embedding_key": "Maeve Millay is waking up and completing her morning routine (washing face)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "face"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:33:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine (getting dressed)",
+    "description": "Maeve Millay is waking up and completing her morning routine (getting dressed)",
+    "original_description": "Maeve Millay is waking up and completing her morning routine (getting dressed)",
+    "embedding_key": "Maeve Millay is waking up and completing her morning routine (getting dressed)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "morning routine (getting dressed)"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:34:00",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet",
+    "predicate": "being used for",
+    "object": "dressing",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is being used for dressing",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is being used for dressing",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:closet is being used for dressing",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "closet",
+      "dressing"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:43:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "making",
+    "object": "breakfast",
+    "description": "Maeve Millay is waking up and completing her morning routine (making breakfast)",
+    "original_description": "Maeve Millay is waking up and completing her morning routine (making breakfast)",
+    "embedding_key": "Maeve Millay is waking up and completing her morning routine (making breakfast)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:43:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "vacant",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "poignancy": 8,
+    "valence": -2,
+    "keywords": [
+      "bed",
+      "vacant"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:53:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Maeve Millay is waking up and completing her morning routine (eating breakfast and preparing to leave)",
+    "original_description": "Maeve Millay is waking up and completing her morning routine (eating breakfast and preparing to leave)",
+    "embedding_key": "Maeve Millay is waking up and completing her morning routine (eating breakfast and preparing to leave)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:59:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+    "original_description": "coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+    "embedding_key": "coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+    "poignancy": 1,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Morning, Maeve. You’re up early—did you already eat? I’m heading out for Hobbs Cafe now; I’ll see you at the cafe after your shift. Don’t forget to grab something before you go in."
+      ],
+      [
+        "Maeve Millay",
+        "Morning, Dolores—yeah, I already ate. Thanks for the reminder; I’ll grab something before I go in. Drive safe, and I’ll see you at Hobbs Cafe after my shift."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks—same to you. See you after your shift. I’ll be there around eight; Bernard’s probably already setting up."
+      ],
+      [
+        "Maeve Millay",
+        "Perfect—thanks, Dolores. I’ll swing by the shop and grab something quick before I head over. See you around eight at Hobbs Cafe—have a good shift getting set up!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Great—thanks, Maeve. I’ll see you around eight at Hobbs Cafe. Try not to overdo it before your shift—catch you after!"
+      ]
+    ]
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Maeve Millay is sleeping",
+    "original_description": "Maeve Millay is sleeping",
+    "embedding_key": "Maeve Millay is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:59:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+    "original_description": "Maeve Millay is coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+    "embedding_key": "Maeve Millay is coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_19"
+    ]
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+    "original_description": "Dolores Abernathy is coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+    "embedding_key": "Dolores Abernathy is coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:00:50",
+    "expiration": "2023-03-15 08:00:50",
+    "subject": "Maeve Millay",
+    "predicate": "remember to grab",
+    "object": "something",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to grab something before her shift, then meet Dolores Abernathy around eight at Hobbs Cafe after her shift.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to grab something before her shift, then meet Dolores Abernathy around eight at Hobbs Cafe after her shift.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to grab something before her shift, then meet Dolores Abernathy around eight at Hobbs Cafe after her shift.",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "remember to grab",
+      "something"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:00:50",
+    "expiration": "2023-03-15 08:00:50",
+    "subject": "Maeve Millay",
+    "predicate": "was reminded to grab",
+    "object": "something",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to grab something before heading into her shift.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to grab something before heading into her shift.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to grab something before heading into her shift.",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "was reminded to grab",
+      "something"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:01:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "leaving for",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is getting up and completing her morning routine (leaving for Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is getting up and completing her morning routine (leaving for Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is getting up and completing her morning routine (leaving for Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:04:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (checking the route to Hobbs Cafe)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (checking the route to Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (checking the route to Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is having breakfast and getting ready to leave (finishing breakfast)",
+    "original_description": "Dolores Abernathy is having breakfast and getting ready to leave (finishing breakfast)",
+    "embedding_key": "Dolores Abernathy is having breakfast and getting ready to leave (finishing breakfast)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:common room:common room table",
+    "predicate": "is cleared after",
+    "object": "breakfast",
+    "description": "the Ville:Dorm for Oak Hill College:common room:common room table is cleared after breakfast",
+    "original_description": "the Ville:Dorm for Oak Hill College:common room:common room table is cleared after breakfast",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:common room:common room table is cleared after breakfast",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "common room table",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:07:00",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:common room:common room table",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "common room table",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:common room:common room table",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "common room table",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "occupied",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "bed",
+      "occupied"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "is",
+    "object": "unused",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "unused"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:35:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "prepared for opening",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is prepared for opening",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is prepared for opening",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is prepared for opening",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "prepared for opening"
+    ],
+    "filling": null
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:35:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (walking to Hobbs Cafe)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (walking to Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (walking to Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:35:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+    "original_description": "coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+    "embedding_key": "coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Morning, Bernard. I’m on my way in now—what do you want me to handle first when I get behind the counter?"
+      ],
+      [
+        "Bernard Lowe",
+        "When you get in: start the machine warm-up, check the grinder settings, and make sure the pastry case is stocked and labeled. Then be ready to run the first tickets—no wandering around, Maeve. Is that clear?"
+      ],
+      [
+        "Maeve Millay",
+        "Crystal. Machine warm-up, grinder settings, pastry case stocked and labeled—and I’ll be at the counter ready for the first tickets. I’ll check in as soon as I’m behind the register."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And don’t “check in” later—report when you’re set: machine stable, grinder dialed, and pastry case ready. If the first ticket comes and you’re still fiddling, we’re going to have a problem."
+      ],
+      [
+        "Maeve Millay",
+        "Understood. I’ll get in, get the machine warm and stable, confirm the grinder settings, and make sure the pastry case is stocked and labeled—then I’ll report right away before the first tickets start."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. I’m almost there—when you’re set, don’t wait for me to notice. Call it out immediately: “machine stable, grinder dialed, pastry case ready.” Then stand by for the first rush. If anything’s off, fix it before it becomes my problem."
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Bernard. I’ll call out exactly: “machine stable, grinder dialed, pastry case ready” as soon as I’m set—and I won’t wait for you. I’m stepping in now; I’ll be ready for the first tickets."
+      ],
+      [
+        "Bernard Lowe",
+        "Fine. I’m walking in now—don’t make me ask twice. When you’re ready, say it, and keep your hands on the work. If the first ticket hits and the machine isn’t stable, that’s on you."
+      ],
+      [
+        "Maeve Millay",
+        "I’m almost at the counter, Bernard. I’ll start the warm-up, dial the grinder, and confirm the pastry case is stocked and labeled—then I’ll call out immediately: “machine stable, grinder dialed, pastry case ready.”"
+      ],
+      [
+        "Bernard Lowe",
+        "Good. I’m at the back—start it, don’t stall. And when you call it out, make sure it’s actually stable, not just “close enough.”"
+      ],
+      [
+        "Maeve Millay",
+        "On it, Bernard. I’m starting the warm-up now—machine first, then grinder dial, then I’ll confirm the pastry case is stocked and labeled. As soon as it’s truly stable, I’ll call out: “machine stable, grinder dialed, pastry case ready.”"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve—good. Don’t narrate it to me like I’m a child. Just get it done, verify it’s stable, and call it out the moment you’re actually ready. If the grinder’s even slightly off, you fix it before the first ticket—understood?"
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I’m not going to narrate—warm-up first, then grinder dial, then I’ll verify the pastry case is stocked and labeled. As soon as it’s truly stable, I’ll call: “machine stable, grinder dialed, pastry case ready.”"
+      ],
+      [
+        "Bernard Lowe",
+        "Good. I’m unlocking and getting the register up—when you’re ready, call it out once. Not “almost,” not “I think.” Once. Then stand by for the first tickets."
+      ],
+      [
+        "Maeve Millay",
+        "Alright—register’s up. I’m starting the machine warm-up now, then I’ll verify the grinder settings and the pastry case labels. Once it’s truly stable, I’ll call it out one time and stand by for the first tickets."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don’t get cute—when you say it’s stable, I want it verified, not guessed. Once you’re ready, call it out and then keep your hands on the counter. First tickets hit at eight; we’re not improvising."
+      ]
+    ]
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:35:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+    "original_description": "Maeve Millay is coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+    "embedding_key": "Maeve Millay is coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+    "poignancy": 6,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_33"
+    ]
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:35:30",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+    "original_description": "Bernard Lowe is coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+    "embedding_key": "Bernard Lowe is coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:42:50",
+    "expiration": "2023-03-15 08:42:50",
+    "subject": "Maeve Millay",
+    "predicate": "calling out",
+    "object": "machine stable, grinder dialed, pastry case ready",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to start the machine warm-up, verify and dial the grinder settings, ensure the pastry case is stocked and labeled, and then call out exactly “machine stable, grinder dialed, pastry case ready” once only when truly verified before the first tickets hit at eight.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to start the machine warm-up, verify and dial the grinder settings, ensure the pastry case is stocked and labeled, and then call out exactly “machine stable, grinder dialed, pastry case ready” once only when truly verified before the first tickets hit at eight.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to start the machine warm-up, verify and dial the grinder settings, ensure the pastry case is stocked and labeled, and then call out exactly “machine stable, grinder dialed, pastry case ready” once only when truly verified before the first tickets hit at eight.",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "calling out",
+      "machine stable, grinder dialed, pastry case ready"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:42:50",
+    "expiration": "2023-03-15 08:42:50",
+    "subject": "Bernard",
+    "predicate": "demanded her to call out",
+    "object": "the exact status phrase only once",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Bernard demanded her to call out the exact status phrase only once, but only after the machine was truly stable and the grinder settings were verified.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Bernard demanded her to call out the exact status phrase only once, but only after the machine was truly stable and the grinder settings were verified.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Bernard demanded her to call out the exact status phrase only once, but only after the machine was truly stable and the grinder settings were verified.",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "bernard",
+      "demanded her to call out",
+      "the exact status phrase only once"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:43:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (passing nearby landmarks while maintaining pace)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (passing nearby landmarks while maintaining pace)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (passing nearby landmarks while maintaining pace)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:43:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating is available",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Maeve Millay is waking up and completing her morning routine (waking up)",
+    "original_description": "Maeve Millay is waking up and completing her morning routine (waking up)",
+    "embedding_key": "Maeve Millay is waking up and completing her morning routine (waking up)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:43:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating is",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "preparing",
+    "object": "preparing for opening",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is preparing for opening",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is preparing for opening",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is preparing for opening",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "behind the cafe counter",
+      "preparing for opening"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to and arriving to prepare for opening (turning on lights and equipment)",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (turning on lights and equipment)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (turning on lights and equipment)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (turning on lights and equipment)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cooking area",
+    "predicate": "have",
+    "object": "lights and equipment powered on",
+    "description": "the Ville:Hobbs Cafe:cafe:cooking area is lights and equipment powered on",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cooking area is lights and equipment powered on",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cooking area is lights and equipment powered on",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "cooking area",
+      "lights and equipment powered on"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:58:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (inspecting counters and prep stations)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (inspecting counters and prep stations)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (inspecting counters and prep stations)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:58:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+    "original_description": "coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+    "embedding_key": "coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+    "poignancy": 2,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Morning, Bernard. I’m here—what do you want me to start with? I can warm up the machine, verify and dial the grinder, and get the pastry case stocked and labeled before the first tickets hit."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don’t waste time. Warm the machine now, then verify the grinder settings—dial it and confirm stability. Stock and label the pastry case immediately after. Once you’ve verified everything, you will call out exactly: “machine stable, grinder dialed, pastry case ready” once—right before the first tickets at eight. If you stall or guess, you’ll be the one fixing it."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. I’ll start the machine warm-up now, then I’ll verify and dial the grinder, stock and label the pastry case, and I’ll call out “machine stable, grinder dialed, pastry case ready” exactly once right before eight—no guessing."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And listen—when you verify, you don’t “think” or “hope” it’s stable. You check it, you confirm it, then you say the phrase exactly once. I want the first tickets handled clean at eight, not delayed because you’re still fiddling."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I’ve got it—machine warm-up first, then I’ll dial and verify the grinder settings, stock and label the pastry case, and once everything checks out, I’ll call out exactly “machine stable, grinder dialed, pastry case ready” one time right before eight."
+      ],
+      [
+        "Bernard Lowe",
+        "Fine. When you’re done, don’t hover—get your station ready and be on headset. I’m opening at eight; if the phrase isn’t called only once, exactly as ordered, I’ll assume you didn’t verify and we’ll reset. Now move."
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Bernard. I’m starting the machine warm-up now, then I’ll dial and verify the grinder, stock and label the pastry case, and I’ll be on headset—no hovering. I’ll call the phrase exactly once right before eight, only after everything checks out."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Start the warm-up—then you verify, dial, and stock without drama. I’ll be checking the setup; if anything’s off, you fix it before eight. Keep your eyes on the clock and don’t say the phrase until you’re absolutely sure."
+      ],
+      [
+        "Maeve Millay",
+        "Okay, Bernard—warm-up starts now. I’ll verify the grinder dial and stability, then stock and label the pastry case, and I’ll call out exactly once—“machine stable, grinder dialed, pastry case ready”—right before the first tickets at eight. I won’t hover; I’ll be on headset and ready."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. While you do that, I’m checking the counter and the pastry case placement—so when you’re done, we don’t waste a second. If the grinder dial isn’t dead-on, don’t “almost” it—fix it before you even think about calling anything out."
+      ],
+      [
+        "Maeve Millay",
+        "Machine warm-up is running now. I’m dialing the grinder and will verify stability before I touch the pastry case—then I’ll stock, label, and call the phrase exactly once right before eight."
+      ],
+      [
+        "Bernard Lowe",
+        "Good—keep it moving. Once the grinder’s verified, you stock and label fast, then get on headset. I don’t want a single second of silence when the first tickets start at eight—phrase once, exactly, and we’re rolling."
+      ],
+      [
+        "Maeve Millay",
+        "Machine warm-up is stable and running through—grinder dialed and I’m verifying the settings now. After I confirm stability, I’ll stock and label the pastry case immediately, then I’ll call out “machine stable, grinder dialed, pastry case ready” exactly once right before eight."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. I’m watching the clock. When you confirm stability, dial it—no “close enough”—then stock and label. After that, you call the phrase exactly once: “machine stable, grinder dialed, pastry case ready.” Not a second early, not a second late. Now finish."
+      ],
+      [
+        "Maeve Millay",
+        "Bernard—grinder dial verified and stability confirmed. Pastry case is stocked and labels are set. I’m going to call it exactly once right before eight: “machine stable, grinder dialed, pastry case ready.”"
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don’t repeat it. Get on headset and be ready for the first tickets at eight—if anything drifts, you fix it immediately, not after the fact. I’m opening and I expect clean service from the first pull."
+      ]
+    ]
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:58:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+    "original_description": "Maeve Millay is coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+    "embedding_key": "Maeve Millay is coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_46"
+    ]
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:58:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+    "original_description": "Bernard Lowe is coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+    "embedding_key": "Bernard Lowe is coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to and arriving",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and arriving (finishing breakfast and packing belongings)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and arriving (finishing breakfast and packing belongings)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and arriving (finishing breakfast and packing belongings)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "occupied",
+    "object": "occupied",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bed",
+      "occupied"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:05:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "vacant",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is vacant",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "cafe customer seating",
+      "vacant"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:07:50",
+    "expiration": "2023-03-15 09:07:50",
+    "subject": "Maeve Millay",
+    "predicate": "warming up",
+    "object": "machine",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to warm up the machine first, verify and dial the grinder for confirmed stability, then immediately stock and label the pastry case, and call out exactly once the phrase “machine stable, grinder dialed, pastry case ready” right before the first tickets at eight while staying on headset and not repeating the phrase.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to warm up the machine first, verify and dial the grinder for confirmed stability, then immediately stock and label the pastry case, and call out exactly once the phrase “machine stable, grinder dialed, pastry case ready” right before the first tickets at eight while staying on headset and not repeating the phrase.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to warm up the machine first, verify and dial the grinder for confirmed stability, then immediately stock and label the pastry case, and call out exactly once the phrase “machine stable, grinder dialed, pastry case ready” right before the first tickets at eight while staying on headset and not repeating the phrase.",
+    "poignancy": 4,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "warming up",
+      "machine"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:07:50",
+    "expiration": "2023-03-15 09:07:50",
+    "subject": "Maeve Millay",
+    "predicate": "verify",
+    "object": "stability and dial the grinder precisely",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Bernard demanded she verify stability and dial the grinder precisely before calling the exact phrase once right before eight.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Bernard demanded she verify stability and dial the grinder precisely before calling the exact phrase once right before eight.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Bernard demanded she verify stability and dial the grinder precisely before calling the exact phrase once right before eight.",
+    "poignancy": 3,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "verify",
+      "stability and dial the grinder precisely"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:08:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (approaching the cafe and slowing down)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (approaching the cafe and slowing down)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (approaching the cafe and slowing down)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:08:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to and arriving to prepare for opening (inspecting counters and prep stations)",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (inspecting counters and prep stations)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (inspecting counters and prep stations)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (inspecting counters and prep stations)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:08:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is directing a hurried pre-opening routine—stocking and clearly labeling the pastry case first, then verifying and adjusting the espresso setup (portafilters, cups, and grinder stability) with immediate re-checks and an explicit report to avoid vague “looks good” excuses before opening at eight",
+    "original_description": "Dolores Abernathy is directing a hurried pre-opening routine—stocking and clearly labeling the pastry case first, then verifying and adjusting the espresso setup (portafilters, cups, and grinder stability) with immediate re-checks and an explicit report to avoid vague “looks good” excuses before opening at eight",
+    "embedding_key": "Dolores Abernathy is directing a hurried pre-opening routine—stocking and clearly labeling the pastry case first, then verifying and adjusting the espresso setup (portafilters, cups, and grinder stability) with immediate re-checks and an explicit report to avoid vague “looks good” excuses before opening at eight",
+    "poignancy": 4,
+    "valence": -3,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:08:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is directing a hurried pre-opening routine—stocking and clearly labeling the pastry case first, then verifying and adjusting the espresso setup (portafilters, cups, and grinder stability) with immediate re-checks and an explicit report to avoid vague “looks good” excuses before opening at eight",
+    "original_description": "Bernard Lowe is directing a hurried pre-opening routine—stocking and clearly labeling the pastry case first, then verifying and adjusting the espresso setup (portafilters, cups, and grinder stability) with immediate re-checks and an explicit report to avoid vague “looks good” excuses before opening at eight",
+    "embedding_key": "Bernard Lowe is directing a hurried pre-opening routine—stocking and clearly labeling the pastry case first, then verifying and adjusting the espresso setup (portafilters, cups, and grinder stability) with immediate re-checks and an explicit report to avoid vague “looks good” excuses before opening at eight",
+    "poignancy": 4,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "internalizes",
+    "object": "no vague assurances standard",
+    "description": "Maeve learns that being reliable at work means doing verification steps precisely and speaking up only when conditions are truly met—she internalizes a “no vague assurances” standard to prevent mistakes before service starts.",
+    "original_description": "Maeve learns that being reliable at work means doing verification steps precisely and speaking up only when conditions are truly met—she internalizes a “no vague assurances” standard to prevent mistakes before service starts.",
+    "embedding_key": "Maeve learns that being reliable at work means doing verification steps precisely and speaking up only when conditions are truly met—she internalizes a “no vague assurances” standard to prevent mistakes before service starts.",
+    "poignancy": 8,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "internalizes",
+      "no vague assurances standard"
+    ],
+    "filling": [
+      "node_56",
+      "node_47",
+      "node_36",
+      "node_37",
+      "node_35",
+      "node_51",
+      "node_48",
+      "node_55"
+    ]
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "focuses on",
+    "object": "the status phrase once, right before opening",
+    "description": "She becomes more self-conscious under scrutiny and high-stakes moments, so she focuses on exact wording and timing (calling the status phrase once, right before opening) as a way to manage anxiety and avoid being judged for errors or repetition.",
+    "original_description": "She becomes more self-conscious under scrutiny and high-stakes moments, so she focuses on exact wording and timing (calling the status phrase once, right before opening) as a way to manage anxiety and avoid being judged for errors or repetition.",
+    "embedding_key": "She becomes more self-conscious under scrutiny and high-stakes moments, so she focuses on exact wording and timing (calling the status phrase once, right before opening) as a way to manage anxiety and avoid being judged for errors or repetition.",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "focuses on",
+      "the status phrase once, right before opening"
+    ],
+    "filling": [
+      "node_52",
+      "node_47",
+      "node_36",
+      "node_37",
+      "node_35",
+      "node_51",
+      "node_48"
+    ]
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "relies on",
+    "object": "clear roles and reminders from Bernard and Dolores",
+    "description": "Maeve’s relationships at Hobbs Cafe feel structured around coordination and task-oriented trust—she relies on clear roles and reminders from Bernard and Dolores, and she keeps interaction purpose-driven to keep things running smoothly.",
+    "original_description": "Maeve’s relationships at Hobbs Cafe feel structured around coordination and task-oriented trust—she relies on clear roles and reminders from Bernard and Dolores, and she keeps interaction purpose-driven to keep things running smoothly.",
+    "embedding_key": "Maeve’s relationships at Hobbs Cafe feel structured around coordination and task-oriented trust—she relies on clear roles and reminders from Bernard and Dolores, and she keeps interaction purpose-driven to keep things running smoothly.",
+    "poignancy": 5,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "relies on",
+      "clear roles and reminders from bernard and dolores"
+    ],
+    "filling": [
+      "node_9",
+      "node_22",
+      "node_21",
+      "node_23",
+      "node_20",
+      "node_7",
+      "node_10",
+      "node_49"
+    ]
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:01:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+    "original_description": "exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+    "embedding_key": "exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Morning, Maeve. You’re up early—everything okay? I’m heading to breakfast and then to Hobbs Cafe for my shift. See you there, yeah?"
+      ],
+      [
+        "Maeve Millay",
+        "Morning, Dolores. Yeah—everything’s fine. I’m just finishing up my routine before breakfast. See you at Hobbs Cafe; have a good shift."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks—glad it’s nothing. I’ll be there around eight. Try not to overdo it before your shift, okay? See you soon."
+      ],
+      [
+        "Maeve Millay",
+        "I won’t—promise. And hey, you too. Drive yourself easy until your shift starts, okay? See you at Hobbs."
+      ],
+      [
+        "Dolores Abernathy",
+        "Alright—thanks. I’ll see you at Hobbs. I’m going to head to breakfast now; don’t forget to grab something before your shift."
+      ],
+      [
+        "Maeve Millay",
+        "I will—thanks, Dolores. I’ll grab something on my way, promise. Have a good breakfast and I’ll see you at Hobbs."
+      ],
+      [
+        "Dolores Abernathy",
+        "Perfect—see you there. I’m going to get moving before I’m late. Take care, Maeve."
+      ],
+      [
+        "Maeve Millay",
+        "You too, Dolores—safe trip. I’ll see you at Hobbs. Thanks again."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—thanks, Maeve. I’ll see you at Hobbs Cafe. Take care."
+      ]
+    ]
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "concludes",
+    "object": "preparation is a shared responsibility across the team",
+    "description": "She concludes that preparation is a shared responsibility across the team (machine warm-up, grinder dialing, pastry case stocking/labeling), and that good outcomes come from everyone completing their part in the right order rather than improvising.",
+    "original_description": "She concludes that preparation is a shared responsibility across the team (machine warm-up, grinder dialing, pastry case stocking/labeling), and that good outcomes come from everyone completing their part in the right order rather than improvising.",
+    "embedding_key": "She concludes that preparation is a shared responsibility across the team (machine warm-up, grinder dialing, pastry case stocking/labeling), and that good outcomes come from everyone completing their part in the right order rather than improvising.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "concludes",
+      "preparation is a shared responsibility across the team"
+    ],
+    "filling": [
+      "node_56",
+      "node_47",
+      "node_35",
+      "node_34",
+      "node_41",
+      "node_55",
+      "node_48",
+      "node_45"
+    ]
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "treats her day as",
+    "object": "a planned sequence (wake, breakfast, walk, work, post-work park, dinner, bed)",
+    "description": "Her worldview reinforces routine and predictability: she treats her day as a planned sequence (wake, breakfast, walk, work, post-work park, dinner, bed), suggesting she feels steadier when her life follows a consistent schedule.",
+    "original_description": "Her worldview reinforces routine and predictability: she treats her day as a planned sequence (wake, breakfast, walk, work, post-work park, dinner, bed), suggesting she feels steadier when her life follows a consistent schedule.",
+    "embedding_key": "Her worldview reinforces routine and predictability: she treats her day as a planned sequence (wake, breakfast, walk, work, post-work park, dinner, bed), suggesting she feels steadier when her life follows a consistent schedule.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "treats her day as",
+      "a planned sequence (wake, breakfast, walk, work, post-work park, dinner, bed)"
+    ],
+    "filling": [
+      "node_16",
+      "node_25",
+      "node_53",
+      "node_18",
+      "node_1",
+      "node_38",
+      "node_49"
+    ]
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "is most confident when I follow",
+    "object": "a precise, checkable routine",
+    "description": "I’m most confident when I follow a precise, checkable routine—especially under pressure—because it prevents vague mistakes and makes me feel “ready” before anyone judges the results.",
+    "original_description": "I’m most confident when I follow a precise, checkable routine—especially under pressure—because it prevents vague mistakes and makes me feel “ready” before anyone judges the results.",
+    "embedding_key": "I’m most confident when I follow a precise, checkable routine—especially under pressure—because it prevents vague mistakes and makes me feel “ready” before anyone judges the results.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "is most confident when i follow",
+      "a precise, checkable routine"
+    ],
+    "filling": [
+      "node_47",
+      "node_51",
+      "node_36",
+      "node_56",
+      "node_52"
+    ]
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "believe",
+    "object": "verification (not intuition)",
+    "description": "High-stakes expectations from my boss don’t just add stress; they shape my standards for accountability, making me believe that verification (not intuition) is the responsible way to work.",
+    "original_description": "High-stakes expectations from my boss don’t just add stress; they shape my standards for accountability, making me believe that verification (not intuition) is the responsible way to work.",
+    "embedding_key": "High-stakes expectations from my boss don’t just add stress; they shape my standards for accountability, making me believe that verification (not intuition) is the responsible way to work.",
+    "poignancy": 6,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "believe",
+      "verification (not intuition)"
+    ],
+    "filling": [
+      "node_35",
+      "node_56",
+      "node_52",
+      "node_48",
+      "node_37"
+    ]
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "supporting",
+    "object": "practical needs (like grabbing food) and coordinate timing",
+    "description": "My relationships at work function like a support network: colleagues remind me of practical needs (like grabbing food) and coordinate timing, which helps me feel less flustered and more connected despite the busy environment.",
+    "original_description": "My relationships at work function like a support network: colleagues remind me of practical needs (like grabbing food) and coordinate timing, which helps me feel less flustered and more connected despite the busy environment.",
+    "embedding_key": "My relationships at work function like a support network: colleagues remind me of practical needs (like grabbing food) and coordinate timing, which helps me feel less flustered and more connected despite the busy environment.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "supporting",
+      "practical needs (like grabbing food) and coordinate timing"
+    ],
+    "filling": [
+      "node_21",
+      "node_49",
+      "node_23",
+      "node_22",
+      "node_10"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "internalize",
+    "object": "exactness",
+    "description": "I tend to internalize “exactness” as a form of safety—memorizing and calling out the status phrase once only—because repetition or imprecision could expose me or cause problems.",
+    "original_description": "I tend to internalize “exactness” as a form of safety—memorizing and calling out the status phrase once only—because repetition or imprecision could expose me or cause problems.",
+    "embedding_key": "I tend to internalize “exactness” as a form of safety—memorizing and calling out the status phrase once only—because repetition or imprecision could expose me or cause problems.",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "internalize",
+      "exactness"
+    ],
+    "filling": [
+      "node_47",
+      "node_51",
+      "node_36",
+      "node_48",
+      "node_37"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "need",
+    "object": "recovery space",
+    "description": "My worldview mixes structure with decompression: I rely on a disciplined daily plan (work, then park, then quiet time) to stay steady after demanding shifts, suggesting I need recovery space to cope with scrutiny.",
+    "original_description": "My worldview mixes structure with decompression: I rely on a disciplined daily plan (work, then park, then quiet time) to stay steady after demanding shifts, suggesting I need recovery space to cope with scrutiny.",
+    "embedding_key": "My worldview mixes structure with decompression: I rely on a disciplined daily plan (work, then park, then quiet time) to stay steady after demanding shifts, suggesting I need recovery space to cope with scrutiny.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "need",
+      "recovery space"
+    ],
+    "filling": [
+      "node_1",
+      "node_53",
+      "node_9",
+      "node_38",
+      "node_20"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "feels",
+    "object": "None",
+    "description": "Maeve may feel that scrutiny is intense and that she must be careful with timing and phrasing (e.g., calling the exact status phrase only once), which can make her more anxious but also more disciplined.",
+    "original_description": "Maeve may feel that scrutiny is intense and that she must be careful with timing and phrasing (e.g., calling the exact status phrase only once), which can make her more anxious but also more disciplined.",
+    "embedding_key": "Maeve may feel that scrutiny is intense and that she must be careful with timing and phrasing (e.g., calling the exact status phrase only once), which can make her more anxious but also more disciplined.",
+    "poignancy": 6,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "feels",
+      "none"
+    ],
+    "filling": [
+      "node_35",
+      "node_48",
+      "node_36",
+      "node_52",
+      "node_37"
+    ]
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "values",
+    "object": "relationships with colleagues",
+    "description": "Maeve probably values her relationships with colleagues as practical and supportive—Dolores and Bernard coordinate clearly, and friendly check-ins coexist with task-oriented accountability.",
+    "original_description": "Maeve probably values her relationships with colleagues as practical and supportive—Dolores and Bernard coordinate clearly, and friendly check-ins coexist with task-oriented accountability.",
+    "embedding_key": "Maeve probably values her relationships with colleagues as practical and supportive—Dolores and Bernard coordinate clearly, and friendly check-ins coexist with task-oriented accountability.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "values",
+      "relationships with colleagues"
+    ],
+    "filling": [
+      "node_7",
+      "node_21",
+      "node_45",
+      "node_8",
+      "node_20"
+    ]
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "expects the day to run on",
+    "object": "a tight schedule (wake, breakfast, walk, prep, work, park, dinner)",
+    "description": "Maeve seems to internalize a planning mindset: she expects the day to run on a tight schedule (wake, breakfast, walk, prep, work, park, dinner), so she feels safer when she can pre-commit to the sequence.",
+    "original_description": "Maeve seems to internalize a planning mindset: she expects the day to run on a tight schedule (wake, breakfast, walk, prep, work, park, dinner), so she feels safer when she can pre-commit to the sequence.",
+    "embedding_key": "Maeve seems to internalize a planning mindset: she expects the day to run on a tight schedule (wake, breakfast, walk, prep, work, park, dinner), so she feels safer when she can pre-commit to the sequence.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "expects the day to run on",
+      "a tight schedule (wake, breakfast, walk, prep, work, park, dinner)"
+    ],
+    "filling": [
+      "node_9",
+      "node_22",
+      "node_1",
+      "node_18",
+      "node_38"
+    ]
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:01:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+    "original_description": "Maeve Millay is exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+    "embedding_key": "Maeve Millay is exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_6"
+    ]
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "believes",
+    "object": "stress",
+    "description": "Maeve likely believes that she can manage stress by controlling what she can (pre-opening preparation and exact calls) and then decompressing afterward through routine—walking in Johnson Park and spending evening time in her room.",
+    "original_description": "Maeve likely believes that she can manage stress by controlling what she can (pre-opening preparation and exact calls) and then decompressing afterward through routine—walking in Johnson Park and spending evening time in her room.",
+    "embedding_key": "Maeve likely believes that she can manage stress by controlling what she can (pre-opening preparation and exact calls) and then decompressing afterward through routine—walking in Johnson Park and spending evening time in her room.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "believes",
+      "stress"
+    ],
+    "filling": [
+      "node_1",
+      "node_51",
+      "node_20",
+      "node_14",
+      "node_17"
+    ]
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:08:20",
+    "expiration": "2023-03-15 09:08:20",
+    "subject": "Maeve Millay",
+    "predicate": "concludes",
+    "object": "being competent means following precise, verifiable steps rather than relying on vague reassurance—especially under pressure at opening time",
+    "description": "Maeve likely concludes that being competent means following precise, verifiable steps rather than relying on vague reassurance—especially under pressure at opening time.",
+    "original_description": "Maeve likely concludes that being competent means following precise, verifiable steps rather than relying on vague reassurance—especially under pressure at opening time.",
+    "embedding_key": "Maeve likely concludes that being competent means following precise, verifiable steps rather than relying on vague reassurance—especially under pressure at opening time.",
+    "poignancy": 6,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "concludes",
+      "being competent means following precise, verifiable steps rather than relying on vague reassurance—especially under pressure at opening time"
+    ],
+    "filling": [
+      "node_55",
+      "node_35",
+      "node_56",
+      "node_48",
+      "node_36"
+    ]
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:08:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:10:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating is",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:17:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "arriving and prepping for work",
+    "object": "Hobbs Cafe (entering the cafe)",
+    "description": "Maeve Millay is arriving and prepping for work at Hobbs Cafe (entering the cafe)",
+    "original_description": "Maeve Millay is arriving and prepping for work at Hobbs Cafe (entering the cafe)",
+    "embedding_key": "Maeve Millay is arriving and prepping for work at Hobbs Cafe (entering the cafe)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe (entering the cafe)"
+    ],
+    "filling": null
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:18:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (inspecting counters and prep stations)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (inspecting counters and prep stations)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and arriving to prepare for opening (inspecting counters and prep stations)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_76": {
+    "node_count": 76,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:18:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+    "original_description": "Bernard Lowe is coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+    "embedding_key": "Bernard Lowe is coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+    "poignancy": 4,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_77": {
+    "node_count": 77,
+    "type_count": 4,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:18:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+    "original_description": "coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+    "embedding_key": "coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Morning, Bernard. I’m here—Dolores is finishing up her breakfast and I’ll start the machine warm-up and then verify and dial the grinder. I’ve also got the pastry case stocked and labeled ready for your check."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don’t “start” anything you can’t finish. Warm the machine to operating temp, then do the real grinder stability verification—no eyeballing. After you’ve checked portafilters and cups are staged correctly, you call out exactly once, right before the first tickets at eight: “machine stable, grinder dialed, pastry case ready.” If anything’s off, fix it immediately and report what you changed."
+      ],
+      [
+        "Maeve Millay",
+        "Got it. I’ll warm the machine to operating temp, then verify grinder stability properly—no eyeballing—stage portafilters and cups, and I’ll fix anything off immediately and report the change. I’ll stay on headset and call out exactly once right before the first tickets at eight: machine stable, grinder dialed, pastry case ready."
+      ],
+      [
+        "Bernard Lowe",
+        "Stop. Sequence: pastry case labels stay visible, then machine warm-up, then grinder stability verification, then portafilters and cups staged—then you call once at eight. I’m not hearing “looks good.” When you’re done, report the exact checks you performed and what you adjusted, if anything."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I’ll keep the pastry case labels visible, then warm the machine to operating temp, then do the grinder stability verification—no eyeballing—then stage portafilters and cups, and only after that I’ll call once at eight: “machine stable, grinder dialed, pastry case ready.”\n\nWhen I’m done, I’ll report the exact checks I performed and any adjustments I made, if any."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Start now—pastry case labels stay visible the whole time. I want a real grinder stability check result, not a promise. Once you’re done with the staging and the verification, call me on headset and report exactly what you checked and any adjustment you made—then, and only then, the one-time phrase right before the first tickets at eight."
+      ],
+      [
+        "Maeve Millay",
+        "Starting now. Pastry case labels stay visible. Machine warm-up to operating temp, then grinder stability verification without eyeballing, then I’ll stage portafilters and cups. When I’m done with those checks, I’ll report exactly what I verified and any adjustments, then I’ll call the one-time phrase right before the first tickets at eight."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. While you warm up, confirm the grinder calibration marks are at the intended starting point—don’t touch the dial until you’ve run the stability verification. And when you report, include: dose check method, stability result (pass/fail), any adjustment made, and the re-check outcome. No vague summaries."
+      ],
+      [
+        "Maeve Millay",
+        "Copy, Bernard. Grinder calibration marks confirmed at the intended starting point—won’t touch the dial until after the stability verification. I’ll run the stability check, then stage portafilters and cups, and when I report I’ll include: dose check method, stability result (pass/fail), any adjustment made, and the re-check outcome. Then I’ll call you on headset for the one-time phrase right before the first tickets at eight."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. While you’re doing the stability verification, don’t narrate—just execute. When you’re finished, report in this order, word-for-word: dose check method; stability result pass/fail; any adjustment made; re-check outcome. Then wait for my confirmation before you say the one-time phrase at eight."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I’m executing the grinder stability verification now—no narration. After I’m finished, I’ll report in order: dose check method; stability result pass/fail; any adjustment made; re-check outcome—then wait for your confirmation before the one-time phrase at eight."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. I’m watching the timing—no drift. When you finish the stability verification, you report in exactly this order: dose check method; stability result pass/fail; any adjustment made; re-check outcome. Then wait for my confirmation before you say the one-time phrase at eight."
+      ],
+      [
+        "Maeve Millay",
+        "Stability verification complete. Dose check method: single-dose weigh-and-tamp, then grind output consistency check. Stability result: pass. Any adjustment made: none. Re-check outcome: pass again. Waiting for your confirmation before the one-time phrase at eight."
+      ],
+      [
+        "Bernard Lowe",
+        "Report the portafilter and cup staging status now—what’s staged, where it’s staged, and that it’s ready for immediate first pulls. Then wait for my “go” before you say the one-time phrase at eight."
+      ],
+      [
+        "Maeve Millay",
+        "Portafilters staged: two clean double-shot portafilters on the top rack, handles aligned to the front edge. Cups staged: 8oz and demitasse cups stacked at the right-side cup station, lids/liners staged in the bin behind them. All staged for immediate first pulls. Waiting for your “go” before the one-time phrase at eight."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Now hold—don’t touch the grinder or cups. I want a final visual check on the pastry case labels still readable and aligned, then you wait for my go. At eight, you call exactly once: “machine stable, grinder dialed, pastry case ready.”"
+      ]
+    ]
+  },
+  "node_78": {
+    "node_count": 78,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:18:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+    "original_description": "Maeve Millay is coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+    "embedding_key": "Maeve Millay is coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+    "poignancy": 6,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_77"
+    ]
+  },
+  "node_79": {
+    "node_count": 79,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:20:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to and arriving at",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and arriving (checking the route to Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and arriving (checking the route to Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and arriving (checking the route to Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:02:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+    "original_description": "Dolores Abernathy is exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+    "embedding_key": "Dolores Abernathy is exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_80": {
+    "node_count": 80,
+    "type_count": 24,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:28:50",
+    "expiration": "2023-03-15 09:28:50",
+    "subject": "Maeve Millay",
+    "predicate": "calling",
+    "object": "machine stable, grinder dialed, pastry case ready",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to keep the pastry case labels visible and aligned throughout, warm the machine to operating temperature, perform a non-narrated grinder stability verification with no eyeballing after confirming calibration marks at the intended starting point, stage the portafilters and cups for immediate first pulls, report in the exact required order (dose check method; stability result pass/fail; any adjustment made; re-check outcome) and include the portafilter/cup staging status, then wait for Bernard’s “go” before calling exactly once at eight: “machine stable, grinder dialed, pastry case ready.”",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to keep the pastry case labels visible and aligned throughout, warm the machine to operating temperature, perform a non-narrated grinder stability verification with no eyeballing after confirming calibration marks at the intended starting point, stage the portafilters and cups for immediate first pulls, report in the exact required order (dose check method; stability result pass/fail; any adjustment made; re-check outcome) and include the portafilter/cup staging status, then wait for Bernard’s “go” before calling exactly once at eight: “machine stable, grinder dialed, pastry case ready.”",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to keep the pastry case labels visible and aligned throughout, warm the machine to operating temperature, perform a non-narrated grinder stability verification with no eyeballing after confirming calibration marks at the intended starting point, stage the portafilters and cups for immediate first pulls, report in the exact required order (dose check method; stability result pass/fail; any adjustment made; re-check outcome) and include the portafilter/cup staging status, then wait for Bernard’s “go” before calling exactly once at eight: “machine stable, grinder dialed, pastry case ready.”",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "calling",
+      "machine stable, grinder dialed, pastry case ready"
+    ],
+    "filling": null
+  },
+  "node_81": {
+    "node_count": 81,
+    "type_count": 25,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:28:50",
+    "expiration": "2023-03-15 09:28:50",
+    "subject": "Bernard",
+    "predicate": "required",
+    "object": "strict, no-narration execution of the grinder stability verification with a specific reporting order and pass/fail results",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Bernard required strict, no-narration execution of the grinder stability verification with a specific reporting order and pass/fail results before any final one-time call at eight.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Bernard required strict, no-narration execution of the grinder stability verification with a specific reporting order and pass/fail results before any final one-time call at eight.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Bernard required strict, no-narration execution of the grinder stability verification with a specific reporting order and pass/fail results before any final one-time call at eight.",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "bernard",
+      "required",
+      "strict, no-narration execution of the grinder stability verification with a specific reporting order and pass/fail results"
+    ],
+    "filling": null
+  },
+  "node_82": {
+    "node_count": 82,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:29:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "unlocking",
+    "object": "front door",
+    "description": "Maeve Millay is arriving and prepping for work at Hobbs Cafe (unlocking the front door)",
+    "original_description": "Maeve Millay is arriving and prepping for work at Hobbs Cafe (unlocking the front door)",
+    "embedding_key": "Maeve Millay is arriving and prepping for work at Hobbs Cafe (unlocking the front door)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "front door"
+    ],
+    "filling": null
+  },
+  "node_83": {
+    "node_count": 83,
+    "type_count": 5,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:29:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+    "original_description": "coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+    "embedding_key": "coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Morning, Maeve—hey. I’m here a little early. Did you already grab something to eat before your shift? I can save you a pastry if you want, and then we can do the usual check-in before opening."
+      ],
+      [
+        "Maeve Millay",
+        "Morning, Dolores—yeah, I grabbed something already. Thanks, though. I’m on track for the usual: machine warm-up first, then grinder dial/verification, then pastry case stocking and labels. Want to run the quick check-in together before you head into your part?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes—please. I’m going to stock and neatly label the pastry case first (dates, names, and the ones that sell out first), then I’ll come right back to verify portafilters and cups and do the real grinder stability check—adjust if anything’s even slightly off. What’s your exact sequence right now so we can line up before opening?"
+      ],
+      [
+        "Maeve Millay",
+        "Perfect—here’s my exact sequence so we stay lined up: first I’ll start machine warm-up to operating temp, then I’ll dial the grinder to the intended starting point and do the non-narrated stability verification (dose check, pass/fail, no eyeballing), then I’ll re-check after any micro-adjust. While you’re labeling, I’ll stage the portafilters and cups for immediate first pulls and keep the pastry labels visible and aligned. Then right before the first tickets at 8:00, I’ll make the one-time call: “machine stable, grinder dialed, pastry case ready.”"
+      ],
+      [
+        "Dolores Abernathy",
+        "Great—thanks. I’ll start with the pastry case: I’ll label the dates, names, and put the “sell-out first” quantities right where they’ll be easiest to grab. Then I’ll come straight back to the espresso station to verify portafilters and cups, and I’ll do the real grinder stability check—no eyeballing—adjust if needed and re-check immediately. Before I step into the case, can you confirm: are you staging cups for the first two sizes right away, and are your labels already readable from standing position?"
+      ],
+      [
+        "Maeve Millay",
+        "Yes—cups are staged for the first two sizes right at the pull line, and the labels are readable from standing position. I’ll keep them aligned while I stage the portafilters and then I’ll wait for your grinder stability pass/fail result before we do anything else."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—then I’ll start the pastry case labeling right now, and I’ll keep it tight: dates, names, and the sell-out-first quantities where they’re easiest to grab. Once I’m back at the espresso station, I’ll do the grinder stability pass/fail check and report the result before we make any first pulls."
+      ],
+      [
+        "Maeve Millay",
+        "Got it. I’ll keep the pastry labels visible and aligned while I stage the portafilters and the cups for the first two sizes. Once you’re back at the espresso station, give me the grinder stability pass/fail report in your order, and I’ll hold before we do any first pulls."
+      ],
+      [
+        "Dolores Abernathy",
+        "Alright—starting pastry case labels now: dates, names, and the sell-out-first quantities in the front row. I’ll come back to the espresso station as soon as it’s set, then I’ll give you the grinder stability pass/fail report in order before we touch first pulls."
+      ],
+      [
+        "Maeve Millay",
+        "Thanks. I’ll keep the portafilters staged and the first two cup sizes ready at the pull line, and I’ll hold until your grinder stability pass/fail report comes back in the exact order. Let me know when you’re back at the espresso station."
+      ],
+      [
+        "Dolores Abernathy",
+        "Perfect. I’m labeling the front row first—dates, names, and the sell-out-first quantities—then I’ll be right back to the espresso station for the portafilter/cup verification and the real grinder stability pass/fail. I’ll report it to you before we touch first pulls."
+      ],
+      [
+        "Maeve Millay",
+        "Okay—I'll keep the portafilters staged and the first two cup sizes at the pull line, and I’ll hold on any first pulls until your grinder stability pass/fail report comes back in order. Call me when you’re back at the espresso station."
+      ],
+      [
+        "Dolores Abernathy",
+        "I’m back on the espresso station in a minute—portafilter and cups first, then the grinder stability pass/fail check (no eyeballing). If anything’s even slightly off, I’ll adjust and re-check immediately, and I’ll report the result in order before we touch first pulls."
+      ],
+      [
+        "Maeve Millay",
+        "Okay—I'm holding at the pull line. Portafilters are staged, first two cup sizes are ready, and I’ll keep the pastry labels visible and aligned. When you’re back with the grinder stability pass/fail report, give it to me in your exact order and I’ll confirm before we do any first pulls."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—portafilter and cups are verified at the station. I’m doing the grinder stability pass/fail check now (dose check, no eyeballing). If it’s even slightly off, I’ll adjust and re-check immediately—then I’ll report back to you in order before we touch any first pulls."
+      ],
+      [
+        "Maeve Millay",
+        "Copy that—I’m holding at the pull line. Pastry labels stay visible and aligned; portafilters and the first two cup sizes are staged and ready. When you’re done with the grinder stability pass/fail, report in order: dose check method; stability pass/fail; any adjustment made; re-check outcome. Then we’ll proceed only after you confirm."
+      ]
+    ]
+  },
+  "node_84": {
+    "node_count": 84,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:29:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+    "original_description": "Maeve Millay is coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+    "embedding_key": "Maeve Millay is coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_83"
+    ]
+  },
+  "node_85": {
+    "node_count": 85,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:29:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being inspected",
+    "object": "cafe counter",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being inspected",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being inspected",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being inspected",
+    "poignancy": 4,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "cafe counter"
+    ],
+    "filling": null
+  },
+  "node_86": {
+    "node_count": 86,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:30:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+    "original_description": "Dolores Abernathy is coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+    "embedding_key": "Dolores Abernathy is coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_87": {
+    "node_count": 87,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:36:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "unlocking",
+    "object": "Hobbs Cafe entrance",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting operations (unlocking the cafe entrance)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting operations (unlocking the cafe entrance)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting operations (unlocking the cafe entrance)",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe entrance"
+    ],
+    "filling": null
+  },
+  "node_88": {
+    "node_count": 88,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:36:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessible for",
+    "object": "operations",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible for operations",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible for operations",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible for operations",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "operations"
+    ],
+    "filling": null
+  },
+  "node_89": {
+    "node_count": 89,
+    "type_count": 26,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:39:50",
+    "expiration": "2023-03-15 09:39:50",
+    "subject": "Maeve Millay",
+    "predicate": "make",
+    "object": "machine stable, grinder dialed, pastry case ready (one-time call)",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to warm the machine to operating temp, dial and verify the grinder stability with a dose check (pass/fail, no eyeballing), stage portafilters and the first two cup sizes at the pull line, keep the pastry labels visible and aligned, and hold before any first pulls until Dolores provides the grinder stability pass/fail report in the specified order, then make the one-time “machine stable, grinder dialed, pastry case ready” call right before the 8:00 tickets.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to warm the machine to operating temp, dial and verify the grinder stability with a dose check (pass/fail, no eyeballing), stage portafilters and the first two cup sizes at the pull line, keep the pastry labels visible and aligned, and hold before any first pulls until Dolores provides the grinder stability pass/fail report in the specified order, then make the one-time “machine stable, grinder dialed, pastry case ready” call right before the 8:00 tickets.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to warm the machine to operating temp, dial and verify the grinder stability with a dose check (pass/fail, no eyeballing), stage portafilters and the first two cup sizes at the pull line, keep the pastry labels visible and aligned, and hold before any first pulls until Dolores provides the grinder stability pass/fail report in the specified order, then make the one-time “machine stable, grinder dialed, pastry case ready” call right before the 8:00 tickets.",
+    "poignancy": 6,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "make",
+      "machine stable, grinder dialed, pastry case ready (one-time call)"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:03:50",
+    "expiration": "2023-03-15 07:03:50",
+    "subject": "Maeve Millay",
+    "predicate": "see",
+    "object": "Dolores Abernathy",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to see Dolores Abernathy at Hobbs Cafe and to grab something before her shift while keeping her drive easy until then.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to see Dolores Abernathy at Hobbs Cafe and to grab something before her shift while keeping her drive easy until then.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to see Dolores Abernathy at Hobbs Cafe and to grab something before her shift while keeping her drive easy until then.",
+    "poignancy": 4,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "see",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_90": {
+    "node_count": 90,
+    "type_count": 27,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:39:50",
+    "expiration": "2023-03-15 09:39:50",
+    "subject": "Maeve Millay",
+    "predicate": "found it noteworthy that Dolores emphasized",
+    "object": "a strict, no-eyeballing grinder stability pass/fail check and an ordered report before any first pulls",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Dolores emphasized a strict, no-eyeballing grinder stability pass/fail check and an ordered report before any first pulls.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Dolores emphasized a strict, no-eyeballing grinder stability pass/fail check and an ordered report before any first pulls.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Dolores emphasized a strict, no-eyeballing grinder stability pass/fail check and an ordered report before any first pulls.",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "found it noteworthy that dolores emphasized",
+      "a strict, no-eyeballing grinder stability pass/fail check and an ordered report before any first pulls"
+    ],
+    "filling": null
+  },
+  "node_91": {
+    "node_count": 91,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:40:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "unlocking",
+    "object": "the front door",
+    "description": "Maeve Millay is arriving and prepping for work at Hobbs Cafe (unlocking the front door)",
+    "original_description": "Maeve Millay is arriving and prepping for work at Hobbs Cafe (unlocking the front door)",
+    "embedding_key": "Maeve Millay is arriving and prepping for work at Hobbs Cafe (unlocking the front door)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "the front door"
+    ],
+    "filling": null
+  },
+  "node_92": {
+    "node_count": 92,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:40:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating is",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_93": {
+    "node_count": 93,
+    "type_count": 58,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:40:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and arriving (leaving the dorm and starting the walk)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and arriving (leaving the dorm and starting the walk)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and arriving (leaving the dorm and starting the walk)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_94": {
+    "node_count": 94,
+    "type_count": 6,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:40:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+    "original_description": "coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+    "embedding_key": "coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+    "poignancy": 2,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve. You’re here—good. Front door’s unlocked; now we run the sequence. Warm the machine first, then do the grinder stability verification with a real pass/fail and re-check if anything’s even slightly off. After that, stock and label the pastry case clearly—labels readable from the front. Stage the portafilters and the first two cup sizes. Then, and only then, at 8:00—once—call exactly: “machine stable, grinder dialed, pastry case ready.” No guessing, no “looks good.” Report when each step is complete."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. Machine warm-up starts now. I’ll do the grinder stability verification with a clear pass/fail, re-check if anything’s off, then I’ll stock and label the pastry case so it’s readable from the front, and stage the portafilters and the first two cup sizes. I’ll report each step complete, and I’ll call “machine stable, grinder dialed, pastry case ready” exactly once at 8:00—no guessing."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don’t narrate—execute. When the grinder stability check is done, tell me the pass/fail result and the exact dial adjustment you made, then immediately do the re-check. After that, I want a final visual: pastry case labels readable from the front—yes or no. Start now."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. Grinder stability verification starts now—dose check for pass/fail, then I’ll report the exact dial adjustment and immediately run the re-check. After that, I’ll confirm: pastry case labels readable from the front—yes or no."
+      ],
+      [
+        "Bernard Lowe",
+        "Pass/fail first. I don’t want the method—just the result and the exact dial change. Then re-check, and only after that answer me: labels readable from the front—yes or no."
+      ],
+      [
+        "Maeve Millay",
+        "Pass/fail: PASS. Dial adjustment: moved the grinder setting up by 1 increment from the starting calibration mark. Re-check complete—PASS again. Labels readable from the front: yes."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Portafilters and the first two cup sizes staged—confirm: yes or no. Then stand by. At 8:00, and only then, you call exactly once: “machine stable, grinder dialed, pastry case ready.” If anything changes before then, you tell me immediately—no waiting."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard—portafilters and the first two cup sizes are staged: confirmed yes. Standing by on headset; I’ll report immediately if anything changes before 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Stay on headset—no chatter. I’m watching the clock: when it hits 8:00, you call the readiness phrase once, exactly as required, and you don’t stall. If the machine temp or grind behavior drifts at all, you stop and tell me immediately."
+      ],
+      [
+        "Maeve Millay",
+        "Headset on, Bernard. Machine temp is stable; grind behavior holding—no drift. I’m standing by to call exactly once at 8:00: “machine stable, grinder dialed, pastry case ready.”"
+      ],
+      [
+        "Bernard Lowe",
+        "Good. First tickets at 8:00—when you say the phrase, I want first pulls started immediately off the staged portafilters and those first two cup sizes. If you hear anything that suggests drift, you stop and tell me before anyone touches a pull. Stand by."
+      ],
+      [
+        "Maeve Millay",
+        "First pulls will start immediately off the staged portafilter and the first two cup sizes at 8:00, Bernard. If I hear or see any drift, I’ll stop and report it before anyone touches a pull. Standing by."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don’t touch anything else until 8:00. When the phrase goes out, start first pulls immediately—no pauses, no “one second.” If you hear any drift, you stop the line and tell me before the next ticket."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I won’t touch anything else until 8:00. Headset stays on—waiting for your go; first pulls start immediately the moment the phrase goes out. If I see any drift or temp/grind change, I’ll stop and report before the next ticket."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve—stand by. Clock’s at 7:59. When it hits 8:00, you say the phrase once, exactly, and first pulls start immediately off the staged portafilter and the first two cup sizes. No pauses. If you hear any drift, stop and report before the next ticket."
+      ],
+      [
+        "Maeve Millay",
+        "7:59 on headset. Standing by—phrase ready for 8:00 once, then immediate first pulls off the staged portafilters and the first two cup sizes. If I see any drift or temp/grind change, I stop and report before the next ticket."
+      ]
+    ]
+  },
+  "node_95": {
+    "node_count": 95,
+    "type_count": 59,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:40:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+    "original_description": "Maeve Millay is coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+    "embedding_key": "Maeve Millay is coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+    "poignancy": 4,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_94"
+    ]
+  },
+  "node_96": {
+    "node_count": 96,
+    "type_count": 60,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:40:30",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+    "original_description": "Bernard Lowe is coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+    "embedding_key": "Bernard Lowe is coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_97": {
+    "node_count": 97,
+    "type_count": 28,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:48:50",
+    "expiration": "2023-03-15 09:48:50",
+    "subject": "Maeve Millay",
+    "predicate": "saying",
+    "object": "machine stable, grinder dialed, pastry case ready",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to warm the machine, complete the grinder stability verification with pass/fail and a 1-increment upward dial adjustment followed immediately by a re-check, ensure the pastry case labels are readable from the front, stage the portafilters and the first two cup sizes, and then at exactly 8:00 call the phrase “machine stable, grinder dialed, pastry case ready” exactly once and start the first pulls immediately, stopping to report any drift or temp/grind changes before the next ticket.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to warm the machine, complete the grinder stability verification with pass/fail and a 1-increment upward dial adjustment followed immediately by a re-check, ensure the pastry case labels are readable from the front, stage the portafilters and the first two cup sizes, and then at exactly 8:00 call the phrase “machine stable, grinder dialed, pastry case ready” exactly once and start the first pulls immediately, stopping to report any drift or temp/grind changes before the next ticket.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to warm the machine, complete the grinder stability verification with pass/fail and a 1-increment upward dial adjustment followed immediately by a re-check, ensure the pastry case labels are readable from the front, stage the portafilters and the first two cup sizes, and then at exactly 8:00 call the phrase “machine stable, grinder dialed, pastry case ready” exactly once and start the first pulls immediately, stopping to report any drift or temp/grind changes before the next ticket.",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "saying",
+      "machine stable, grinder dialed, pastry case ready"
+    ],
+    "filling": null
+  },
+  "node_98": {
+    "node_count": 98,
+    "type_count": 29,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:48:50",
+    "expiration": "2023-03-15 09:48:50",
+    "subject": "Bernard",
+    "predicate": "required",
+    "object": "the exact readiness phrase",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Bernard required the exact readiness phrase to be called exactly once at 8:00 with no stalling or guessing, immediately followed by starting the first pulls.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Bernard required the exact readiness phrase to be called exactly once at 8:00 with no stalling or guessing, immediately followed by starting the first pulls.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Bernard required the exact readiness phrase to be called exactly once at 8:00 with no stalling or guessing, immediately followed by starting the first pulls.",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "bernard",
+      "required",
+      "the exact readiness phrase"
+    ],
+    "filling": null
+  }
+}

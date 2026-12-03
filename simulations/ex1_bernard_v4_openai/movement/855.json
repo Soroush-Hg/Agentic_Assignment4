@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m here—Dolores is finishing up her breakfast and I’ll start the machine warm-up and then verify and dial the grinder. I’ve also got the pastry case stocked and labeled ready for your check."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t “start” anything you can’t finish. Warm the machine to operating temp, then do the real grinder stability verification—no eyeballing. After you’ve checked portafilters and cups are staged correctly, you call out exactly once, right before the first tickets at eight: “machine stable, grinder dialed, pastry case ready.” If anything’s off, fix it immediately and report what you changed."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll warm the machine to operating temp, then verify grinder stability properly—no eyeballing—stage portafilters and cups, and I’ll fix anything off immediately and report the change. I’ll stay on headset and call out exactly once right before the first tickets at eight: machine stable, grinder dialed, pastry case ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop. Sequence: pastry case labels stay visible, then machine warm-up, then grinder stability verification, then portafilters and cups staged—then you call once at eight. I’m not hearing “looks good.” When you’re done, report the exact checks you performed and what you adjusted, if anything."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll keep the pastry case labels visible, then warm the machine to operating temp, then do the grinder stability verification—no eyeballing—then stage portafilters and cups, and only after that I’ll call once at eight: “machine stable, grinder dialed, pastry case ready.”\n\nWhen I’m done, I’ll report the exact checks I performed and any adjustments I made, if any."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Start now—pastry case labels stay visible the whole time. I want a real grinder stability check result, not a promise. Once you’re done with the staging and the verification, call me on headset and report exactly what you checked and any adjustment you made—then, and only then, the one-time phrase right before the first tickets at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Starting now. Pastry case labels stay visible. Machine warm-up to operating temp, then grinder stability verification without eyeballing, then I’ll stage portafilters and cups. When I’m done with those checks, I’ll report exactly what I verified and any adjustments, then I’ll call the one-time phrase right before the first tickets at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you warm up, confirm the grinder calibration marks are at the intended starting point—don’t touch the dial until you’ve run the stability verification. And when you report, include: dose check method, stability result (pass/fail), any adjustment made, and the re-check outcome. No vague summaries."
+        ],
+        [
+          "Maeve Millay",
+          "Copy, Bernard. Grinder calibration marks confirmed at the intended starting point—won’t touch the dial until after the stability verification. I’ll run the stability check, then stage portafilters and cups, and when I report I’ll include: dose check method, stability result (pass/fail), any adjustment made, and the re-check outcome. Then I’ll call you on headset for the one-time phrase right before the first tickets at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you’re doing the stability verification, don’t narrate—just execute. When you’re finished, report in this order, word-for-word: dose check method; stability result pass/fail; any adjustment made; re-check outcome. Then wait for my confirmation before you say the one-time phrase at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m executing the grinder stability verification now—no narration. After I’m finished, I’ll report in order: dose check method; stability result pass/fail; any adjustment made; re-check outcome—then wait for your confirmation before the one-time phrase at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the timing—no drift. When you finish the stability verification, you report in exactly this order: dose check method; stability result pass/fail; any adjustment made; re-check outcome. Then wait for my confirmation before you say the one-time phrase at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Stability verification complete. Dose check method: single-dose weigh-and-tamp, then grind output consistency check. Stability result: pass. Any adjustment made: none. Re-check outcome: pass again. Waiting for your confirmation before the one-time phrase at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Report the portafilter and cup staging status now—what’s staged, where it’s staged, and that it’s ready for immediate first pulls. Then wait for my “go” before you say the one-time phrase at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Portafilters staged: two clean double-shot portafilters on the top rack, handles aligned to the front edge. Cups staged: 8oz and demitasse cups stacked at the right-side cup station, lids/liners staged in the bin behind them. All staged for immediate first pulls. Waiting for your “go” before the one-time phrase at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now hold—don’t touch the grinder or cups. I want a final visual check on the pastry case labels still readable and aligned, then you wait for my go. At eight, you call exactly once: “machine stable, grinder dialed, pastry case ready.”"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciato": "🚶‍♂️📍",
+      "description": "walking to Hobbs Cafe and arriving (checking the route to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m here—Dolores is finishing up her breakfast and I’ll start the machine warm-up and then verify and dial the grinder. I’ve also got the pastry case stocked and labeled ready for your check."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t “start” anything you can’t finish. Warm the machine to operating temp, then do the real grinder stability verification—no eyeballing. After you’ve checked portafilters and cups are staged correctly, you call out exactly once, right before the first tickets at eight: “machine stable, grinder dialed, pastry case ready.” If anything’s off, fix it immediately and report what you changed."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll warm the machine to operating temp, then verify grinder stability properly—no eyeballing—stage portafilters and cups, and I’ll fix anything off immediately and report the change. I’ll stay on headset and call out exactly once right before the first tickets at eight: machine stable, grinder dialed, pastry case ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop. Sequence: pastry case labels stay visible, then machine warm-up, then grinder stability verification, then portafilters and cups staged—then you call once at eight. I’m not hearing “looks good.” When you’re done, report the exact checks you performed and what you adjusted, if anything."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll keep the pastry case labels visible, then warm the machine to operating temp, then do the grinder stability verification—no eyeballing—then stage portafilters and cups, and only after that I’ll call once at eight: “machine stable, grinder dialed, pastry case ready.”\n\nWhen I’m done, I’ll report the exact checks I performed and any adjustments I made, if any."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Start now—pastry case labels stay visible the whole time. I want a real grinder stability check result, not a promise. Once you’re done with the staging and the verification, call me on headset and report exactly what you checked and any adjustment you made—then, and only then, the one-time phrase right before the first tickets at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Starting now. Pastry case labels stay visible. Machine warm-up to operating temp, then grinder stability verification without eyeballing, then I’ll stage portafilters and cups. When I’m done with those checks, I’ll report exactly what I verified and any adjustments, then I’ll call the one-time phrase right before the first tickets at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you warm up, confirm the grinder calibration marks are at the intended starting point—don’t touch the dial until you’ve run the stability verification. And when you report, include: dose check method, stability result (pass/fail), any adjustment made, and the re-check outcome. No vague summaries."
+        ],
+        [
+          "Maeve Millay",
+          "Copy, Bernard. Grinder calibration marks confirmed at the intended starting point—won’t touch the dial until after the stability verification. I’ll run the stability check, then stage portafilters and cups, and when I report I’ll include: dose check method, stability result (pass/fail), any adjustment made, and the re-check outcome. Then I’ll call you on headset for the one-time phrase right before the first tickets at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you’re doing the stability verification, don’t narrate—just execute. When you’re finished, report in this order, word-for-word: dose check method; stability result pass/fail; any adjustment made; re-check outcome. Then wait for my confirmation before you say the one-time phrase at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m executing the grinder stability verification now—no narration. After I’m finished, I’ll report in order: dose check method; stability result pass/fail; any adjustment made; re-check outcome—then wait for your confirmation before the one-time phrase at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the timing—no drift. When you finish the stability verification, you report in exactly this order: dose check method; stability result pass/fail; any adjustment made; re-check outcome. Then wait for my confirmation before you say the one-time phrase at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Stability verification complete. Dose check method: single-dose weigh-and-tamp, then grind output consistency check. Stability result: pass. Any adjustment made: none. Re-check outcome: pass again. Waiting for your confirmation before the one-time phrase at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Report the portafilter and cup staging status now—what’s staged, where it’s staged, and that it’s ready for immediate first pulls. Then wait for my “go” before you say the one-time phrase at eight."
+        ],
+        [
+          "Maeve Millay",
+          "Portafilters staged: two clean double-shot portafilters on the top rack, handles aligned to the front edge. Cups staged: 8oz and demitasse cups stacked at the right-side cup station, lids/liners staged in the bin behind them. All staged for immediate first pulls. Waiting for your “go” before the one-time phrase at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now hold—don’t touch the grinder or cups. I want a final visual check on the pastry case labels still readable and aligned, then you wait for my go. At eight, you call exactly once: “machine stable, grinder dialed, pastry case ready.”"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:21:30"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚶‍♂️🍳",
+      "description": "walking to Hobbs Cafe and arriving to prepare for opening (checking morning checklist) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        49
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You’re up early—did you already eat? I’m heading out for Hobbs Cafe now; I’ll see you at the cafe after your shift. Don’t forget to grab something before you go in."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores—yeah, I already ate. Thanks for the reminder; I’ll grab something before I go in. Drive safe, and I’ll see you at Hobbs Cafe after my shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks—same to you. See you after your shift. I’ll be there around eight; Bernard’s probably already setting up."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect—thanks, Dolores. I’ll swing by the shop and grab something quick before I head over. See you around eight at Hobbs Cafe—have a good shift getting set up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Great—thanks, Maeve. I’ll see you around eight at Hobbs Cafe. Try not to overdo it before your shift—catch you after!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You’re up early—did you already eat? I’m heading out for Hobbs Cafe now; I’ll see you at the cafe after your shift. Don’t forget to grab something before you go in."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores—yeah, I already ate. Thanks for the reminder; I’ll grab something before I go in. Drive safe, and I’ll see you at Hobbs Cafe after my shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks—same to you. See you after your shift. I’ll be there around eight; Bernard’s probably already setting up."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect—thanks, Dolores. I’ll swing by the shop and grab something quick before I head over. See you around eight at Hobbs Cafe—have a good shift getting set up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Great—thanks, Maeve. I’ll see you around eight at Hobbs Cafe. Try not to overdo it before your shift—catch you after!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:00:40"
+  }
+}

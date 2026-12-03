@@ -1,0 +1,519 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 09:48:50",
+  "curr_tile": [
+    75,
+    19
+  ],
+  "daily_plan_req": "Maeve Millay wakes up at 7am. She walks to Hobbs Cafe by 8am. She works at Hobbs Cafe from 8am to 4pm. After work she walks to Johnson Park and walks through the park. She has dinner at the dorm at 8pm. She spends the evening in her room. She goes to bed at 11pm.",
+  "name": "Maeve Millay",
+  "first_name": "Maeve",
+  "last_name": "Millay",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Maeve Millay is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Maeve and Dolores are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Maeve walks in Johnson Park. She loves her walks in the park.",
+  "currently": "Maeve is starting her day and heading to work at Hobbs Cafe.",
+  "lifestyle": "Maeve Millay wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she walks in Johnson Park. She has dinner around 8pm. She spends time in her room before going to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maeve Millay's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 37,
+  "importance_ele_n": 18,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "have breakfast at 7:00am",
+    "walk to Hobbs Cafe at 7:00am",
+    "arrive and prep for work at 8:00am",
+    "work at Hobbs Cafe from 8:00am to 4:00pm",
+    "walk through Johnson Park from 4:00pm to 6:00pm",
+    "have dinner at the dorm at 8:00pm",
+    "spend time in her room from 6:00pm to 10:00pm",
+    "go to bed at 11:00pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing her morning routine (waking up)",
+      1
+    ],
+    [
+      "exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts",
+      2
+    ],
+    [
+      "waking up and completing her morning routine (waking up)",
+      4
+    ],
+    [
+      "waking up and completing her morning routine (stretching and sitting up)",
+      10
+    ],
+    [
+      "waking up and completing her morning routine (washing face)",
+      5
+    ],
+    [
+      "waking up and completing her morning routine (brushing teeth and grooming hair)",
+      10
+    ],
+    [
+      "waking up and completing her morning routine (getting dressed)",
+      10
+    ],
+    [
+      "waking up and completing her morning routine (making breakfast)",
+      10
+    ],
+    [
+      "waking up and completing her morning routine (eating breakfast and preparing to leave)",
+      7
+    ],
+    [
+      "coordinating morning plans to meet at Hobbs Cafe around eight after shifts, with reminders to grab food before work",
+      1
+    ],
+    [
+      "waking up and completing her morning routine (eating breakfast and preparing to leave)",
+      3
+    ],
+    [
+      "walking to Hobbs Cafe (checking the route to Hobbs Cafe)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (gathering essentials for the walk)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (leaving the room and heading outside)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (walking along the main path toward the cafe)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe (passing nearby landmarks while maintaining pace)",
+      2
+    ],
+    [
+      "coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight",
+      7
+    ],
+    [
+      "walking to Hobbs Cafe (passing nearby landmarks while maintaining pace)",
+      8
+    ],
+    [
+      "walking to Hobbs Cafe (approaching the cafe and slowing down)",
+      8
+    ],
+    [
+      "coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets",
+      9
+    ],
+    [
+      "walking to Hobbs Cafe (approaching the cafe and slowing down)",
+      2
+    ],
+    [
+      "walking to Hobbs Cafe (arriving at the cafe and preparing to enter)",
+      7
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (entering the cafe)",
+      2
+    ],
+    [
+      "coordinating a tightly sequenced café opening with explicit grinder stability verification (dose check method, pass/fail, re-check), staged portafilters and cups, final label readability check, and a one-time eight o’clock readiness call",
+      10
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (unlocking the front door)",
+      1
+    ],
+    [
+      "coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed",
+      10
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (unlocking the front door)",
+      1
+    ],
+    [
+      "coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+      8
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (unlocking the front door)",
+      3
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (turning on lights and equipment)",
+      5
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (checking espresso machine temperature and pressure)",
+      5
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (flushing the group heads)",
+      5
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (wiping and sanitizing the espresso station)",
+      5
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (checking grinder settings and cleaning chute)",
+      5
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (stocking cups, lids, and stirrers)",
+      5
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe (preparing milk pitchers and organizing fridge items)",
+      4
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (checking opening shift checklist)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (reviewing daily drink menu and specials)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (preparing espresso station equipment)",
+      15
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (restocking milk, cups, and stirrers)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (grinding fresh coffee beans)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (wiping counters and sanitizing work surfaces)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (logging in POS system)",
+      5
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (confirming payment and receipt settings)",
+      5
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (reviewing inventory levels for quick restock)",
+      5
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (receiving first customer orders)",
+      5
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (pulling espresso shots)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (steaming milk for milk-based drinks)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (assembling prepared drinks with syrups and toppings)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (calling out drink names and pickup instructions)",
+      5
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (handling customer modifications and substitutions)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (processing orders through POS)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (maintaining espresso machine temperature and pressure)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (cleaning portafilter and knocking out grounds)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (purging steam wand and wiping steam tip)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (restocking cups, lids, and napkins)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (preparing cold drinks and iced beverages)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (shaking or stirring blended beverages)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (verifying drink consistency and taste)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (managing peak-hour order flow)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (communicating with colleagues for support)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (handling refunds or remakes when needed)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (recalibrating grind size for extraction issues)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (cleaning spill areas and resetting station)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (washing reusable tools between drink batches)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (updating ingredient labels and checking syrup levels)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (preparing pastries or packaged items for pickup)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (serving customers at the counter)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (processing takeout orders and organizing pickup shelf)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (double-checking order tickets for accuracy)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (addressing customer questions about menu items)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (performing mid-shift deep wipe of bar surfaces)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (emptying knock box and disposing grounds)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (backflushing espresso machine)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (cleaning milk pitchers and steam wand thoroughly)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (restocking milk and checking refrigeration)",
+      5
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (preparing additional drink batches for slower periods)",
+      10
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe (serving remaining customers and processing final orders)",
+      10
+    ],
+    [
+      "walking through Johnson Park",
+      120
+    ],
+    [
+      "spending time in her room at the dorm",
+      60
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "spending time in her room",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing her morning routine",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "arriving and prepping for work at Hobbs Cafe",
+      60
+    ],
+    [
+      "serving customers and making drinks at Hobbs Cafe",
+      420
+    ],
+    [
+      "walking through Johnson Park",
+      120
+    ],
+    [
+      "spending time in her room at the dorm",
+      60
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "spending time in her room",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "\u003cpersona\u003e Bernard Lowe",
+  "act_start_time": "February 13, 2023, 09:40:00",
+  "act_duration": 8,
+  "act_description": "coordinating a precise 8:00 espresso readiness sequence—warming the machine, running grinder stability pass/fail with a 1-increment dial adjustment and re-check, confirming pastry case labels readable from the front, staging portafilters and first two cup sizes, and committing to call the exact phrase once and start first pulls immediately with drift monitoring",
+  "act_pronunciatio": "💬",
+  "act_event": [
+    "Maeve Millay",
+    "chat with",
+    "Bernard Lowe"
+  ],
+  "act_obj_description": "",
+  "act_obj_pronunciatio": "",
+  "act_obj_event": [
+    "",
+    "",
+    ""
+  ],
+  "chatting_with": "Bernard Lowe",
+  "chat": [
+    [
+      "Bernard Lowe",
+      "Maeve. You’re here—good. Front door’s unlocked; now we run the sequence. Warm the machine first, then do the grinder stability verification with a real pass/fail and re-check if anything’s even slightly off. After that, stock and label the pastry case clearly—labels readable from the front. Stage the portafilters and the first two cup sizes. Then, and only then, at 8:00—once—call exactly: “machine stable, grinder dialed, pastry case ready.” No guessing, no “looks good.” Report when each step is complete."
+    ],
+    [
+      "Maeve Millay",
+      "Yes, Bernard. Machine warm-up starts now. I’ll do the grinder stability verification with a clear pass/fail, re-check if anything’s off, then I’ll stock and label the pastry case so it’s readable from the front, and stage the portafilters and the first two cup sizes. I’ll report each step complete, and I’ll call “machine stable, grinder dialed, pastry case ready” exactly once at 8:00—no guessing."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Don’t narrate—execute. When the grinder stability check is done, tell me the pass/fail result and the exact dial adjustment you made, then immediately do the re-check. After that, I want a final visual: pastry case labels readable from the front—yes or no. Start now."
+    ],
+    [
+      "Maeve Millay",
+      "Understood, Bernard. Grinder stability verification starts now—dose check for pass/fail, then I’ll report the exact dial adjustment and immediately run the re-check. After that, I’ll confirm: pastry case labels readable from the front—yes or no."
+    ],
+    [
+      "Bernard Lowe",
+      "Pass/fail first. I don’t want the method—just the result and the exact dial change. Then re-check, and only after that answer me: labels readable from the front—yes or no."
+    ],
+    [
+      "Maeve Millay",
+      "Pass/fail: PASS. Dial adjustment: moved the grinder setting up by 1 increment from the starting calibration mark. Re-check complete—PASS again. Labels readable from the front: yes."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Portafilters and the first two cup sizes staged—confirm: yes or no. Then stand by. At 8:00, and only then, you call exactly once: “machine stable, grinder dialed, pastry case ready.” If anything changes before then, you tell me immediately—no waiting."
+    ],
+    [
+      "Maeve Millay",
+      "Yes, Bernard—portafilters and the first two cup sizes are staged: confirmed yes. Standing by on headset; I’ll report immediately if anything changes before 8:00."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Stay on headset—no chatter. I’m watching the clock: when it hits 8:00, you call the readiness phrase once, exactly as required, and you don’t stall. If the machine temp or grind behavior drifts at all, you stop and tell me immediately."
+    ],
+    [
+      "Maeve Millay",
+      "Headset on, Bernard. Machine temp is stable; grind behavior holding—no drift. I’m standing by to call exactly once at 8:00: “machine stable, grinder dialed, pastry case ready.”"
+    ],
+    [
+      "Bernard Lowe",
+      "Good. First tickets at 8:00—when you say the phrase, I want first pulls started immediately off the staged portafilters and those first two cup sizes. If you hear anything that suggests drift, you stop and tell me before anyone touches a pull. Stand by."
+    ],
+    [
+      "Maeve Millay",
+      "First pulls will start immediately off the staged portafilter and the first two cup sizes at 8:00, Bernard. If I hear or see any drift, I’ll stop and report it before anyone touches a pull. Standing by."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Don’t touch anything else until 8:00. When the phrase goes out, start first pulls immediately—no pauses, no “one second.” If you hear any drift, you stop the line and tell me before the next ticket."
+    ],
+    [
+      "Maeve Millay",
+      "Understood, Bernard. I won’t touch anything else until 8:00. Headset stays on—waiting for your go; first pulls start immediately the moment the phrase goes out. If I see any drift or temp/grind change, I’ll stop and report before the next ticket."
+    ],
+    [
+      "Bernard Lowe",
+      "Maeve—stand by. Clock’s at 7:59. When it hits 8:00, you say the phrase once, exactly, and first pulls start immediately off the staged portafilter and the first two cup sizes. No pauses. If you hear any drift, stop and report before the next ticket."
+    ],
+    [
+      "Maeve Millay",
+      "7:59 on headset. Standing by—phrase ready for 8:00 once, then immediate first pulls off the staged portafilters and the first two cup sizes. If I see any drift or temp/grind change, I stop and report before the next ticket."
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Bernard Lowe": 67,
+    "Dolores Abernathy": 3
+  },
+  "chatting_end_time": "February 13, 2023, 09:49:00",
+  "act_path_set": true,
+  "planned_path": null
+}

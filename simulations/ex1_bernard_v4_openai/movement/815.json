@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "directing a hurried pre-opening routine—stocking and clearly labeling the pastry case first, then verifying and adjusting the espresso setup (portafilters, cups, and grinder stability) with immediate re-checks and an explicit report to avoid vague “looks good” excuses before opening at eight @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here—what would you like me to start with? I can begin with stocking or prepping the station for the first tickets."
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the pastry case—stock it and label everything. Then check the espresso station: portafilters, cups, and that the grinder settings haven’t drifted. If anything’s off, fix it now—don’t “wait and see.”"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll start with the pastry case—stock and label everything—then I’ll move to the espresso station to check the portafilters, cups, and grinder settings. If I find anything off, I’ll fix it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t get cute with it—label clearly, no half-finished shelves. When you check the grinder, verify stability, not just “looks fine.” If it’s even slightly off, you adjust and re-check immediately. I don’t want excuses at eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll stock the pastry case fully and label everything clearly, then I’ll check the espresso station—portafilters, cups, and grinder stability—verifying it, not just eyeballing it. If anything’s off, I’ll adjust and re-check immediately before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Once you’ve got the pastry case stocked and labeled, report back—don’t disappear into the back and “get to it later.” Then at the espresso station, check portafilters and cups, and confirm grinder stability with a real verification. I want it tight before the first tickets at eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I won’t disappear—I’ll finish the pastry case stocking and labeling first, then I’ll come right back to confirm the espresso station: portafilters, cups, and grinder stability with an actual verification. I’ll report back before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Alright. Start now—pastry case first, labels done cleanly, then back to me with your verification. If you find anything drifting in the grinder, adjust and re-check immediately. I’ll be at the espresso station—don’t make me hunt you down."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Pastry case first—stocking and labels done cleanly—then I’ll verify the espresso station: portafilters, cups, and grinder stability with a real check. I’ll report back to you immediately once it’s confirmed."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Get moving—pastry case first, labels straight, no shortcuts. When you’re done, come back to me at the espresso station and confirm grinder stability with a real check—then we’re open at eight. Now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Pastry case first—stock and label cleanly—then I’ll come straight back to verify the espresso station: portafilters, cups, and grinder stability with a real check. I’ll report back before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you’re doing pastry, I’m going to check the espresso station setup myself—portafilters, cups, and that nothing’s drifted. When you’re back, I want a clear report: what you stocked, what you labeled, and then your confirmed grinder stability—no vague “looks good.” Now move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting the pastry case now—stocking and labeling everything clearly and straight—then I’ll come right back to the espresso station to confirm the portafilters, cups, and grinder stability with a real verification before you and I open at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Don’t take your time. Pastry case—stock it, label it, and make it neat. When you’re back at the espresso station, you’ll confirm: portafilters, cups, and grinder stability—verified, adjusted if needed, and re-checked. If I hear “looks good” instead of an actual check, you’re doing it again. Now move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Pastry case first—stocking and labeling neatly now. Then I’ll come straight back to the espresso station to verify the portafilters, cups, and grinder stability with an actual check. I’ll report back to you as soon as it’s confirmed."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you’re at it, don’t forget the labels for the pastries that sell out first—dates, names, and quantities. When you come back, I want you to state exactly what you stocked, what you labeled, and then confirm the grinder stability after you’ve re-checked it—no “probably,” no “should be.” Now move."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "directing a hurried pre-opening routine—stocking and clearly labeling the pastry case first, then verifying and adjusting the espresso setup (portafilters, cups, and grinder stability) with immediate re-checks and an explicit report to avoid vague “looks good” excuses before opening at eight @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here—what would you like me to start with? I can begin with stocking or prepping the station for the first tickets."
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the pastry case—stock it and label everything. Then check the espresso station: portafilters, cups, and that the grinder settings haven’t drifted. If anything’s off, fix it now—don’t “wait and see.”"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll start with the pastry case—stock and label everything—then I’ll move to the espresso station to check the portafilters, cups, and grinder settings. If I find anything off, I’ll fix it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t get cute with it—label clearly, no half-finished shelves. When you check the grinder, verify stability, not just “looks fine.” If it’s even slightly off, you adjust and re-check immediately. I don’t want excuses at eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll stock the pastry case fully and label everything clearly, then I’ll check the espresso station—portafilters, cups, and grinder stability—verifying it, not just eyeballing it. If anything’s off, I’ll adjust and re-check immediately before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Once you’ve got the pastry case stocked and labeled, report back—don’t disappear into the back and “get to it later.” Then at the espresso station, check portafilters and cups, and confirm grinder stability with a real verification. I want it tight before the first tickets at eight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I won’t disappear—I’ll finish the pastry case stocking and labeling first, then I’ll come right back to confirm the espresso station: portafilters, cups, and grinder stability with an actual verification. I’ll report back before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Alright. Start now—pastry case first, labels done cleanly, then back to me with your verification. If you find anything drifting in the grinder, adjust and re-check immediately. I’ll be at the espresso station—don’t make me hunt you down."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Pastry case first—stocking and labels done cleanly—then I’ll verify the espresso station: portafilters, cups, and grinder stability with a real check. I’ll report back to you immediately once it’s confirmed."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Get moving—pastry case first, labels straight, no shortcuts. When you’re done, come back to me at the espresso station and confirm grinder stability with a real check—then we’re open at eight. Now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Pastry case first—stock and label cleanly—then I’ll come straight back to verify the espresso station: portafilters, cups, and grinder stability with a real check. I’ll report back before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you’re doing pastry, I’m going to check the espresso station setup myself—portafilters, cups, and that nothing’s drifted. When you’re back, I want a clear report: what you stocked, what you labeled, and then your confirmed grinder stability—no vague “looks good.” Now move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m starting the pastry case now—stocking and labeling everything clearly and straight—then I’ll come right back to the espresso station to confirm the portafilters, cups, and grinder stability with a real verification before you and I open at eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Don’t take your time. Pastry case—stock it, label it, and make it neat. When you’re back at the espresso station, you’ll confirm: portafilters, cups, and grinder stability—verified, adjusted if needed, and re-checked. If I hear “looks good” instead of an actual check, you’re doing it again. Now move."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Pastry case first—stocking and labeling neatly now. Then I’ll come straight back to the espresso station to verify the portafilters, cups, and grinder stability with an actual check. I’ll report back to you as soon as it’s confirmed."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you’re at it, don’t forget the labels for the pastries that sell out first—dates, names, and quantities. When you come back, I want you to state exactly what you stocked, what you labeled, and then confirm the grinder stability after you’ve re-checked it—no “probably,” no “should be.” Now move."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (arriving at the cafe and preparing to enter) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:14:50"
+  }
+}

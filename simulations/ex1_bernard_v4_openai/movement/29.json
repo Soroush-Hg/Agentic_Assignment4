@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        14
+      ],
+      "pronunciato": "🛁👕",
+      "description": "getting ready for the day and handling morning necessities (showering and dressing) @ the Ville:Bernard Lowe's apartment:bathroom:shower",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        49
+      ],
+      "pronunciato": "💬",
+      "description": "exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You’re up early—everything okay? I’m heading to breakfast and then to Hobbs Cafe for my shift. See you there, yeah?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yeah—everything’s fine. I’m just finishing up my routine before breakfast. See you at Hobbs Cafe; have a good shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks—glad it’s nothing. I’ll be there around eight. Try not to overdo it before your shift, okay? See you soon."
+        ],
+        [
+          "Maeve Millay",
+          "I won’t—promise. And hey, you too. Drive yourself easy until your shift starts, okay? See you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright—thanks. I’ll see you at Hobbs. I’m going to head to breakfast now; don’t forget to grab something before your shift."
+        ],
+        [
+          "Maeve Millay",
+          "I will—thanks, Dolores. I’ll grab something on my way, promise. Have a good breakfast and I’ll see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—see you there. I’m going to get moving before I’m late. Take care, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "You too, Dolores—safe trip. I’ll see you at Hobbs. Thanks again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks, Maeve. I’ll see you at Hobbs Cafe. Take care."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "exchanging friendly morning check-ins and coordinating to meet at Hobbs Cafe after breakfast shifts @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You’re up early—everything okay? I’m heading to breakfast and then to Hobbs Cafe for my shift. See you there, yeah?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yeah—everything’s fine. I’m just finishing up my routine before breakfast. See you at Hobbs Cafe; have a good shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks—glad it’s nothing. I’ll be there around eight. Try not to overdo it before your shift, okay? See you soon."
+        ],
+        [
+          "Maeve Millay",
+          "I won’t—promise. And hey, you too. Drive yourself easy until your shift starts, okay? See you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright—thanks. I’ll see you at Hobbs. I’m going to head to breakfast now; don’t forget to grab something before your shift."
+        ],
+        [
+          "Maeve Millay",
+          "I will—thanks, Dolores. I’ll grab something on my way, promise. Have a good breakfast and I’ll see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—see you there. I’m going to get moving before I’m late. Take care, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "You too, Dolores—safe trip. I’ll see you at Hobbs. Thanks again."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks, Maeve. I’ll see you at Hobbs Cafe. Take care."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:03:50"
+  }
+}

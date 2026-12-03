@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🚶‍♂️☕️",
+      "description": "walking to Hobbs Cafe and arriving to prepare for opening (starting opening setup) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve—hey. I’m here a little early. Did you already grab something to eat before your shift? I can save you a pastry if you want, and then we can do the usual check-in before opening."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores—yeah, I grabbed something already. Thanks, though. I’m on track for the usual: machine warm-up first, then grinder dial/verification, then pastry case stocking and labels. Want to run the quick check-in together before you head into your part?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes—please. I’m going to stock and neatly label the pastry case first (dates, names, and the ones that sell out first), then I’ll come right back to verify portafilters and cups and do the real grinder stability check—adjust if anything’s even slightly off. What’s your exact sequence right now so we can line up before opening?"
+        ],
+        [
+          "Maeve Millay",
+          "Perfect—here’s my exact sequence so we stay lined up: first I’ll start machine warm-up to operating temp, then I’ll dial the grinder to the intended starting point and do the non-narrated stability verification (dose check, pass/fail, no eyeballing), then I’ll re-check after any micro-adjust. While you’re labeling, I’ll stage the portafilters and cups for immediate first pulls and keep the pastry labels visible and aligned. Then right before the first tickets at 8:00, I’ll make the one-time call: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Dolores Abernathy",
+          "Great—thanks. I’ll start with the pastry case: I’ll label the dates, names, and put the “sell-out first” quantities right where they’ll be easiest to grab. Then I’ll come straight back to the espresso station to verify portafilters and cups, and I’ll do the real grinder stability check—no eyeballing—adjust if needed and re-check immediately. Before I step into the case, can you confirm: are you staging cups for the first two sizes right away, and are your labels already readable from standing position?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes—cups are staged for the first two sizes right at the pull line, and the labels are readable from standing position. I’ll keep them aligned while I stage the portafilters and then I’ll wait for your grinder stability pass/fail result before we do anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—then I’ll start the pastry case labeling right now, and I’ll keep it tight: dates, names, and the sell-out-first quantities where they’re easiest to grab. Once I’m back at the espresso station, I’ll do the grinder stability pass/fail check and report the result before we make any first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll keep the pastry labels visible and aligned while I stage the portafilters and the cups for the first two sizes. Once you’re back at the espresso station, give me the grinder stability pass/fail report in your order, and I’ll hold before we do any first pulls."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright—starting pastry case labels now: dates, names, and the sell-out-first quantities in the front row. I’ll come back to the espresso station as soon as it’s set, then I’ll give you the grinder stability pass/fail report in order before we touch first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep the portafilters staged and the first two cup sizes ready at the pull line, and I’ll hold until your grinder stability pass/fail report comes back in the exact order. Let me know when you’re back at the espresso station."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’m labeling the front row first—dates, names, and the sell-out-first quantities—then I’ll be right back to the espresso station for the portafilter/cup verification and the real grinder stability pass/fail. I’ll report it to you before we touch first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—I'll keep the portafilters staged and the first two cup sizes at the pull line, and I’ll hold on any first pulls until your grinder stability pass/fail report comes back in order. Call me when you’re back at the espresso station."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m back on the espresso station in a minute—portafilter and cups first, then the grinder stability pass/fail check (no eyeballing). If anything’s even slightly off, I’ll adjust and re-check immediately, and I’ll report the result in order before we touch first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—I'm holding at the pull line. Portafilters are staged, first two cup sizes are ready, and I’ll keep the pastry labels visible and aligned. When you’re back with the grinder stability pass/fail report, give it to me in your exact order and I’ll confirm before we do any first pulls."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—portafilter and cups are verified at the station. I’m doing the grinder stability pass/fail check now (dose check, no eyeballing). If it’s even slightly off, I’ll adjust and re-check immediately—then I’ll report back to you in order before we touch any first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Copy that—I’m holding at the pull line. Pastry labels stay visible and aligned; portafilters and the first two cup sizes are staged and ready. When you’re done with the grinder stability pass/fail, report in order: dose check method; stability pass/fail; any adjustment made; re-check outcome. Then we’ll proceed only after you confirm."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening-time espresso and pastry station setup, aligning machine warm-up and grinder stability pass/fail procedures with pastry case labeling, staging portafilters and first two cup sizes, and agreeing to hold first pulls until the grinder check is reported and confirmed @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve—hey. I’m here a little early. Did you already grab something to eat before your shift? I can save you a pastry if you want, and then we can do the usual check-in before opening."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores—yeah, I grabbed something already. Thanks, though. I’m on track for the usual: machine warm-up first, then grinder dial/verification, then pastry case stocking and labels. Want to run the quick check-in together before you head into your part?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes—please. I’m going to stock and neatly label the pastry case first (dates, names, and the ones that sell out first), then I’ll come right back to verify portafilters and cups and do the real grinder stability check—adjust if anything’s even slightly off. What’s your exact sequence right now so we can line up before opening?"
+        ],
+        [
+          "Maeve Millay",
+          "Perfect—here’s my exact sequence so we stay lined up: first I’ll start machine warm-up to operating temp, then I’ll dial the grinder to the intended starting point and do the non-narrated stability verification (dose check, pass/fail, no eyeballing), then I’ll re-check after any micro-adjust. While you’re labeling, I’ll stage the portafilters and cups for immediate first pulls and keep the pastry labels visible and aligned. Then right before the first tickets at 8:00, I’ll make the one-time call: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Dolores Abernathy",
+          "Great—thanks. I’ll start with the pastry case: I’ll label the dates, names, and put the “sell-out first” quantities right where they’ll be easiest to grab. Then I’ll come straight back to the espresso station to verify portafilters and cups, and I’ll do the real grinder stability check—no eyeballing—adjust if needed and re-check immediately. Before I step into the case, can you confirm: are you staging cups for the first two sizes right away, and are your labels already readable from standing position?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes—cups are staged for the first two sizes right at the pull line, and the labels are readable from standing position. I’ll keep them aligned while I stage the portafilters and then I’ll wait for your grinder stability pass/fail result before we do anything else."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—then I’ll start the pastry case labeling right now, and I’ll keep it tight: dates, names, and the sell-out-first quantities where they’re easiest to grab. Once I’m back at the espresso station, I’ll do the grinder stability pass/fail check and report the result before we make any first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll keep the pastry labels visible and aligned while I stage the portafilters and the cups for the first two sizes. Once you’re back at the espresso station, give me the grinder stability pass/fail report in your order, and I’ll hold before we do any first pulls."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright—starting pastry case labels now: dates, names, and the sell-out-first quantities in the front row. I’ll come back to the espresso station as soon as it’s set, then I’ll give you the grinder stability pass/fail report in order before we touch first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep the portafilters staged and the first two cup sizes ready at the pull line, and I’ll hold until your grinder stability pass/fail report comes back in the exact order. Let me know when you’re back at the espresso station."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’m labeling the front row first—dates, names, and the sell-out-first quantities—then I’ll be right back to the espresso station for the portafilter/cup verification and the real grinder stability pass/fail. I’ll report it to you before we touch first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—I'll keep the portafilters staged and the first two cup sizes at the pull line, and I’ll hold on any first pulls until your grinder stability pass/fail report comes back in order. Call me when you’re back at the espresso station."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m back on the espresso station in a minute—portafilter and cups first, then the grinder stability pass/fail check (no eyeballing). If anything’s even slightly off, I’ll adjust and re-check immediately, and I’ll report the result in order before we touch first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—I'm holding at the pull line. Portafilters are staged, first two cup sizes are ready, and I’ll keep the pastry labels visible and aligned. When you’re back with the grinder stability pass/fail report, give it to me in your exact order and I’ll confirm before we do any first pulls."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—portafilter and cups are verified at the station. I’m doing the grinder stability pass/fail check now (dose check, no eyeballing). If it’s even slightly off, I’ll adjust and re-check immediately—then I’ll report back to you in order before we touch any first pulls."
+        ],
+        [
+          "Maeve Millay",
+          "Copy that—I’m holding at the pull line. Pastry labels stay visible and aligned; portafilters and the first two cup sizes are staged and ready. When you’re done with the grinder stability pass/fail, report in order: dose check method; stability pass/fail; any adjustment made; re-check outcome. Then we’ll proceed only after you confirm."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:31:10"
+  }
+}

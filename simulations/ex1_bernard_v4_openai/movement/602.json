@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m on my way in now—what do you want me to handle first when I get behind the counter?"
+        ],
+        [
+          "Bernard Lowe",
+          "When you get in: start the machine warm-up, check the grinder settings, and make sure the pastry case is stocked and labeled. Then be ready to run the first tickets—no wandering around, Maeve. Is that clear?"
+        ],
+        [
+          "Maeve Millay",
+          "Crystal. Machine warm-up, grinder settings, pastry case stocked and labeled—and I’ll be at the counter ready for the first tickets. I’ll check in as soon as I’m behind the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t “check in” later—report when you’re set: machine stable, grinder dialed, and pastry case ready. If the first ticket comes and you’re still fiddling, we’re going to have a problem."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get in, get the machine warm and stable, confirm the grinder settings, and make sure the pastry case is stocked and labeled—then I’ll report right away before the first tickets start."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m almost there—when you’re set, don’t wait for me to notice. Call it out immediately: “machine stable, grinder dialed, pastry case ready.” Then stand by for the first rush. If anything’s off, fix it before it becomes my problem."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I’ll call out exactly: “machine stable, grinder dialed, pastry case ready” as soon as I’m set—and I won’t wait for you. I’m stepping in now; I’ll be ready for the first tickets."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. I’m walking in now—don’t make me ask twice. When you’re ready, say it, and keep your hands on the work. If the first ticket hits and the machine isn’t stable, that’s on you."
+        ],
+        [
+          "Maeve Millay",
+          "I’m almost at the counter, Bernard. I’ll start the warm-up, dial the grinder, and confirm the pastry case is stocked and labeled—then I’ll call out immediately: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m at the back—start it, don’t stall. And when you call it out, make sure it’s actually stable, not just “close enough.”"
+        ],
+        [
+          "Maeve Millay",
+          "On it, Bernard. I’m starting the warm-up now—machine first, then grinder dial, then I’ll confirm the pastry case is stocked and labeled. As soon as it’s truly stable, I’ll call out: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve—good. Don’t narrate it to me like I’m a child. Just get it done, verify it’s stable, and call it out the moment you’re actually ready. If the grinder’s even slightly off, you fix it before the first ticket—understood?"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m not going to narrate—warm-up first, then grinder dial, then I’ll verify the pastry case is stocked and labeled. As soon as it’s truly stable, I’ll call: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m unlocking and getting the register up—when you’re ready, call it out once. Not “almost,” not “I think.” Once. Then stand by for the first tickets."
+        ],
+        [
+          "Maeve Millay",
+          "Alright—register’s up. I’m starting the machine warm-up now, then I’ll verify the grinder settings and the pastry case labels. Once it’s truly stable, I’ll call it out one time and stand by for the first tickets."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t get cute—when you say it’s stable, I want it verified, not guessed. Once you’re ready, call it out and then keep your hands on the counter. First tickets hit at eight; we’re not improvising."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        46
+      ],
+      "pronunciato": "☕️",
+      "description": "having breakfast and getting ready to leave (preparing coffee or tea for the walk) @ the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a high-stakes opening shift by directing Maeve to warm up the machine, dial and verify the grinder, stock and label the pastry case, and immediately call out “machine stable, grinder dialed, pastry case ready” before the first tickets at eight @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m on my way in now—what do you want me to handle first when I get behind the counter?"
+        ],
+        [
+          "Bernard Lowe",
+          "When you get in: start the machine warm-up, check the grinder settings, and make sure the pastry case is stocked and labeled. Then be ready to run the first tickets—no wandering around, Maeve. Is that clear?"
+        ],
+        [
+          "Maeve Millay",
+          "Crystal. Machine warm-up, grinder settings, pastry case stocked and labeled—and I’ll be at the counter ready for the first tickets. I’ll check in as soon as I’m behind the register."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And don’t “check in” later—report when you’re set: machine stable, grinder dialed, and pastry case ready. If the first ticket comes and you’re still fiddling, we’re going to have a problem."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll get in, get the machine warm and stable, confirm the grinder settings, and make sure the pastry case is stocked and labeled—then I’ll report right away before the first tickets start."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m almost there—when you’re set, don’t wait for me to notice. Call it out immediately: “machine stable, grinder dialed, pastry case ready.” Then stand by for the first rush. If anything’s off, fix it before it becomes my problem."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I’ll call out exactly: “machine stable, grinder dialed, pastry case ready” as soon as I’m set—and I won’t wait for you. I’m stepping in now; I’ll be ready for the first tickets."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. I’m walking in now—don’t make me ask twice. When you’re ready, say it, and keep your hands on the work. If the first ticket hits and the machine isn’t stable, that’s on you."
+        ],
+        [
+          "Maeve Millay",
+          "I’m almost at the counter, Bernard. I’ll start the warm-up, dial the grinder, and confirm the pastry case is stocked and labeled—then I’ll call out immediately: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m at the back—start it, don’t stall. And when you call it out, make sure it’s actually stable, not just “close enough.”"
+        ],
+        [
+          "Maeve Millay",
+          "On it, Bernard. I’m starting the warm-up now—machine first, then grinder dial, then I’ll confirm the pastry case is stocked and labeled. As soon as it’s truly stable, I’ll call out: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve—good. Don’t narrate it to me like I’m a child. Just get it done, verify it’s stable, and call it out the moment you’re actually ready. If the grinder’s even slightly off, you fix it before the first ticket—understood?"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m not going to narrate—warm-up first, then grinder dial, then I’ll verify the pastry case is stocked and labeled. As soon as it’s truly stable, I’ll call: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m unlocking and getting the register up—when you’re ready, call it out once. Not “almost,” not “I think.” Once. Then stand by for the first tickets."
+        ],
+        [
+          "Maeve Millay",
+          "Alright—register’s up. I’m starting the machine warm-up now, then I’ll verify the grinder settings and the pastry case labels. Once it’s truly stable, I’ll call it out one time and stand by for the first tickets."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t get cute—when you say it’s stable, I want it verified, not guessed. Once you’re ready, call it out and then keep your hands on the counter. First tickets hit at eight; we’re not improvising."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:39:20"
+  }
+}

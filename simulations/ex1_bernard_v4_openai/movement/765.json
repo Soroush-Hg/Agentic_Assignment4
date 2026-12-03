@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m here—what do you want me to start with? I can warm up the machine, verify and dial the grinder, and get the pastry case stocked and labeled before the first tickets hit."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t waste time. Warm the machine now, then verify the grinder settings—dial it and confirm stability. Stock and label the pastry case immediately after. Once you’ve verified everything, you will call out exactly: “machine stable, grinder dialed, pastry case ready” once—right before the first tickets at eight. If you stall or guess, you’ll be the one fixing it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll start the machine warm-up now, then I’ll verify and dial the grinder, stock and label the pastry case, and I’ll call out “machine stable, grinder dialed, pastry case ready” exactly once right before eight—no guessing."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And listen—when you verify, you don’t “think” or “hope” it’s stable. You check it, you confirm it, then you say the phrase exactly once. I want the first tickets handled clean at eight, not delayed because you’re still fiddling."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ve got it—machine warm-up first, then I’ll dial and verify the grinder settings, stock and label the pastry case, and once everything checks out, I’ll call out exactly “machine stable, grinder dialed, pastry case ready” one time right before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. When you’re done, don’t hover—get your station ready and be on headset. I’m opening at eight; if the phrase isn’t called only once, exactly as ordered, I’ll assume you didn’t verify and we’ll reset. Now move."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I’m starting the machine warm-up now, then I’ll dial and verify the grinder, stock and label the pastry case, and I’ll be on headset—no hovering. I’ll call the phrase exactly once right before eight, only after everything checks out."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Start the warm-up—then you verify, dial, and stock without drama. I’ll be checking the setup; if anything’s off, you fix it before eight. Keep your eyes on the clock and don’t say the phrase until you’re absolutely sure."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Bernard—warm-up starts now. I’ll verify the grinder dial and stability, then stock and label the pastry case, and I’ll call out exactly once—“machine stable, grinder dialed, pastry case ready”—right before the first tickets at eight. I won’t hover; I’ll be on headset and ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you do that, I’m checking the counter and the pastry case placement—so when you’re done, we don’t waste a second. If the grinder dial isn’t dead-on, don’t “almost” it—fix it before you even think about calling anything out."
+        ],
+        [
+          "Maeve Millay",
+          "Machine warm-up is running now. I’m dialing the grinder and will verify stability before I touch the pastry case—then I’ll stock, label, and call the phrase exactly once right before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—keep it moving. Once the grinder’s verified, you stock and label fast, then get on headset. I don’t want a single second of silence when the first tickets start at eight—phrase once, exactly, and we’re rolling."
+        ],
+        [
+          "Maeve Millay",
+          "Machine warm-up is stable and running through—grinder dialed and I’m verifying the settings now. After I confirm stability, I’ll stock and label the pastry case immediately, then I’ll call out “machine stable, grinder dialed, pastry case ready” exactly once right before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the clock. When you confirm stability, dial it—no “close enough”—then stock and label. After that, you call the phrase exactly once: “machine stable, grinder dialed, pastry case ready.” Not a second early, not a second late. Now finish."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard—grinder dial verified and stability confirmed. Pastry case is stocked and labels are set. I’m going to call it exactly once right before eight: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t repeat it. Get on headset and be ready for the first tickets at eight—if anything drifts, you fix it immediately, not after the fact. I’m opening and I expect clean service from the first pull."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciato": "🚶‍♂️🍳",
+      "description": "walking to Hobbs Cafe and arriving (finishing breakfast and packing belongings) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating pre-opening setup by warming the machine, dialing and verifying grinder stability, stocking and labeling the pastry case, and committing to call out “machine stable, grinder dialed, pastry case ready” exactly once right before the 8:00 first tickets @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m here—what do you want me to start with? I can warm up the machine, verify and dial the grinder, and get the pastry case stocked and labeled before the first tickets hit."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t waste time. Warm the machine now, then verify the grinder settings—dial it and confirm stability. Stock and label the pastry case immediately after. Once you’ve verified everything, you will call out exactly: “machine stable, grinder dialed, pastry case ready” once—right before the first tickets at eight. If you stall or guess, you’ll be the one fixing it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll start the machine warm-up now, then I’ll verify and dial the grinder, stock and label the pastry case, and I’ll call out “machine stable, grinder dialed, pastry case ready” exactly once right before eight—no guessing."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. And listen—when you verify, you don’t “think” or “hope” it’s stable. You check it, you confirm it, then you say the phrase exactly once. I want the first tickets handled clean at eight, not delayed because you’re still fiddling."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ve got it—machine warm-up first, then I’ll dial and verify the grinder settings, stock and label the pastry case, and once everything checks out, I’ll call out exactly “machine stable, grinder dialed, pastry case ready” one time right before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. When you’re done, don’t hover—get your station ready and be on headset. I’m opening at eight; if the phrase isn’t called only once, exactly as ordered, I’ll assume you didn’t verify and we’ll reset. Now move."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I’m starting the machine warm-up now, then I’ll dial and verify the grinder, stock and label the pastry case, and I’ll be on headset—no hovering. I’ll call the phrase exactly once right before eight, only after everything checks out."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Start the warm-up—then you verify, dial, and stock without drama. I’ll be checking the setup; if anything’s off, you fix it before eight. Keep your eyes on the clock and don’t say the phrase until you’re absolutely sure."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Bernard—warm-up starts now. I’ll verify the grinder dial and stability, then stock and label the pastry case, and I’ll call out exactly once—“machine stable, grinder dialed, pastry case ready”—right before the first tickets at eight. I won’t hover; I’ll be on headset and ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you do that, I’m checking the counter and the pastry case placement—so when you’re done, we don’t waste a second. If the grinder dial isn’t dead-on, don’t “almost” it—fix it before you even think about calling anything out."
+        ],
+        [
+          "Maeve Millay",
+          "Machine warm-up is running now. I’m dialing the grinder and will verify stability before I touch the pastry case—then I’ll stock, label, and call the phrase exactly once right before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—keep it moving. Once the grinder’s verified, you stock and label fast, then get on headset. I don’t want a single second of silence when the first tickets start at eight—phrase once, exactly, and we’re rolling."
+        ],
+        [
+          "Maeve Millay",
+          "Machine warm-up is stable and running through—grinder dialed and I’m verifying the settings now. After I confirm stability, I’ll stock and label the pastry case immediately, then I’ll call out “machine stable, grinder dialed, pastry case ready” exactly once right before eight."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the clock. When you confirm stability, dial it—no “close enough”—then stock and label. After that, you call the phrase exactly once: “machine stable, grinder dialed, pastry case ready.” Not a second early, not a second late. Now finish."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard—grinder dial verified and stability confirmed. Pastry case is stocked and labels are set. I’m going to call it exactly once right before eight: “machine stable, grinder dialed, pastry case ready.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t repeat it. Get on headset and be ready for the first tickets at eight—if anything drifts, you fix it immediately, not after the fact. I’m opening and I expect clean service from the first pull."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:06:30"
+  }
+}
