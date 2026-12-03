@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🧾🏪",
+      "description": "opening Hobbs Cafe and starting to manage operations (opening the register, running a test transaction, and verifying receipt printer output at Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores—morning. I’m here a little early. How’s it looking inside? If Bernard’s already swamped, text me what’s most urgent and I’ll jump on the easiest thing to start."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just getting inside now—door’s unlocked. Right now it’s quiet, but I’m not seeing any line yet. I’m going to do the fridge-log and milk level check first, and I’ll stage first-rush cups by the register. If anything spikes, I’ll text you—drinks first if it gets busy, register if tickets start piling. You’re good to start with whatever’s easiest to knock out?"
+        ],
+        [
+          "Maeve Millay",
+          "Perfect—thanks. I’ll clock in when I’m able and get my apron/water ready. If you’re still checking the fridge-log, I can start with something low-stress on the floor—maybe restock cups/lids or prep a couple quick drinks so we’re not waiting if the first rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish the fridge-log and milk level check, then I’ll verify the promo POS button set and staging near the register. If Bernard gives the go, I’ll start the first promo batch—until then, I’m just confirming and setting up. Let me know what you’re seeing on the floor once you’re clocked in."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’m stepping in now—floor looks calm from the doorway. I’ll clock in as soon as the system lets me and start with cups/lids restock near the back station. If you need me to switch to drinks or register, just text me and I’ll pivot fast."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m on the fridge-log and milk level now—then I’ll stage the first-rush cups by the register and do a quick visual on the promo POS button set. If Bernard gives the go, I’ll start the first promo batch right away; until then I’ll keep everything as “verified/setup only.” Text me immediately if you notice the line starting to build or if tickets start piling up."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—thanks. I’m clocking in now; phone stays on. I’ll start on cups/lids restock by the back station and keep an eye on the register area while I do it. If I see the line starting to creep up, I’ll text you right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great—thank you. I’m finishing the fridge-log and milk level check now, then I’ll stage the first-rush cups right by the register and do the quick promo POS button visual. Once I’m done with setup/verification only, I’ll text you if anything changes or if I need you to pivot."
+        ],
+        [
+          "Maeve Millay",
+          "All set—I'm clocked in and I’m heading to the back station now. I’ll restock cups/lids and keep the register area in view while I do it. If the line starts to creep up, I’ll text you right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m finishing the milk level check now—then I’ll stage first-rush cups by the register and do the quick promo POS button visual. Once that’s verified/setup-only, I’ll text you “all set” and we’ll go from there if the floor stays calm."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—I'm at the back station now. I’ve got cups and lids laid out and I’m restocking in the usual order. Register area’s in my peripheral vision—if the line starts to build I’ll text you immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’m finishing the milk level check now—then I’ll stage the first-rush cups by the register and do that quick promo POS button visual. Once I’m done with setup/verification only, I’ll text you “all set.”"
+        ],
+        [
+          "Maeve Millay",
+          "Great—I'm set up here. I’ll keep the cups/lids restock moving and watch the register area. Once you text “all set,” I’ll be ready to pivot to drinks if the line starts to build."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m on the promo POS button visual now—just confirming the set matches what Bernard verified. Milk level check is good, and I’ve got the first-rush cups staged by the register. Once I’m done with this quick visual, I’ll text you “all set.”"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’m keeping the cups/lids restock going and watching the register area—if anything starts to build, I’ll text you right away. Let me know when you’re “all set”."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—promo POS button set visual is matching what Bernard had me verify, and staging is still good. Milk level check is confirmed. I’m going to text you “all set” now—just tell me if the line starts creeping up or if you need me to pivot to drinks/register."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores—morning. I’m here a little early. How’s it looking inside? If Bernard’s already swamped, text me what’s most urgent and I’ll jump on the easiest thing to start."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just getting inside now—door’s unlocked. Right now it’s quiet, but I’m not seeing any line yet. I’m going to do the fridge-log and milk level check first, and I’ll stage first-rush cups by the register. If anything spikes, I’ll text you—drinks first if it gets busy, register if tickets start piling. You’re good to start with whatever’s easiest to knock out?"
+        ],
+        [
+          "Maeve Millay",
+          "Perfect—thanks. I’ll clock in when I’m able and get my apron/water ready. If you’re still checking the fridge-log, I can start with something low-stress on the floor—maybe restock cups/lids or prep a couple quick drinks so we’re not waiting if the first rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish the fridge-log and milk level check, then I’ll verify the promo POS button set and staging near the register. If Bernard gives the go, I’ll start the first promo batch—until then, I’m just confirming and setting up. Let me know what you’re seeing on the floor once you’re clocked in."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’m stepping in now—floor looks calm from the doorway. I’ll clock in as soon as the system lets me and start with cups/lids restock near the back station. If you need me to switch to drinks or register, just text me and I’ll pivot fast."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m on the fridge-log and milk level now—then I’ll stage the first-rush cups by the register and do a quick visual on the promo POS button set. If Bernard gives the go, I’ll start the first promo batch right away; until then I’ll keep everything as “verified/setup only.” Text me immediately if you notice the line starting to build or if tickets start piling up."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—thanks. I’m clocking in now; phone stays on. I’ll start on cups/lids restock by the back station and keep an eye on the register area while I do it. If I see the line starting to creep up, I’ll text you right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great—thank you. I’m finishing the fridge-log and milk level check now, then I’ll stage the first-rush cups right by the register and do the quick promo POS button visual. Once I’m done with setup/verification only, I’ll text you if anything changes or if I need you to pivot."
+        ],
+        [
+          "Maeve Millay",
+          "All set—I'm clocked in and I’m heading to the back station now. I’ll restock cups/lids and keep the register area in view while I do it. If the line starts to creep up, I’ll text you right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m finishing the milk level check now—then I’ll stage first-rush cups by the register and do the quick promo POS button visual. Once that’s verified/setup-only, I’ll text you “all set” and we’ll go from there if the floor stays calm."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—I'm at the back station now. I’ve got cups and lids laid out and I’m restocking in the usual order. Register area’s in my peripheral vision—if the line starts to build I’ll text you immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’m finishing the milk level check now—then I’ll stage the first-rush cups by the register and do that quick promo POS button visual. Once I’m done with setup/verification only, I’ll text you “all set.”"
+        ],
+        [
+          "Maeve Millay",
+          "Great—I'm set up here. I’ll keep the cups/lids restock moving and watch the register area. Once you text “all set,” I’ll be ready to pivot to drinks if the line starts to build."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m on the promo POS button visual now—just confirming the set matches what Bernard verified. Milk level check is good, and I’ve got the first-rush cups staged by the register. Once I’m done with this quick visual, I’ll text you “all set.”"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’m keeping the cups/lids restock going and watching the register area—if anything starts to build, I’ll text you right away. Let me know when you’re “all set”."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—promo POS button set visual is matching what Bernard had me verify, and staging is still good. Milk level check is confirmed. I’m going to text you “all set” now—just tell me if the line starts creeping up or if you need me to pivot to drinks/register."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:55:20"
+  }
+}

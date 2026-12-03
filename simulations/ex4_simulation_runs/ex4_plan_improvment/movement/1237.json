@@ -1,0 +1,99 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a morning promo readiness check by confirming register/receipt output, completing fridge-log and milk level verification, staging first-rush cups, validating promo POS button set and promo screen wording, then issuing “all set” for Maeve’s go/no-go and calling “stop” if any wording or build-order/syrup pump inconsistencies appear @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. I’m heading in—did you finish the register and the final checks? I’ll get the fridge-log and milk level check done, stage the first-rush cups by the register, and then verify the promo POS button set and the promo screen wording before I start anything. If you need me to jump in anywhere, tell me where Maeve is most covered."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. Yes—I’ve finished the register and the final checks, and I’m set at the counter with the receipt printer output verified. Go ahead with the fridge-log, milk level, and stage the first-rush cups by the register, then do your promo POS button set + promo screen wording verification.\n\nOnce you give me the all-clear on those three (fridge log, milk level, and first-rush staging), I’ll give Maeve the go/no-go for the first promo batch. Keep an eye on the first two builds for any promo-screen wording changes or syrup pump/build-order inconsistencies—if anything looks off, call “stop” immediately and I’ll pivot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it, Bernard. I’ll start with the fridge-log and milk level check now, then stage the first-rush cups by the register. After that, I’ll verify the promo POS button set and the promo screen wording—then I’ll text you “all set” for the go/no-go. I’ll watch the first two builds closely and call “stop” immediately if anything changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect. I’ll stay at the counter and keep an eye on the register/receipt output. Once you text “all set,” I’ll give Maeve the go/no-go for the first promo batch—otherwise we hold. If you see anything off on the promo screen or syrup pump/build order, call “stop” right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Bernard. I’m on it—fridge-log first, then milk level, then I’ll stage the first-rush cups right by the register. After that I’ll verify the promo POS button set and the promo screen wording, and I’ll text you “all set” before we start the first batch."
+        ],
+        [
+          "Bernard Lowe",
+          "Great—thanks. I’m watching the register and the receipt/label prints from here. When you’re done with the fridge log, milk level, and first-rush staging, text me “all set,” and I’ll immediately give Maeve the go/no-go for the first promo batch. If anything on the promo screen looks different, or if the build order/syrup pump count doesn’t match, call “stop” right away—no hesitation."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—starting fridge-log and milk level now, then I’ll stage the first-rush cups by the register. Once I’ve verified the promo POS button set and the promo screen wording, I’ll text you “all set.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good—take your time and do it in that order. I’m staying right here at the counter watching the receipt/label output. When you’re done with the fridge log, milk level, and first-rush staging, and then the promo POS + screen wording, text me “all set.” If anything looks off, call “stop” immediately and we’ll pivot."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright—fridge-log and milk level are in progress now. I’ll stage the first-rush cups by the register right after, then I’ll verify the promo POS button set and the promo screen wording. Once those three are green, I’ll text you “all set” for the go/no-go."
+        ],
+        [
+          "Bernard Lowe",
+          "Thanks, Dolores. I’m right here at the counter—watching the receipt/label output. Once you’ve staged the first-rush cups and you’re done with the promo POS + screen wording, text me “all set.” If you see anything that doesn’t match the verified setup, call “stop” immediately and we’ll pause before Maeve starts the first promo batch."
+        ],
+        [
+          "Dolores Abernathy",
+          "Fridge-log and milk level are almost wrapped—then I’ll stage the first-rush cups right by the register. After that I’ll verify the promo POS button set and the promo screen wording, and I’ll text you “all set” as soon as those three are green."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect—take your time. Once the fridge-log, milk level, and first-rush cup staging are done, then when you’ve verified the promo POS button set and the promo screen wording, text me “all set.” I’ll be right here at the counter watching the receipt/label output; if anything looks different, call “stop” immediately so we can pivot before Maeve starts the first promo batch."
+        ],
+        [
+          "Dolores Abernathy",
+          "Bernard—fridge-log and milk level are both green. I’m staging the first-rush cups right by the register now, then I’ll verify the promo POS button set and the promo screen wording. As soon as those are confirmed, I’ll text you “all set”."
+        ],
+        [
+          "Bernard Lowe",
+          "Got it, Dolores—thanks. Once the first-rush cups are staged and you’ve confirmed the promo POS button set + promo screen wording, text me “all set.” I’ll be ready to immediately give Maeve the go/no-go for the first promo batch, and I’m watching the receipt/label output from here. If anything looks off, call “stop” right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—first-rush cups staged by the register. I’m going to verify the promo POS button set and the promo screen wording now, and I’ll text you “all set” as soon as both match what we checked. If anything even looks different, I’ll call “stop” immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect, Dolores—take your time. I’m watching the receipt/label output here. Once you confirm the promo POS button set and the promo screen wording (and after the first-rush cups are staged), text me “all set” and I’ll give Maeve the go/no-go for the first promo batch immediately. If anything looks even slightly different, call “stop” right away so we can pivot."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "serving customers at the counter and making drinks (checking espresso machine steam pressure) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:25:10"
+  }
+}

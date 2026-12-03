@@ -1,0 +1,2972 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Dolores Abernathy",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Dolores Abernathy's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:00 am, walk to Hobbs Cafe at 7:00 am, arrive and get ready for work at 8:00 am, work as a barista at Hobbs Cafe from 8:00 am to 4:00 pm, go straight back to her room at 4:00 pm, read in her room from 4:00 pm to 6:00 pm, have dinner at 6:00 pm, read in her room from 6:00 pm to 10:00 pm, work on the computer in her room from 10:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Dolores Abernathy's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:00 am, walk to Hobbs Cafe at 7:00 am, arrive and get ready for work at 8:00 am, work as a barista at Hobbs Cafe from 8:00 am to 4:00 pm, go straight back to her room at 4:00 pm, read in her room from 4:00 pm to 6:00 pm, have dinner at 6:00 pm, read in her room from 6:00 pm to 10:00 pm, work on the computer in her room from 10:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Dolores Abernathy's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:00 am, walk to Hobbs Cafe at 7:00 am, arrive and get ready for work at 8:00 am, work as a barista at Hobbs Cafe from 8:00 am to 4:00 pm, go straight back to her room at 4:00 pm, read in her room from 4:00 pm to 6:00 pm, have dinner at 6:00 pm, read in her room from 6:00 pm to 10:00 pm, work on the computer in her room from 10:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:25:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet",
+    "predicate": "storing",
+    "object": "clothes",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is being used for storing clothes",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is being used for storing clothes",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:closet is being used for storing clothes",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "closet",
+      "clothes"
+    ],
+    "filling": null
+  },
+  "node_100": {
+    "node_count": 100,
+    "type_count": 66,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:40",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_101": {
+    "node_count": 101,
+    "type_count": 5,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 10:04:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "original_description": "coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "embedding_key": "coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Hi Bernard—sorry, I’m here. I can finish the fridge-log and milk level check, then stage the first-rush cups by the register and verify the promo POS button set. Just tell me when you’re ready for the go on the first promo batch."
+      ],
+      [
+        "Bernard Lowe",
+        "Morning, Dolores—thanks. Quick check: fridge-log is complete, milk level looks good, and first-rush cups are staged by the register. Promo POS button set matches what we verified. You’re clear—go ahead and start the first promo batch. I’ll watch the first two builds closely for any promo-screen or syrup pump count/build-order inconsistencies."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—starting the first promo batch now. I’ll visually confirm the promo screen build order and syrup pump count for the first two builds, and I’ll stop/flag immediately if anything doesn’t match what we verified. Let me know if you need me to pivot to register or drinks."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect—thank you. I’m going to stay right here at the counter and watch the first two builds. If the promo screen or pump/build order looks even slightly off, call it immediately and I’ll pause the batch and we’ll re-check."
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it. First build starting—I'll confirm the promo-screen build order and syrup pump count as it runs, then again on the second build. If anything even slightly mismatches, I’ll call you right away and pause."
+      ],
+      [
+        "Bernard Lowe",
+        "Great—I'm watching the first two builds on my end. Keep an eye on the promo screen wording and the syrup pump count/build order as they run; if you see anything off, call “stop” immediately and I’ll pause the batch while we re-check."
+      ],
+      [
+        "Dolores Abernathy",
+        "First build is live on my end—promo screen wording looks consistent, and the syrup pump count/build order matches what we verified. I’ll confirm again at the second build and call you immediately if anything shifts."
+      ],
+      [
+        "Bernard Lowe",
+        "Thanks, Dolores—second build in progress on my end too. Keep me posted as soon as you confirm the promo screen wording and syrup pump count/build order match again; once you give the all-clear, we’ll roll forward normally with the rest of the batch."
+      ],
+      [
+        "Dolores Abernathy",
+        "Second build just completed on my end—promo screen wording matches and the syrup pump count/build order is still consistent with what we verified. All-clear to roll forward normally?"
+      ],
+      [
+        "Bernard Lowe",
+        "Yes—thank you, Dolores. All-clear received. Roll forward normally with the rest of the promo batch. I’ll stay here and keep an eye on the screen and pump/build order as you continue."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Bernard. I’ll keep monitoring the promo screen and the syrup pump count/build order as the batch continues, and I’ll call “stop” immediately if anything even slightly shifts."
+      ],
+      [
+        "Bernard Lowe",
+        "Great—thanks. I’m going to keep an eye on the next couple builds from here and do a quick spot-check on the receipt/labels as they print. If anything drifts, call it immediately; otherwise, keep rolling and pivot to register/drinks if the line starts building."
+      ],
+      [
+        "Dolores Abernathy",
+        "Understood. I’ll keep monitoring the promo screen wording and syrup pump count/build order on every build from here, and I’ll do a quick spot-check on any labels/receipts that print. If the line starts building or anything shifts, I’ll call “stop” right away and we’ll pivot to register/drinks as needed."
+      ],
+      [
+        "Bernard Lowe",
+        "Awesome—thank you, Dolores. I’ll do a quick spot-check on the first few receipts/labels that print from the ongoing batch, then I’ll step in briefly to confirm the register is ready in case we need to pivot. Keep calling out anything that even looks slightly off on the promo screen or syrup pump/build order."
+      ],
+      [
+        "Dolores Abernathy",
+        "Will do, Bernard. I’m watching the promo screen wording and the syrup pump count/build order on each build, and I’ll spot-check the labels/receipts as they print. If the line starts building or anything even slightly shifts, I’ll call “stop” right away and we’ll pivot to register/drinks as you direct."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect—thanks, Dolores. I’ll start the receipt/label spot-check on the next two prints and confirm the register is standing by. Keep calling out any promo-screen wording or syrup pump/build-order drift immediately; otherwise we’ll keep rolling."
+      ]
+    ]
+  },
+  "node_102": {
+    "node_count": 102,
+    "type_count": 67,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "original_description": "Dolores Abernathy is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "embedding_key": "Dolores Abernathy is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_101"
+    ]
+  },
+  "node_103": {
+    "node_count": 103,
+    "type_count": 68,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:50",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "original_description": "Bernard Lowe is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "embedding_key": "Bernard Lowe is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_104": {
+    "node_count": 104,
+    "type_count": 69,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:12:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "checking",
+    "object": "espresso machine steam pressure",
+    "description": "Maeve Millay is serving customers at the counter and making drinks (checking espresso machine steam pressure)",
+    "original_description": "Maeve Millay is serving customers at the counter and making drinks (checking espresso machine steam pressure)",
+    "embedding_key": "Maeve Millay is serving customers at the counter and making drinks (checking espresso machine steam pressure)",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "espresso machine steam pressure"
+    ],
+    "filling": null
+  },
+  "node_105": {
+    "node_count": 105,
+    "type_count": 70,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:13:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being used for",
+    "object": "drink preparation",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for drink preparation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for drink preparation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for drink preparation",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "drink preparation"
+    ],
+    "filling": null
+  },
+  "node_106": {
+    "node_count": 106,
+    "type_count": 28,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:13:50",
+    "expiration": "2023-03-15 10:13:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "monitoring",
+    "object": "promo screen wording and syrup pump count/build order on every build",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to monitor the promo screen wording and the syrup pump count/build order on every build, visually confirm the first two builds and again at the second build, call “stop” immediately and be ready to pivot to register/drinks if anything even slightly shifts, and continue spot-checking labels/receipts as they print while the promo batch rolls forward normally after the all-clear.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to monitor the promo screen wording and the syrup pump count/build order on every build, visually confirm the first two builds and again at the second build, call “stop” immediately and be ready to pivot to register/drinks if anything even slightly shifts, and continue spot-checking labels/receipts as they print while the promo batch rolls forward normally after the all-clear.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to monitor the promo screen wording and the syrup pump count/build order on every build, visually confirm the first two builds and again at the second build, call “stop” immediately and be ready to pivot to register/drinks if anything even slightly shifts, and continue spot-checking labels/receipts as they print while the promo batch rolls forward normally after the all-clear.",
+    "poignancy": 6,
+    "valence": -5,
+    "keywords": [
+      "dolores abernathy",
+      "monitoring",
+      "promo screen wording and syrup pump count/build order on every build"
+    ],
+    "filling": null
+  },
+  "node_107": {
+    "node_count": 107,
+    "type_count": 29,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:13:50",
+    "expiration": "2023-03-15 10:13:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "found it noteworthy that",
+    "object": "the promo screen wording and the syrup pump count/build order remained consistent with what they had been verified on both the first and second builds",
+    "description": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo screen wording and the syrup pump count/build order remained consistent with what they had been verified on both the first and second builds, allowing them to roll forward normally.",
+    "original_description": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo screen wording and the syrup pump count/build order remained consistent with what they had been verified on both the first and second builds, allowing them to roll forward normally.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo screen wording and the syrup pump count/build order remained consistent with what they had been verified on both the first and second builds, allowing them to roll forward normally.",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "found it noteworthy that",
+      "the promo screen wording and the syrup pump count/build order remained consistent with what they had been verified on both the first and second builds"
+    ],
+    "filling": null
+  },
+  "node_108": {
+    "node_count": 108,
+    "type_count": 71,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_109": {
+    "node_count": 109,
+    "type_count": 72,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "behind",
+    "object": "idle",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "preparing",
+    "object": "dorm kitchen",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (preparing breakfast items in the dorm kitchen)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (preparing breakfast items in the dorm kitchen)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (preparing breakfast items in the dorm kitchen)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "dorm kitchen"
+    ],
+    "filling": null
+  },
+  "node_110": {
+    "node_count": 110,
+    "type_count": 73,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessible to",
+    "object": "staff",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "staff"
+    ],
+    "filling": null
+  },
+  "node_111": {
+    "node_count": 111,
+    "type_count": 74,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "original_description": "Bernard Lowe is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "embedding_key": "Bernard Lowe is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "poignancy": 5,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_112": {
+    "node_count": 112,
+    "type_count": 75,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "original_description": "Maeve Millay is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "embedding_key": "Maeve Millay is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "poignancy": 4,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_113": {
+    "node_count": 113,
+    "type_count": 76,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:17:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is being prepared",
+    "object": "for work",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for work",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for work",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for work",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "for work"
+    ],
+    "filling": null
+  },
+  "node_114": {
+    "node_count": 114,
+    "type_count": 77,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:22:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being turned on",
+    "object": "equipment",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is equipment being turned on",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is equipment being turned on",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is equipment being turned on",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "equipment"
+    ],
+    "filling": null
+  },
+  "node_115": {
+    "node_count": 115,
+    "type_count": 78,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:25:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "unattended",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "poignancy": 6,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "unattended"
+    ],
+    "filling": null
+  },
+  "node_116": {
+    "node_count": 116,
+    "type_count": 79,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:25:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "in use for",
+    "object": "drink preparation",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use for drink preparation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use for drink preparation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use for drink preparation",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "drink preparation"
+    ],
+    "filling": null
+  },
+  "node_117": {
+    "node_count": 117,
+    "type_count": 80,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:25:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "is",
+    "object": "vacant",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is vacant",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is vacant",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is vacant",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bed",
+      "vacant"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:35:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "eating",
+    "object": "breakfast at the dorm dining area",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (eating breakfast at the dorm dining area)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (eating breakfast at the dorm dining area)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (eating breakfast at the dorm dining area)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast at the dorm dining area"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "packing",
+    "object": "a small bag for work",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (packing a small bag for work)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (packing a small bag for work)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (packing a small bag for work)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "a small bag for work"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "vacated",
+    "object": "bed",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is vacated",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is vacated",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is vacated",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bed",
+      "bed"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:45:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (checking the time and grabbing a water bottle)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (checking the time and grabbing a water bottle)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (checking the time and grabbing a water bottle)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:45:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "is",
+    "object": "occupied",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is occupied",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "bed",
+      "occupied"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:50:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "reviewing",
+    "object": "the day plan",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (reviewing the day plan while standing by the dorm door)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (reviewing the day plan while standing by the dorm door)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (reviewing the day plan while standing by the dorm door)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "the day plan"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:50:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk",
+    "predicate": "being reviewed",
+    "object": "review",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk is being reviewed",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk is being reviewed",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk is being reviewed",
+    "poignancy": 4,
+    "valence": -3,
+    "keywords": [
+      "desk",
+      "review"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Dolores Abernathy is sleeping",
+    "original_description": "Dolores Abernathy is sleeping",
+    "embedding_key": "Dolores Abernathy is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:55:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "leaving",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (leaving the dorm for Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (leaving the dorm for Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (leaving the dorm for Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "having breakfast (clearing)",
+    "object": "breakfast area on the dorm table",
+    "description": "Dolores Abernathy is having breakfast (clearing the breakfast area on the dorm table)",
+    "original_description": "Dolores Abernathy is having breakfast (clearing the breakfast area on the dorm table)",
+    "embedding_key": "Dolores Abernathy is having breakfast (clearing the breakfast area on the dorm table)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast area on the dorm table"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:02:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (choosing breakfast items)",
+    "original_description": "Maeve Millay is having breakfast (choosing breakfast items)",
+    "embedding_key": "Maeve Millay is having breakfast (choosing breakfast items)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:02:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady",
+    "original_description": "coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady",
+    "embedding_key": "coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Morning, Maeve. You picked the same thing again—are you feeling okay about the shift today? I’m heading to Hobbs Cafe right after I finish packing."
+      ],
+      [
+        "Maeve Millay",
+        "Morning, Dolores—yeah, I’m okay. I just… defaulted to it because it’s quick, and I didn’t want to be late getting my things together. How’s your morning going—are you feeling ready for the rush at Hobbs?"
+      ],
+      [
+        "Dolores Abernathy",
+        "I’m… mostly ready. Just finishing up, double-checking my bag, and then I’ll head over. Bernard’s probably going to be busy, so I’m trying to keep my head down and be useful. Are you all set with your order—anything you want to swap before we clock in?"
+      ],
+      [
+        "Maeve Millay",
+        "I’m good, thank you. I’ve got my usual—just need to grab my apron and head out. If Bernard’s slammed, I can cover whatever’s easiest to start with; I’ll stay calm, promise. Safe trip over—see you at Hobbs."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Maeve. I’ll be there in a bit—just grabbing my water and making sure I’ve got everything. And hey… if Bernard starts throwing curveballs, we’ll handle it like we always do: keep moving, keep our heads down. See you at Hobbs."
+      ],
+      [
+        "Maeve Millay",
+        "Thanks, Dolores. I’ll grab my apron now—then I’m heading out too. If Bernard gives us anything weird, just tell me what you need and I’ll slot in wherever—okay?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yeah—okay. And if you notice Bernard needs an extra hand right away, just point me toward what’s most urgent. I’ll be at Hobbs in a few minutes. Take care, Maeve."
+      ],
+      [
+        "Maeve Millay",
+        "I will—thanks. I’m heading out as soon as I grab my apron and my water. See you at Hobbs, Dolores."
+      ],
+      [
+        "Dolores Abernathy",
+        "I will. And—thanks for being ready to cover wherever. I’ll see you when we clock in at Hobbs."
+      ],
+      [
+        "Maeve Millay",
+        "Okay—thank you, Dolores. I’m grabbing my apron and water now. See you at Hobbs."
+      ],
+      [
+        "Dolores Abernathy",
+        "Right—see you at Hobbs. And hey, if you get there first and Bernard’s already swamped, just tell me what you need me on first. I’ll jump in."
+      ],
+      [
+        "Maeve Millay",
+        "Got it. I’ll text you if I get there and Bernard’s already slammed—otherwise I’ll just see you when we clock in. Thanks again, Dolores. See you at Hobbs."
+      ],
+      [
+        "Dolores Abernathy",
+        "Perfect—thank you, Maeve. I’m almost done here too. I’ll head out for Hobbs now, and we’ll coordinate once we’re both there. See you soon."
+      ],
+      [
+        "Maeve Millay",
+        "Thanks, Dolores. I’m just finishing up—apron, water, and then I’m out the door. I’ll see you at Hobbs when we clock in."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—thanks, Maeve. I’m heading out to Hobbs now too. Let’s keep it simple and steady once we’re there, yeah? See you when we clock in."
+      ],
+      [
+        "Maeve Millay",
+        "Yeah—simple and steady. I’m locking up my stuff now and heading out to Hobbs. If Bernard’s already swamped when I get there, I’ll tell you what’s most urgent as soon as I can. See you at Hobbs."
+      ]
+    ]
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:02:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady",
+    "original_description": "Dolores Abernathy is coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady",
+    "embedding_key": "Dolores Abernathy is coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady",
+    "poignancy": 4,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_23"
+    ]
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:02:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady",
+    "original_description": "Maeve Millay is coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady",
+    "embedding_key": "Maeve Millay is coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:07:50",
+    "expiration": "2023-03-15 08:07:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "needs to remember to head to",
+    "object": "Hobbs Cafe",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to head to Hobbs Cafe after packing, coordinate with Maeve on arrival, and be ready to jump in on whatever Bernard needs most urgently if he is swamped.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to head to Hobbs Cafe after packing, coordinate with Maeve on arrival, and be ready to jump in on whatever Bernard needs most urgently if he is swamped.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to head to Hobbs Cafe after packing, coordinate with Maeve on arrival, and be ready to jump in on whatever Bernard needs most urgently if he is swamped.",
+    "poignancy": 6,
+    "valence": -1,
+    "keywords": [
+      "dolores abernathy",
+      "needs to remember to head to",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:07:50",
+    "expiration": "2023-03-15 08:07:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "found it noteworthy that",
+    "object": "wherever Bernard needed help first",
+    "description": "Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve was ready to cover wherever Bernard needed help first if he was already swamped.",
+    "original_description": "Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve was ready to cover wherever Bernard needed help first if he was already swamped.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve was ready to cover wherever Bernard needed help first if he was already swamped.",
+    "poignancy": 3,
+    "valence": 4,
+    "keywords": [
+      "dolores abernathy",
+      "found it noteworthy that",
+      "wherever bernard needed help first"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:08:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is having breakfast (preparing a simple breakfast plate at the dorm kitchen)",
+    "original_description": "Dolores Abernathy is having breakfast (preparing a simple breakfast plate at the dorm kitchen)",
+    "embedding_key": "Dolores Abernathy is having breakfast (preparing a simple breakfast plate at the dorm kitchen)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:08:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+    "predicate": "in use for",
+    "object": "breakfast preparation",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is in use for breakfast preparation",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is in use for breakfast preparation",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is in use for breakfast preparation",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "cooking area",
+      "breakfast preparation"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "is",
+    "object": "occupied",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is occupied",
+    "poignancy": 6,
+    "valence": -3,
+    "keywords": [
+      "bed",
+      "occupied"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:18:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:23:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having breakfast",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (preparing breakfast in dorm kitchen)",
+    "original_description": "Maeve Millay is having breakfast (preparing breakfast in dorm kitchen)",
+    "embedding_key": "Maeve Millay is having breakfast (preparing breakfast in dorm kitchen)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:27:50",
+    "expiration": "2023-03-15 08:27:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "text",
+    "object": "Maeve",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to text Maeve immediately after she checks in at Hobbs with the most urgent need—drinks first if the line is long or register first if tickets are piling up—especially if Bernard is overwhelmed.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to text Maeve immediately after she checks in at Hobbs with the most urgent need—drinks first if the line is long or register first if tickets are piling up—especially if Bernard is overwhelmed.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to text Maeve immediately after she checks in at Hobbs with the most urgent need—drinks first if the line is long or register first if tickets are piling up—especially if Bernard is overwhelmed.",
+    "poignancy": 7,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "text",
+      "maeve"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:27:50",
+    "expiration": "2023-03-15 08:27:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "found it noteworthy that Maeve was prepared to cover whichever role was most urgent at Hobbs",
+    "object": "either drinks or the register",
+    "description": "Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve was prepared to cover whichever role was most urgent at Hobbs—either drinks or the register—based on how the first rush went.",
+    "original_description": "Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve was prepared to cover whichever role was most urgent at Hobbs—either drinks or the register—based on how the first rush went.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve was prepared to cover whichever role was most urgent at Hobbs—either drinks or the register—based on how the first rush went.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "found it noteworthy that maeve was prepared to cover whichever role was most urgent at hobbs",
+      "either drinks or the register"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:28:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (preparing breakfast in dorm kitchen)",
+    "original_description": "Maeve Millay is having breakfast (preparing breakfast in dorm kitchen)",
+    "embedding_key": "Maeve Millay is having breakfast (preparing breakfast in dorm kitchen)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:28:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:28:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+    "predicate": "being used for",
+    "object": "breakfast preparation",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is being used for breakfast preparation",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is being used for breakfast preparation",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is being used for breakfast preparation",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cooking area",
+      "breakfast preparation"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:30:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (eating breakfast at dining table)",
+    "original_description": "Maeve Millay is having breakfast (eating breakfast at dining table)",
+    "embedding_key": "Maeve Millay is having breakfast (eating breakfast at dining table)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "being used for",
+    "object": "drinking water",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used for drinking water",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used for drinking water",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used for drinking water",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "drinking water"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is having breakfast (drinking water and taking a short pause)",
+    "original_description": "Dolores Abernathy is having breakfast (drinking water and taking a short pause)",
+    "embedding_key": "Dolores Abernathy is having breakfast (drinking water and taking a short pause)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "sitting up",
+    "object": "bed",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (waking up and sitting up in bed)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (waking up and sitting up in bed)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (waking up and sitting up in bed)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "bed"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:37:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "being cleaned",
+    "object": "kitchen sink",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being cleaned",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being cleaned",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being cleaned",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "kitchen sink"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:40:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "rinsing",
+    "object": "dishes",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used to rinse dishes",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used to rinse dishes",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used to rinse dishes",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "dishes"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:45:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "washing",
+    "object": "dishes",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used for washing dishes",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used for washing dishes",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used for washing dishes",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "dishes"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:47:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "is",
+    "object": "unused",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "unused"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:52:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+    "predicate": "accessing",
+    "object": "food",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being accessed for food",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being accessed for food",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being accessed for food",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "food"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "packing",
+    "object": "to-go snack for cafe shift",
+    "description": "Maeve Millay is having breakfast (packing a to-go snack for cafe shift)",
+    "original_description": "Maeve Millay is having breakfast (packing a to-go snack for cafe shift)",
+    "embedding_key": "Maeve Millay is having breakfast (packing a to-go snack for cafe shift)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "to-go snack for cafe shift"
+    ],
+    "filling": null
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:55:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed",
+    "original_description": "coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed",
+    "embedding_key": "coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Morning, Maeve. I’m just finishing up my little snack for the walk—are you all set for the shift handoff? I’ll text you as soon as I check in at Hobbs with whatever looks most urgent first (drinks if the line’s long, register if tickets are piling up), especially if Bernard’s swamped."
+      ],
+      [
+        "Maeve Millay",
+        "Morning, Dolores. Yeah—I’m all set for the handoff. I’ve got my apron and water, phone on, and I’ll be at Hobbs a little before eight. Text me as soon as you’re checked in and I’ll jump on the most urgent thing first."
+      ],
+      [
+        "Dolores Abernathy",
+        "Perfect—thanks. I’m heading out after I grab my water bottle. I’ll text you the moment I’m checked in at Hobbs with what’s most urgent, and if Bernard looks overwhelmed I’ll jump straight in where you tell me."
+      ],
+      [
+        "Maeve Millay",
+        "Great—thank you. I’ll head out as soon as I finish packing this up. If you get there and it’s calm, just send me what you want me to start with anyway; otherwise I’ll wait for your text and jump in right away."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Maeve. I’ll be there around eight—if it’s calm I’ll check in with Bernard first, but otherwise I’ll go straight to whichever you tell me to cover. See you at Hobbs."
+      ],
+      [
+        "Maeve Millay",
+        "Sounds good, Dolores. I’ll be by the door with my stuff once I’m done here—see you at Hobbs."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—then I’ll head out now. I’ll text you the moment I’m checked in at Hobbs with what’s most urgent, and we’ll keep it steady. See you soon."
+      ],
+      [
+        "Maeve Millay",
+        "Alright—thanks, Dolores. Have a good walk over. I’ll be by the door as soon as I’m done here, and I’ll keep my phone on for your text."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Maeve. I’m heading out now—see you at Hobbs."
+      ],
+      [
+        "Maeve Millay",
+        "Got it—thanks, Dolores. Text me when you’re checked in, and we’ll keep it calm. See you at Hobbs."
+      ]
+    ]
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed",
+    "original_description": "Dolores Abernathy is coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed",
+    "embedding_key": "Dolores Abernathy is coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed",
+    "poignancy": 4,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_46"
+    ]
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed",
+    "original_description": "Maeve Millay is coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed",
+    "embedding_key": "Maeve Millay is coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:58:50",
+    "expiration": "2023-03-15 08:58:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "text",
+    "object": "Maeve",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to text Maeve as soon as she checks in at Hobbs around eight with what looks most urgent (drinks if the line is long, register if tickets are piling up), and if Bernard seems overwhelmed she should jump in where Maeve directs.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to text Maeve as soon as she checks in at Hobbs around eight with what looks most urgent (drinks if the line is long, register if tickets are piling up), and if Bernard seems overwhelmed she should jump in where Maeve directs.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to text Maeve as soon as she checks in at Hobbs around eight with what looks most urgent (drinks if the line is long, register if tickets are piling up), and if Bernard seems overwhelmed she should jump in where Maeve directs.",
+    "poignancy": 7,
+    "valence": -3,
+    "keywords": [
+      "dolores abernathy",
+      "text",
+      "maeve"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (stretching and clearing sleep from eyes)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (stretching and clearing sleep from eyes)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (stretching and clearing sleep from eyes)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:58:50",
+    "expiration": "2023-03-15 08:58:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "found it noteworthy that",
+    "object": "None",
+    "description": "Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve Millay was prepared to arrive at Hobbs before eight with her apron and phone on, ready to handle the most urgent tasks first.",
+    "original_description": "Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve Millay was prepared to arrive at Hobbs before eight with her apron and phone on, ready to handle the most urgent tasks first.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve Millay was prepared to arrive at Hobbs before eight with her apron and phone on, ready to handle the most urgent tasks first.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "found it noteworthy that",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:59:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "having breakfast",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is having breakfast (getting breakfast items ready for later and putting everything away)",
+    "original_description": "Dolores Abernathy is having breakfast (getting breakfast items ready for later and putting everything away)",
+    "embedding_key": "Dolores Abernathy is having breakfast (getting breakfast items ready for later and putting everything away)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:59:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:common room:common room table",
+    "predicate": "tidied and",
+    "object": "being put away",
+    "description": "the Ville:Dorm for Oak Hill College:common room:common room table is being tidied and put away",
+    "original_description": "the Ville:Dorm for Oak Hill College:common room:common room table is being tidied and put away",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:common room:common room table is being tidied and put away",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "common room table",
+      "being put away"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (leaving the dorm room)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (leaving the dorm room)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (leaving the dorm room)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:15:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:15:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "original_description": "coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "embedding_key": "coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Morning, Dolores. You’re right on time—go ahead and clock in when you get inside. I’m doing a quick check of the fridge temps and restocking the back, then I’ll run you through today’s prep list. Anything you need before you start?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Morning, Bernard. Thanks—clocking in now. Um, just—if you can—tell me what looks most urgent right off the bat today. I’m ready to jump in wherever you need me first."
+      ],
+      [
+        "Bernard Lowe",
+        "Good—thanks. First priority: pull the espresso shots for the morning calibration (make sure the grinder’s set and the portafilters are clean), then check we’ve got enough milk and cups for the first rush. After that, prep the afternoon pastry case—there are a couple items we’ll need to rotate and label. \n\nBefore you start: do a quick visual on the POS buttons for the new promo drink—if anything looks off, tell me right away. Otherwise, I’ll have you jump on milk restock and cup staging while I finish the fridge log. Sound good?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes—sound good. I’ll do the quick POS visual first, then I’ll start with milk restock and cup staging while you finish the fridge log. Anything specific you want me to watch for on the promo drink besides the buttons?"
+      ],
+      [
+        "Bernard Lowe",
+        "Good question—besides the buttons, just watch the drink build order on the screen and make sure the recipe calls for the right syrup pump count. If the modifier options look mismatched, flag it before you make the first one. Otherwise, you’re set. I’ll finish the fridge log and be right back to confirm the milk/cup staging is lined up for the first rush."
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it—POS buttons, then I’ll watch the build order on the screen and double-check the syrup pump count and any modifier mismatches before the first promo drink. I’m going to start with the milk restock and cup staging once I’ve done that visual, and I’ll flag anything that looks off right away."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect. One more thing—when you’re staging cups, keep the first-rush stack closest to the register so we don’t have to reach across the counter. I’ll be at the fridge log for a minute; holler if the promo drink screen looks inconsistent or if the syrup pump count doesn’t match the recipe."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—thanks. I’m going to do the quick POS visual now, then I’ll start staging the first-rush cups closest to the register. I’ll flag any modifier mismatches or anything off on the promo drink screen immediately."
+      ],
+      [
+        "Bernard Lowe",
+        "Great. While you’re doing that POS check, I’m going to finish the fridge log and then I’ll confirm the milk level and that the cup staging matches the first-rush order. If you spot anything off on the promo drink screen—buttons, build order, or syrup pump count—stop and flag it before you make the first one."
+      ],
+      [
+        "Dolores Abernathy",
+        "Alright—POS is up. I’m seeing the promo drink button set matches what we discussed, and the build order on the screen looks consistent. The syrup pump count modifier options also line up—no mismatches so far. I’m going to start staging the first-rush cups closest to the register now, and I’ll holler immediately if anything changes."
+      ],
+      [
+        "Bernard Lowe",
+        "Good—thanks for checking that so quickly. I’m logging the fridge temps now; once I’m done, I’ll do a fast pass to confirm the milk level and that the first-rush cup staging matches what we’re expecting. If the promo drink button set stays consistent, you can go ahead and prep the milk for the first batch—just hold off on making any until I give the go."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Bernard. I’ve staged the first-rush cups closest to the register and I’ll prep the milk for the first batch as soon as you give the go. I’ll also keep an eye on the promo drink screen for any changes—if anything looks off, I’ll stop and flag it right away."
+      ],
+      [
+        "Bernard Lowe",
+        "Great—thanks. Fridge log’s almost done. I’m going to do that quick milk level + staging confirmation in a minute, then I’ll give you the go for the first promo batch. If the promo button set changes at all before then, flag it immediately."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Bernard. I’m holding off on making the first batch until you give the go. While you finish the fridge log, I’ll keep the milk prepped and stay watching the promo drink screen—if the button set or build order shifts, I’ll flag it immediately."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect—go ahead and keep the milk staged and ready. I’m done with the fridge log; milk level looks good, and your first-rush cup stack is lined up where I want it. Promo screen is still consistent, so you’re clear to start the first batch when you’re ready. I’ll be right here for the first two builds—if anything feels off, call it immediately and I’ll take over."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—thanks, Bernard. I’m starting the first promo batch now: I’ll follow the build order on the screen and keep the syrup pump count exactly as listed. If anything changes on the promo button set while I’m making, I’ll stop and flag it immediately."
+      ]
+    ]
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:15:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "original_description": "Dolores Abernathy is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "embedding_key": "Dolores Abernathy is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "poignancy": 4,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_55"
+    ]
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:15:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "original_description": "Bernard Lowe is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "embedding_key": "Bernard Lowe is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "poignancy": 3,
+    "valence": -1,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:24:50",
+    "expiration": "2023-03-15 09:24:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "visually verify",
+    "object": "promo drink POS button set",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to, before making the first promo batch, visually verify the promo drink POS button set, confirm the build order and syrup pump count on the screen (and flag any modifier mismatches), stage first-rush cups closest to the register, and stop/flag immediately if anything changes until Bernard gives the go.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to, before making the first promo batch, visually verify the promo drink POS button set, confirm the build order and syrup pump count on the screen (and flag any modifier mismatches), stage first-rush cups closest to the register, and stop/flag immediately if anything changes until Bernard gives the go.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to, before making the first promo batch, visually verify the promo drink POS button set, confirm the build order and syrup pump count on the screen (and flag any modifier mismatches), stage first-rush cups closest to the register, and stop/flag immediately if anything changes until Bernard gives the go.",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "visually verify",
+      "promo drink pos button set"
+    ],
+    "filling": null
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:24:50",
+    "expiration": "2023-03-15 09:24:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "found it noteworthy that",
+    "object": "the promo drink POS button set, build order, and syrup pump count modifiers",
+    "description": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo drink POS button set, build order, and syrup pump count modifiers all matched what was discussed, with no mismatches so far.",
+    "original_description": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo drink POS button set, build order, and syrup pump count modifiers all matched what was discussed, with no mismatches so far.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo drink POS button set, build order, and syrup pump count modifiers all matched what was discussed, with no mismatches so far.",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "found it noteworthy that",
+      "the promo drink pos button set, build order, and syrup pump count modifiers"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing morning hygiene",
+    "object": "dorm bathroom",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (completing morning hygiene in the dorm bathroom)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (completing morning hygiene in the dorm bathroom)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (completing morning hygiene in the dorm bathroom)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "dorm bathroom"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:25:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room)",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:25:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:26:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "being checked and",
+    "object": "restocked",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is being checked and restocked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is being checked and restocked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is being checked and restocked",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "refrigerator",
+      "restocked"
+    ],
+    "filling": null
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "keeping",
+    "object": "things from falling apart",
+    "description": "I can keep things from falling apart by planning tightly and verifying details before the rush hits—my reliability is what makes the shift feel safe.",
+    "original_description": "I can keep things from falling apart by planning tightly and verifying details before the rush hits—my reliability is what makes the shift feel safe.",
+    "embedding_key": "I can keep things from falling apart by planning tightly and verifying details before the rush hits—my reliability is what makes the shift feel safe.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "dolores abernathy",
+      "keeping",
+      "things from falling apart"
+    ],
+    "filling": [
+      "node_58",
+      "node_56",
+      "node_1",
+      "node_59"
+    ]
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "assign",
+    "object": "None",
+    "description": "When the pace spikes, the best way to stay calm is to assign priorities quickly (drinks vs. register) and coordinate coverage rather than trying to do everything myself.",
+    "original_description": "When the pace spikes, the best way to stay calm is to assign priorities quickly (drinks vs. register) and coordinate coverage rather than trying to do everything myself.",
+    "embedding_key": "When the pace spikes, the best way to stay calm is to assign priorities quickly (drinks vs. register) and coordinate coverage rather than trying to do everything myself.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "dolores abernathy",
+      "assign",
+      "none"
+    ],
+    "filling": [
+      "node_47",
+      "node_32",
+      "node_49",
+      "node_48",
+      "node_25"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Maeve’s readiness and Bernard’s structured go/no-go approach",
+    "predicate": "confirms",
+    "object": "shared responsibility",
+    "description": "Good teamwork at Hobbs means anticipating each other’s needs—Maeve’s readiness and Bernard’s structured go/no-go approach confirm that preparedness is a shared responsibility.",
+    "original_description": "Good teamwork at Hobbs means anticipating each other’s needs—Maeve’s readiness and Bernard’s structured go/no-go approach confirm that preparedness is a shared responsibility.",
+    "embedding_key": "Good teamwork at Hobbs means anticipating each other’s needs—Maeve’s readiness and Bernard’s structured go/no-go approach confirm that preparedness is a shared responsibility.",
+    "poignancy": 6,
+    "valence": 6,
+    "keywords": [
+      "maeve’s readiness and bernard’s structured go/no-go approach",
+      "confirms",
+      "shared responsibility"
+    ],
+    "filling": [
+      "node_33",
+      "node_50",
+      "node_57",
+      "node_60",
+      "node_27"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "rely on",
+    "object": "checklists, signals, and “wait for the go.”",
+    "description": "I tend to feel most effective when interactions are task-oriented and clearly directed; I’m less comfortable under scrutiny, so I rely on checklists, signals, and “wait for the go.”",
+    "original_description": "I tend to feel most effective when interactions are task-oriented and clearly directed; I’m less comfortable under scrutiny, so I rely on checklists, signals, and “wait for the go.”",
+    "embedding_key": "I tend to feel most effective when interactions are task-oriented and clearly directed; I’m less comfortable under scrutiny, so I rely on checklists, signals, and “wait for the go.”",
+    "poignancy": 6,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "rely on",
+      "checklists, signals, and “wait for the go.”"
+    ],
+    "filling": [
+      "node_58",
+      "node_56",
+      "node_1",
+      "node_57"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "managing stress by retreating into",
+    "object": "structured, private routines",
+    "description": "My life outside work is a deliberate reset: after the shift, reading and quiet focus help me regain steadiness, suggesting I manage stress by retreating into structured, private routines.",
+    "original_description": "My life outside work is a deliberate reset: after the shift, reading and quiet focus help me regain steadiness, suggesting I manage stress by retreating into structured, private routines.",
+    "embedding_key": "My life outside work is a deliberate reset: after the shift, reading and quiet focus help me regain steadiness, suggesting I manage stress by retreating into structured, private routines.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "dolores abernathy",
+      "managing stress by retreating into",
+      "structured, private routines"
+    ],
+    "filling": [
+      "node_1",
+      "node_39",
+      "node_3",
+      "node_19"
+    ]
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "notice and value",
+    "object": "competence and readiness in others",
+    "description": "I notice and value competence and readiness in others—Maeve’s willingness to cover whichever task is most urgent makes me trust that the team can handle pressure without falling apart.",
+    "original_description": "I notice and value competence and readiness in others—Maeve’s willingness to cover whichever task is most urgent makes me trust that the team can handle pressure without falling apart.",
+    "embedding_key": "I notice and value competence and readiness in others—Maeve’s willingness to cover whichever task is most urgent makes me trust that the team can handle pressure without falling apart.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "dolores abernathy",
+      "notice and value",
+      "competence and readiness in others"
+    ],
+    "filling": [
+      "node_33",
+      "node_25",
+      "node_50",
+      "node_49",
+      "node_24",
+      "node_27"
+    ]
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "managing",
+    "object": "risk and continuity during rushes",
+    "description": "I see myself as a dependable backup who jumps in where needed, especially when Bernard is overwhelmed; my role isn’t just doing tasks, it’s managing risk and continuity during rushes.",
+    "original_description": "I see myself as a dependable backup who jumps in where needed, especially when Bernard is overwhelmed; my role isn’t just doing tasks, it’s managing risk and continuity during rushes.",
+    "embedding_key": "I see myself as a dependable backup who jumps in where needed, especially when Bernard is overwhelmed; my role isn’t just doing tasks, it’s managing risk and continuity during rushes.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "dolores abernathy",
+      "managing",
+      "risk and continuity during rushes"
+    ],
+    "filling": [
+      "node_32",
+      "node_26",
+      "node_56",
+      "node_58",
+      "node_57",
+      "node_47",
+      "node_49",
+      "node_60"
+    ]
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed",
+    "predicate": "is",
+    "object": "unoccupied",
+    "description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bed",
+      "unoccupied"
+    ],
+    "filling": null
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "reading",
+    "object": "None",
+    "description": "After work, I decompress by reading and staying in my room; I treat quiet, routine downtime as necessary to reset emotionally after a day that can involve being flustered or scrutinized.",
+    "original_description": "After work, I decompress by reading and staying in my room; I treat quiet, routine downtime as necessary to reset emotionally after a day that can involve being flustered or scrutinized.",
+    "embedding_key": "After work, I decompress by reading and staying in my room; I treat quiet, routine downtime as necessary to reset emotionally after a day that can involve being flustered or scrutinized.",
+    "poignancy": 7,
+    "valence": 7,
+    "keywords": [
+      "dolores abernathy",
+      "reading",
+      "none"
+    ],
+    "filling": [
+      "node_1",
+      "node_6",
+      "node_51",
+      "node_39",
+      "node_17"
+    ]
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "following the plan and confirming key details",
+    "object": "POS settings and staging",
+    "description": "I feel safest when the morning starts with structure and verification—if I follow the plan and confirm key details (like POS settings and staging), the day feels controllable even if things get busy.",
+    "original_description": "I feel safest when the morning starts with structure and verification—if I follow the plan and confirm key details (like POS settings and staging), the day feels controllable even if things get busy.",
+    "embedding_key": "I feel safest when the morning starts with structure and verification—if I follow the plan and confirm key details (like POS settings and staging), the day feels controllable even if things get busy.",
+    "poignancy": 8,
+    "valence": 6,
+    "keywords": [
+      "dolores abernathy",
+      "following the plan and confirming key details",
+      "pos settings and staging"
+    ],
+    "filling": [
+      "node_18",
+      "node_20",
+      "node_14",
+      "node_1",
+      "node_19",
+      "node_56",
+      "node_58",
+      "node_16",
+      "node_8",
+      "node_59"
+    ]
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "rely on",
+    "object": "careful, task-oriented communication with Maeve and Bernard",
+    "description": "I rely on careful, task-oriented communication with Maeve and Bernard to prevent chaos; texting on arrival and assigning urgent roles helps keep things calm and steady.",
+    "original_description": "I rely on careful, task-oriented communication with Maeve and Bernard to prevent chaos; texting on arrival and assigning urgent roles helps keep things calm and steady.",
+    "embedding_key": "I rely on careful, task-oriented communication with Maeve and Bernard to prevent chaos; texting on arrival and assigning urgent roles helps keep things calm and steady.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "dolores abernathy",
+      "rely on",
+      "careful, task-oriented communication with maeve and bernard"
+    ],
+    "filling": [
+      "node_32",
+      "node_48",
+      "node_26",
+      "node_47",
+      "node_49",
+      "node_24",
+      "node_27"
+    ]
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "waits for",
+    "object": "authorization before acting",
+    "description": "Dolores concludes that leadership is structured and conditional: Bernard’s go-and-check approach means she trusts the chain of responsibility and waits for authorization before acting, which reduces uncertainty for her.",
+    "original_description": "Dolores concludes that leadership is structured and conditional: Bernard’s go-and-check approach means she trusts the chain of responsibility and waits for authorization before acting, which reduces uncertainty for her.",
+    "embedding_key": "Dolores concludes that leadership is structured and conditional: Bernard’s go-and-check approach means she trusts the chain of responsibility and waits for authorization before acting, which reduces uncertainty for her.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "dolores abernathy",
+      "waits for",
+      "authorization before acting"
+    ],
+    "filling": [
+      "node_57",
+      "node_60",
+      "node_54",
+      "node_56",
+      "node_58"
+    ]
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "feels",
+    "object": "showing up ready rather than improvising under scrutiny",
+    "description": "Dolores values preparedness as a shared culture—she notices Maeve arriving early with tools and a plan, and she herself follows a consistent routine—so she feels that success comes from showing up ready rather than improvising under scrutiny.",
+    "original_description": "Dolores values preparedness as a shared culture—she notices Maeve arriving early with tools and a plan, and she herself follows a consistent routine—so she feels that success comes from showing up ready rather than improvising under scrutiny.",
+    "embedding_key": "Dolores values preparedness as a shared culture—she notices Maeve arriving early with tools and a plan, and she herself follows a consistent routine—so she feels that success comes from showing up ready rather than improvising under scrutiny.",
+    "poignancy": 8,
+    "valence": 4,
+    "keywords": [
+      "dolores abernathy",
+      "feels",
+      "showing up ready rather than improvising under scrutiny"
+    ],
+    "filling": [
+      "node_16",
+      "node_14",
+      "node_50",
+      "node_45",
+      "node_18",
+      "node_20",
+      "node_37",
+      "node_1",
+      "node_19",
+      "node_33"
+    ]
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "double-checks",
+    "object": "orders, POS settings, and staging",
+    "description": "Dolores learns that calm, careful verification prevents mistakes—especially at the start of a shift—so she feels safer when she double-checks orders, POS settings, and staging before committing to the first rush.",
+    "original_description": "Dolores learns that calm, careful verification prevents mistakes—especially at the start of a shift—so she feels safer when she double-checks orders, POS settings, and staging before committing to the first rush.",
+    "embedding_key": "Dolores learns that calm, careful verification prevents mistakes—especially at the start of a shift—so she feels safer when she double-checks orders, POS settings, and staging before committing to the first rush.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "dolores abernathy",
+      "double-checks",
+      "orders, pos settings, and staging"
+    ],
+    "filling": [
+      "node_58",
+      "node_59",
+      "node_57",
+      "node_56"
+    ]
+  },
+  "node_76": {
+    "node_count": 76,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "coordinated with",
+    "object": "Maeve",
+    "description": "Dolores believes reliability is shown through readiness to cover others: she and Maeve proactively coordinate so Bernard isn’t left overwhelmed, which reinforces her conflict-averse preference for steady, low-drama teamwork.",
+    "original_description": "Dolores believes reliability is shown through readiness to cover others: she and Maeve proactively coordinate so Bernard isn’t left overwhelmed, which reinforces her conflict-averse preference for steady, low-drama teamwork.",
+    "embedding_key": "Dolores believes reliability is shown through readiness to cover others: she and Maeve proactively coordinate so Bernard isn’t left overwhelmed, which reinforces her conflict-averse preference for steady, low-drama teamwork.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "dolores abernathy",
+      "coordinated with",
+      "maeve"
+    ],
+    "filling": [
+      "node_27",
+      "node_48",
+      "node_25",
+      "node_49",
+      "node_32",
+      "node_26",
+      "node_33",
+      "node_24",
+      "node_47"
+    ]
+  },
+  "node_77": {
+    "node_count": 77,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:26:20",
+    "expiration": "2023-03-15 09:26:20",
+    "subject": "Dolores Abernathy",
+    "predicate": "expects",
+    "object": "clear rules (what to do first, when to stop, and who gives the go)",
+    "description": "Dolores’s emotional pattern is to stay task-focused and procedural under pressure; she expects that being “on the spot” will require clear rules (what to do first, when to stop, and who gives the go) to keep her from getting flustered.",
+    "original_description": "Dolores’s emotional pattern is to stay task-focused and procedural under pressure; she expects that being “on the spot” will require clear rules (what to do first, when to stop, and who gives the go) to keep her from getting flustered.",
+    "embedding_key": "Dolores’s emotional pattern is to stay task-focused and procedural under pressure; she expects that being “on the spot” will require clear rules (what to do first, when to stop, and who gives the go) to keep her from getting flustered.",
+    "poignancy": 7,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "expects",
+      "clear rules (what to do first, when to stop, and who gives the go)"
+    ],
+    "filling": [
+      "node_58",
+      "node_49",
+      "node_32",
+      "node_26",
+      "node_1",
+      "node_56"
+    ]
+  },
+  "node_78": {
+    "node_count": 78,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:35:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_79": {
+    "node_count": 79,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:35:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "managing",
+    "object": "cafe counter",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being managed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being managed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being managed",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "cafe counter"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing",
+    "object": "morning routine (brushing teeth and rinsing mouth)",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (brushing teeth and rinsing mouth)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (brushing teeth and rinsing mouth)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (brushing teeth and rinsing mouth)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine (brushing teeth and rinsing mouth)"
+    ],
+    "filling": null
+  },
+  "node_80": {
+    "node_count": 80,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:36:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_81": {
+    "node_count": 81,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:36:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (reviewing the day’s reservation and order notes on the cafe clipboard at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (reviewing the day’s reservation and order notes on the cafe clipboard at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (reviewing the day’s reservation and order notes on the cafe clipboard at Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_82": {
+    "node_count": 82,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:36:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+    "original_description": "coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+    "embedding_key": "coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Morning, Bernard. I’m here—quick check: I can take drinks first if the line builds, or register if tickets start piling up. I’m ready to do the promo POS button verification and stage first-rush cups, but I’ll wait for your go before I start the first batch. What do you need most right now?"
+      ],
+      [
+        "Bernard Lowe",
+        "Morning, Dolores. Thanks—right now I need the go/no-go confirmations: fridge log looks good, milk level is topped, and first-rush cup staging is set. I’m going to finish the opening checks at the register and then I’ll give you the go for the first promo batch. Also, keep an eye on the first two builds in case the promo screen or syrup pump count/build order doesn’t match what we verified."
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it. I’ll keep my eyes on the promo screen and the syrup pump count/build order for the first two builds, and I’ll stop/flag immediately if anything doesn’t match what we verified. I’m set on fridge log, milk, and staging—just give me the go when you’re done at the register and I’ll start the first batch."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect. I’m finishing the register checks now—once I confirm everything matches on my end, I’ll give you the go. For the first two builds, call it out right away if the promo screen changes or if the syrup pump count/build order looks off."
+      ],
+      [
+        "Dolores Abernathy",
+        "Understood, Bernard. I’ll stay on promo screen/syrup pump count and be ready to call it immediately if anything shifts. I’m set—once you give the go, I’ll start the first promo batch right away and keep the first two builds under close watch."
+      ],
+      [
+        "Bernard Lowe",
+        "Alright—thanks. I’m confirming the last details on the fridge log and milk level now, and I’ll do a quick look at the first-rush cups one more time. Once I’m satisfied, I’ll give you the go for the first promo batch."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Bernard. I’m going to stay by the promo POS screen and the syrup pump count/build order—cups are staged and ready. Once you give the go, I’ll start immediately, and I’ll call it out on the first two builds if anything looks off."
+      ],
+      [
+        "Bernard Lowe",
+        "Good—I'm done with the register checks. Fridge log matches, milk level is topped, and first-rush cups are staged correctly. Dolores, go ahead and start the first promo batch now. Keep eyes on the first two builds—if the promo screen or syrup pump count/build order doesn’t line up with what we verified, stop and flag me immediately."
+      ],
+      [
+        "Dolores Abernathy",
+        "Go ahead—starting the first promo batch now. I’m watching the promo screen and syrup pump count/build order closely; first two builds coming up. If anything even slightly mismatches what we verified, I’ll stop and flag you immediately."
+      ],
+      [
+        "Bernard Lowe",
+        "Great—thanks, Dolores. I’m going to monitor the first two builds from here and I’ll watch for any promo-screen changes or syrup pump/build-order inconsistencies. Call out immediately if you see anything drift, otherwise keep the batch moving."
+      ],
+      [
+        "Dolores Abernathy",
+        "On it, Bernard. First two builds in progress now—promo screen and syrup pump count are matching what we verified so far. I’ll call out immediately if anything shifts."
+      ],
+      [
+        "Bernard Lowe",
+        "Good—thanks. I’m watching the first two builds with you. Let me know the moment the first one completes, and again after the second—otherwise keep it moving and stay on promo screen/syrup pump count."
+      ],
+      [
+        "Dolores Abernathy",
+        "First build just completed—promo screen and syrup pump count matched what we verified. Second build is in progress now; I’m staying on the screen and will call out immediately when it finishes."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect—thank you. I’m staying on watch; once the second build completes, give me a quick confirmation that the promo screen and syrup pump count/build order still match. After that, we can keep the batch moving without stopping unless you flag anything."
+      ],
+      [
+        "Dolores Abernathy",
+        "Second build just finished—promo screen and syrup pump count/build order still match what we verified. Batch can keep moving; I’m staying on promo screen and will flag immediately if anything drifts."
+      ],
+      [
+        "Bernard Lowe",
+        "Excellent—thanks, Dolores. We’re green on the first two. Keep the promo screen and syrup pump count/build order under watch, but you can proceed normally with the rest of the batch. If anything even looks slightly off, stop and flag me right away."
+      ]
+    ]
+  },
+  "node_83": {
+    "node_count": 83,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:36:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+    "original_description": "Dolores Abernathy is coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+    "embedding_key": "Dolores Abernathy is coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_82"
+    ]
+  },
+  "node_84": {
+    "node_count": 84,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:36:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+    "original_description": "Bernard Lowe is coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+    "embedding_key": "Bernard Lowe is coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_85": {
+    "node_count": 85,
+    "type_count": 24,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:44:50",
+    "expiration": "2023-03-15 09:44:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "wait for",
+    "object": "Bernard’s go",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to wait for Bernard’s go after he completes register and final checks, then start the first promo batch immediately while closely monitoring the promo POS screen and the syrup pump count/build order for the first two builds and stopping/flagging immediately if anything even slightly mismatches what was verified.",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to wait for Bernard’s go after he completes register and final checks, then start the first promo batch immediately while closely monitoring the promo POS screen and the syrup pump count/build order for the first two builds and stopping/flagging immediately if anything even slightly mismatches what was verified.",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to wait for Bernard’s go after he completes register and final checks, then start the first promo batch immediately while closely monitoring the promo POS screen and the syrup pump count/build order for the first two builds and stopping/flagging immediately if anything even slightly mismatches what was verified.",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "dolores abernathy",
+      "wait for",
+      "bernard’s go"
+    ],
+    "filling": null
+  },
+  "node_86": {
+    "node_count": 86,
+    "type_count": 25,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:44:50",
+    "expiration": "2023-03-15 09:44:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "found it noteworthy that",
+    "object": "the promo screen and syrup pump count/build order",
+    "description": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo screen and syrup pump count/build order matched the verified setup during the first two builds, allowing the batch to continue without stopping.",
+    "original_description": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo screen and syrup pump count/build order matched the verified setup during the first two builds, allowing the batch to continue without stopping.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo screen and syrup pump count/build order matched the verified setup during the first two builds, allowing the batch to continue without stopping.",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "found it noteworthy that",
+      "the promo screen and syrup pump count/build order"
+    ],
+    "filling": null
+  },
+  "node_87": {
+    "node_count": 87,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:48:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being prepared for",
+    "object": "coffee service",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for coffee service",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for coffee service",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for coffee service",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "coffee service"
+    ],
+    "filling": null
+  },
+  "node_88": {
+    "node_count": 88,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:48:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening and starting to manage operations",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (prepping the espresso station and grinding fresh beans at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (prepping the espresso station and grinding fresh beans at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (prepping the espresso station and grinding fresh beans at Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_89": {
+    "node_count": 89,
+    "type_count": 58,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:52:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessible to",
+    "object": "staff",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "staff"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:25:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "getting dressed",
+    "object": "the dorm room",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (getting dressed in the dorm room)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (getting dressed in the dorm room)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (getting dressed in the dorm room)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "the dorm room"
+    ],
+    "filling": null
+  },
+  "node_90": {
+    "node_count": 90,
+    "type_count": 59,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:53:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being used for",
+    "object": "cafe operations",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for cafe operations",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for cafe operations",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for cafe operations",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "cafe operations"
+    ],
+    "filling": null
+  },
+  "node_91": {
+    "node_count": 91,
+    "type_count": 4,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:53:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "original_description": "coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "embedding_key": "coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Hey Dolores—morning. I’m here a little early. How’s it looking inside? If Bernard’s already swamped, text me what’s most urgent and I’ll jump on the easiest thing to start."
+      ],
+      [
+        "Dolores Abernathy",
+        "Morning, Maeve. I’m just getting inside now—door’s unlocked. Right now it’s quiet, but I’m not seeing any line yet. I’m going to do the fridge-log and milk level check first, and I’ll stage first-rush cups by the register. If anything spikes, I’ll text you—drinks first if it gets busy, register if tickets start piling. You’re good to start with whatever’s easiest to knock out?"
+      ],
+      [
+        "Maeve Millay",
+        "Perfect—thanks. I’ll clock in when I’m able and get my apron/water ready. If you’re still checking the fridge-log, I can start with something low-stress on the floor—maybe restock cups/lids or prep a couple quick drinks so we’re not waiting if the first rush hits."
+      ],
+      [
+        "Dolores Abernathy",
+        "Sounds good. I’ll finish the fridge-log and milk level check, then I’ll verify the promo POS button set and staging near the register. If Bernard gives the go, I’ll start the first promo batch—until then, I’m just confirming and setting up. Let me know what you’re seeing on the floor once you’re clocked in."
+      ],
+      [
+        "Maeve Millay",
+        "Got it. I’m stepping in now—floor looks calm from the doorway. I’ll clock in as soon as the system lets me and start with cups/lids restock near the back station. If you need me to switch to drinks or register, just text me and I’ll pivot fast."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Maeve. I’m on the fridge-log and milk level now—then I’ll stage the first-rush cups by the register and do a quick visual on the promo POS button set. If Bernard gives the go, I’ll start the first promo batch right away; until then I’ll keep everything as “verified/setup only.” Text me immediately if you notice the line starting to build or if tickets start piling up."
+      ],
+      [
+        "Maeve Millay",
+        "Okay—thanks. I’m clocking in now; phone stays on. I’ll start on cups/lids restock by the back station and keep an eye on the register area while I do it. If I see the line starting to creep up, I’ll text you right away."
+      ],
+      [
+        "Dolores Abernathy",
+        "Great—thank you. I’m finishing the fridge-log and milk level check now, then I’ll stage the first-rush cups right by the register and do the quick promo POS button visual. Once I’m done with setup/verification only, I’ll text you if anything changes or if I need you to pivot."
+      ],
+      [
+        "Maeve Millay",
+        "All set—I'm clocked in and I’m heading to the back station now. I’ll restock cups/lids and keep the register area in view while I do it. If the line starts to creep up, I’ll text you right away."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Maeve. I’m finishing the milk level check now—then I’ll stage first-rush cups by the register and do the quick promo POS button visual. Once that’s verified/setup-only, I’ll text you “all set” and we’ll go from there if the floor stays calm."
+      ],
+      [
+        "Maeve Millay",
+        "Okay—I'm at the back station now. I’ve got cups and lids laid out and I’m restocking in the usual order. Register area’s in my peripheral vision—if the line starts to build I’ll text you immediately."
+      ],
+      [
+        "Dolores Abernathy",
+        "Perfect. I’m finishing the milk level check now—then I’ll stage the first-rush cups by the register and do that quick promo POS button visual. Once I’m done with setup/verification only, I’ll text you “all set.”"
+      ],
+      [
+        "Maeve Millay",
+        "Great—I'm set up here. I’ll keep the cups/lids restock moving and watch the register area. Once you text “all set,” I’ll be ready to pivot to drinks if the line starts to build."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Maeve. I’m on the promo POS button visual now—just confirming the set matches what Bernard verified. Milk level check is good, and I’ve got the first-rush cups staged by the register. Once I’m done with this quick visual, I’ll text you “all set.”"
+      ],
+      [
+        "Maeve Millay",
+        "Thanks, Dolores. I’m keeping the cups/lids restock going and watching the register area—if anything starts to build, I’ll text you right away. Let me know when you’re “all set”."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—promo POS button set visual is matching what Bernard had me verify, and staging is still good. Milk level check is confirmed. I’m going to text you “all set” now—just tell me if the line starts creeping up or if you need me to pivot to drinks/register."
+      ]
+    ]
+  },
+  "node_92": {
+    "node_count": 92,
+    "type_count": 60,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:53:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "original_description": "Dolores Abernathy is coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "embedding_key": "Dolores Abernathy is coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_91"
+    ]
+  },
+  "node_93": {
+    "node_count": 93,
+    "type_count": 61,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:53:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "original_description": "Maeve Millay is coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "embedding_key": "Maeve Millay is coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_94": {
+    "node_count": 94,
+    "type_count": 26,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:03:50",
+    "expiration": "2023-03-15 10:03:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "needs to remember to",
+    "object": "finish the fridge-log and milk level check",
+    "description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to finish the fridge-log and milk level check, stage first-rush cups by the register, verify the promo POS button set, and then text Maeve “all set” (or immediately pivot to drinks/register if the line starts building or tickets pile up).",
+    "original_description": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to finish the fridge-log and milk level check, stage first-rush cups by the register, verify the promo POS button set, and then text Maeve “all set” (or immediately pivot to drinks/register if the line starts building or tickets pile up).",
+    "embedding_key": "For Dolores Abernathy's planning: Dolores Abernathy needs to remember to finish the fridge-log and milk level check, stage first-rush cups by the register, verify the promo POS button set, and then text Maeve “all set” (or immediately pivot to drinks/register if the line starts building or tickets pile up).",
+    "poignancy": 6,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "needs to remember to",
+      "finish the fridge-log and milk level check"
+    ],
+    "filling": null
+  },
+  "node_95": {
+    "node_count": 95,
+    "type_count": 27,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:03:50",
+    "expiration": "2023-03-15 10:03:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "found it noteworthy that she visually confirmed matched what Bernard had previously verified",
+    "object": "the promo POS button set",
+    "description": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo POS button set she visually confirmed matched what Bernard had previously verified.",
+    "original_description": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo POS button set she visually confirmed matched what Bernard had previously verified.",
+    "embedding_key": "Dolores Abernathy Dolores Abernathy found it noteworthy that the promo POS button set she visually confirmed matched what Bernard had previously verified.",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "found it noteworthy that she visually confirmed matched what bernard had previously verified",
+      "the promo pos button set"
+    ],
+    "filling": null
+  },
+  "node_96": {
+    "node_count": 96,
+    "type_count": 62,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_97": {
+    "node_count": 97,
+    "type_count": 63,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe and arriving by 8:00 am (pausing briefly at a nearby sidewalk bench)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe and arriving by 8:00 am (pausing briefly at a nearby sidewalk bench)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe and arriving by 8:00 am (pausing briefly at a nearby sidewalk bench)",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_98": {
+    "node_count": 98,
+    "type_count": 64,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_99": {
+    "node_count": 99,
+    "type_count": 65,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is accessible",
+    "object": "accessible to staff",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "accessible to staff"
+    ],
+    "filling": null
+  }
+}

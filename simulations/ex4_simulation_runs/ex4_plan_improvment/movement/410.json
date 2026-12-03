@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕️",
+      "description": "walking to Hobbs Cafe and arriving to start the day (walking out of home toward Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        119,
+        47
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You picked the same thing again—are you feeling okay about the shift today? I’m heading to Hobbs Cafe right after I finish packing."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores—yeah, I’m okay. I just… defaulted to it because it’s quick, and I didn’t want to be late getting my things together. How’s your morning going—are you feeling ready for the rush at Hobbs?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m… mostly ready. Just finishing up, double-checking my bag, and then I’ll head over. Bernard’s probably going to be busy, so I’m trying to keep my head down and be useful. Are you all set with your order—anything you want to swap before we clock in?"
+        ],
+        [
+          "Maeve Millay",
+          "I’m good, thank you. I’ve got my usual—just need to grab my apron and head out. If Bernard’s slammed, I can cover whatever’s easiest to start with; I’ll stay calm, promise. Safe trip over—see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll be there in a bit—just grabbing my water and making sure I’ve got everything. And hey… if Bernard starts throwing curveballs, we’ll handle it like we always do: keep moving, keep our heads down. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ll grab my apron now—then I’m heading out too. If Bernard gives us anything weird, just tell me what you need and I’ll slot in wherever—okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah—okay. And if you notice Bernard needs an extra hand right away, just point me toward what’s most urgent. I’ll be at Hobbs in a few minutes. Take care, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I will—thanks. I’m heading out as soon as I grab my apron and my water. See you at Hobbs, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will. And—thanks for being ready to cover wherever. I’ll see you when we clock in at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—thank you, Dolores. I’m grabbing my apron and water now. See you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right—see you at Hobbs. And hey, if you get there first and Bernard’s already swamped, just tell me what you need me on first. I’ll jump in."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll text you if I get there and Bernard’s already slammed—otherwise I’ll just see you when we clock in. Thanks again, Dolores. See you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thank you, Maeve. I’m almost done here too. I’ll head out for Hobbs now, and we’ll coordinate once we’re both there. See you soon."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’m just finishing up—apron, water, and then I’m out the door. I’ll see you at Hobbs when we clock in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks, Maeve. I’m heading out to Hobbs now too. Let’s keep it simple and steady once we’re there, yeah? See you when we clock in."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah—simple and steady. I’m locking up my stuff now and heading out to Hobbs. If Bernard’s already swamped when I get there, I’ll tell you what’s most urgent as soon as I can. See you at Hobbs."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        117,
+        48
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. You picked the same thing again—are you feeling okay about the shift today? I’m heading to Hobbs Cafe right after I finish packing."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores—yeah, I’m okay. I just… defaulted to it because it’s quick, and I didn’t want to be late getting my things together. How’s your morning going—are you feeling ready for the rush at Hobbs?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m… mostly ready. Just finishing up, double-checking my bag, and then I’ll head over. Bernard’s probably going to be busy, so I’m trying to keep my head down and be useful. Are you all set with your order—anything you want to swap before we clock in?"
+        ],
+        [
+          "Maeve Millay",
+          "I’m good, thank you. I’ve got my usual—just need to grab my apron and head out. If Bernard’s slammed, I can cover whatever’s easiest to start with; I’ll stay calm, promise. Safe trip over—see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll be there in a bit—just grabbing my water and making sure I’ve got everything. And hey… if Bernard starts throwing curveballs, we’ll handle it like we always do: keep moving, keep our heads down. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ll grab my apron now—then I’m heading out too. If Bernard gives us anything weird, just tell me what you need and I’ll slot in wherever—okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah—okay. And if you notice Bernard needs an extra hand right away, just point me toward what’s most urgent. I’ll be at Hobbs in a few minutes. Take care, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I will—thanks. I’m heading out as soon as I grab my apron and my water. See you at Hobbs, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I will. And—thanks for being ready to cover wherever. I’ll see you when we clock in at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Okay—thank you, Dolores. I’m grabbing my apron and water now. See you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Right—see you at Hobbs. And hey, if you get there first and Bernard’s already swamped, just tell me what you need me on first. I’ll jump in."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll text you if I get there and Bernard’s already slammed—otherwise I’ll just see you when we clock in. Thanks again, Dolores. See you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thank you, Maeve. I’m almost done here too. I’ll head out for Hobbs now, and we’ll coordinate once we’re both there. See you soon."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’m just finishing up—apron, water, and then I’m out the door. I’ll see you at Hobbs when we clock in."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks, Maeve. I’m heading out to Hobbs now too. Let’s keep it simple and steady once we’re there, yeah? See you when we clock in."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah—simple and steady. I’m locking up my stuff now and heading out to Hobbs. If Bernard’s already swamped when I get there, I’ll tell you what’s most urgent as soon as I can. See you at Hobbs."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:07:20"
+  }
+}

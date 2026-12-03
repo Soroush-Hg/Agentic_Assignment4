@@ -1,0 +1,116 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe and arriving to start the day (continuing the walk to Hobbs Cafe and approaching the front entrance) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        119,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a handoff to hobbs by texting urgent first-priority needs for drinks versus register if bernard is overwhelmed @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Thanks again for coordinating the handoff—Bernard’s going to be swamped, I can tell. I’m heading out to Hobbs right after I finish here; are you set for your start time, and do you want me to cover anything specific if the first rush hits hard?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m set—apron and water are in my bag, and I’ll head to Hobbs right after breakfast. If the first rush hits hard, could you text me what’s most urgent the moment you get there? Otherwise I’ll just clock in and start with whatever’s easiest—register or drinks, whichever needs covering first."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thank you. I’ll get to Hobbs, check in with Bernard, and if he’s already buried I’ll text you right away with what’s most urgent: drinks first if the line’s long, or register if tickets are piling up. See you at the cafe later, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ll keep my phone on—if I don’t hear anything by the time I’m clocked in, I’ll just jump in on drinks or register as needed. Have a good walk over, and see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "You too—thanks again. I’ll be careful not to overthink it once I’m there; I’ll just go straight to whoever needs help most. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Morning—thanks again, Dolores. I’ll be at Hobbs a little before eight, so if you get there and it looks like Bernard’s already drowning, just text me right away. Otherwise I’ll clock in and take whatever you flag as first priority. Drive safe, and see you soon."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Thanks—seriously. I’m going to finish up and head out now; I’ll text you as soon as I’m at Hobbs and know what Bernard needs most. See you at the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll be by the kitchen door in a minute—if you text me after you check in, I’ll see it right away. Thanks again, Dolores. Safe walk over."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks. I’ll text you once I’m checked in at Hobbs. I’m going to finish up here and head out now; see you at the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "All right—thanks, Dolores. I’ll keep an eye on my phone when I’m clocked in. See you at Hobbs."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        119,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a handoff to hobbs by texting urgent first-priority needs for drinks versus register if bernard is overwhelmed @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Thanks again for coordinating the handoff—Bernard’s going to be swamped, I can tell. I’m heading out to Hobbs right after I finish here; are you set for your start time, and do you want me to cover anything specific if the first rush hits hard?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m set—apron and water are in my bag, and I’ll head to Hobbs right after breakfast. If the first rush hits hard, could you text me what’s most urgent the moment you get there? Otherwise I’ll just clock in and start with whatever’s easiest—register or drinks, whichever needs covering first."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thank you. I’ll get to Hobbs, check in with Bernard, and if he’s already buried I’ll text you right away with what’s most urgent: drinks first if the line’s long, or register if tickets are piling up. See you at the cafe later, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ll keep my phone on—if I don’t hear anything by the time I’m clocked in, I’ll just jump in on drinks or register as needed. Have a good walk over, and see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "You too—thanks again. I’ll be careful not to overthink it once I’m there; I’ll just go straight to whoever needs help most. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Morning—thanks again, Dolores. I’ll be at Hobbs a little before eight, so if you get there and it looks like Bernard’s already drowning, just text me right away. Otherwise I’ll clock in and take whatever you flag as first priority. Drive safe, and see you soon."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Thanks—seriously. I’m going to finish up and head out now; I’ll text you as soon as I’m at Hobbs and know what Bernard needs most. See you at the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Got it. I’ll be by the kitchen door in a minute—if you text me after you check in, I’ll see it right away. Thanks again, Dolores. Safe walk over."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks. I’ll text you once I’m checked in at Hobbs. I’m going to finish up here and head out now; see you at the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "All right—thanks, Dolores. I’ll keep an eye on my phone when I’m clocked in. See you at Hobbs."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:27:30"
+  }
+}

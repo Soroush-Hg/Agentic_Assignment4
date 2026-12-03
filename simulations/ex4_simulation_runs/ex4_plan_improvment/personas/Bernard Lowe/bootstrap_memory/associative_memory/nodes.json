@@ -1,0 +1,1785 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Bernard Lowe",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe and arrive by 8:00 am, open Hobbs Cafe and start managing operations from 8:00 am to 10:00 am, monitor baristas and handle cafe operations from 10:00 am to 12:00 pm, have lunch at 12:00 pm, check inventory and prep for afternoon service from 1:00 pm to 3:00 pm, monitor baristas and manage operations from 3:00 pm to 4:00 pm, close Hobbs Cafe at 4:00 pm, walk home from 4:00 pm to 5:00 pm, relax and unwind at 5:00 pm, personal time and light chores from 6:00 pm to 7:00 pm, have dinner at 8:00 pm, get ready for bed and wind down from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe and arrive by 8:00 am, open Hobbs Cafe and start managing operations from 8:00 am to 10:00 am, monitor baristas and handle cafe operations from 10:00 am to 12:00 pm, have lunch at 12:00 pm, check inventory and prep for afternoon service from 1:00 pm to 3:00 pm, monitor baristas and manage operations from 3:00 pm to 4:00 pm, close Hobbs Cafe at 4:00 pm, walk home from 4:00 pm to 5:00 pm, relax and unwind at 5:00 pm, personal time and light chores from 6:00 pm to 7:00 pm, have dinner at 8:00 pm, get ready for bed and wind down from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe and arrive by 8:00 am, open Hobbs Cafe and start managing operations from 8:00 am to 10:00 am, monitor baristas and handle cafe operations from 10:00 am to 12:00 pm, have lunch at 12:00 pm, check inventory and prep for afternoon service from 1:00 pm to 3:00 pm, monitor baristas and manage operations from 3:00 pm to 4:00 pm, close Hobbs Cafe at 4:00 pm, walk home from 4:00 pm to 5:00 pm, relax and unwind at 5:00 pm, personal time and light chores from 6:00 pm to 7:00 pm, have dinner at 8:00 pm, get ready for bed and wind down from 9:00 pm to 11:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:31:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "getting ready to head out",
+    "object": "short break and stretching",
+    "description": "Bernard Lowe is completing the morning routine and getting ready to head out (taking a short break and stretching)",
+    "original_description": "Bernard Lowe is completing the morning routine and getting ready to head out (taking a short break and stretching)",
+    "embedding_key": "Bernard Lowe is completing the morning routine and getting ready to head out (taking a short break and stretching)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "short break and stretching"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:41:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:45:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "getting ready to head out",
+    "object": "walking clothing",
+    "description": "Bernard Lowe is completing the morning routine and getting ready to head out (checking weather and choosing walking clothing)",
+    "original_description": "Bernard Lowe is completing the morning routine and getting ready to head out (checking weather and choosing walking clothing)",
+    "embedding_key": "Bernard Lowe is completing the morning routine and getting ready to head out (checking weather and choosing walking clothing)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "walking clothing"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:45:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating is",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:50:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "locking",
+    "object": "home",
+    "description": "Bernard Lowe is completing the morning routine and getting ready to head out (locking up home and grabbing keys)",
+    "original_description": "Bernard Lowe is completing the morning routine and getting ready to head out (locking up home and grabbing keys)",
+    "embedding_key": "Bernard Lowe is completing the morning routine and getting ready to head out (locking up home and grabbing keys)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "home"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:52:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:55:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to and arriving",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is completing the morning routine and getting ready to head out (walking to Hobbs Cafe and arriving)",
+    "original_description": "Bernard Lowe is completing the morning routine and getting ready to head out (walking to Hobbs Cafe and arriving)",
+    "embedding_key": "Bernard Lowe is completing the morning routine and getting ready to head out (walking to Hobbs Cafe and arriving)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (walking out of home toward Hobbs Cafe)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (walking out of home toward Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (walking out of home toward Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:20:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is available",
+    "object": "seating",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "seating"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Bernard Lowe is sleeping",
+    "original_description": "Bernard Lowe is sleeping",
+    "embedding_key": "Bernard Lowe is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to and arriving to start the day",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (continuing the walk to Hobbs Cafe and approaching the front entrance)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (continuing the walk to Hobbs Cafe and approaching the front entrance)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (continuing the walk to Hobbs Cafe and approaching the front entrance)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:35:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is ready for",
+    "object": "customers",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is ready for customers",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is ready for customers",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is ready for customers",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "customers"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:46:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being assessed for",
+    "object": "supplies",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being assessed for supplies",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being assessed for supplies",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being assessed for supplies",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "supplies"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:50:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to and arriving to start the day (filling the water station and setting out initial cups)",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (filling the water station and setting out initial cups)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (filling the water station and setting out initial cups)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (filling the water station and setting out initial cups)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:50:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being set up",
+    "object": "the day",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being set up for the day",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being set up for the day",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being set up for the day",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "the day"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "preparing",
+    "object": "being prepared for opening checks",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for opening checks",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for opening checks",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for opening checks",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "being prepared for opening checks"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:55:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (starting opening checks at the register and preparing to greet customers)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (starting opening checks at the register and preparing to greet customers)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and arriving to start the day (starting opening checks at the register and preparing to greet customers)",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "unlocking",
+    "object": "Hobbs Cafe (front door)",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (unlocking the front door at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (unlocking the front door at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (unlocking the front door at Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe (front door)"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:00:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Bernard Lowe is completing the morning routine and getting ready to head out (waking up and drinking water)",
+    "original_description": "Bernard Lowe is completing the morning routine and getting ready to head out (waking up and drinking water)",
+    "embedding_key": "Bernard Lowe is completing the morning routine and getting ready to head out (waking up and drinking water)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:10:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening and starting to manage operations",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (turning on lights and powering up the POS system at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (turning on lights and powering up the POS system at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (turning on lights and powering up the POS system at Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:10:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "powered on",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is powered on",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is powered on",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is powered on",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "powered on"
+    ],
+    "filling": null
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:15:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:15:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (walking along the street toward Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (walking along the street toward Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (walking along the street toward Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:15:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "original_description": "coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "embedding_key": "coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "poignancy": 2,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Morning, Dolores. You’re right on time—go ahead and clock in when you get inside. I’m doing a quick check of the fridge temps and restocking the back, then I’ll run you through today’s prep list. Anything you need before you start?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Morning, Bernard. Thanks—clocking in now. Um, just—if you can—tell me what looks most urgent right off the bat today. I’m ready to jump in wherever you need me first."
+      ],
+      [
+        "Bernard Lowe",
+        "Good—thanks. First priority: pull the espresso shots for the morning calibration (make sure the grinder’s set and the portafilters are clean), then check we’ve got enough milk and cups for the first rush. After that, prep the afternoon pastry case—there are a couple items we’ll need to rotate and label. \n\nBefore you start: do a quick visual on the POS buttons for the new promo drink—if anything looks off, tell me right away. Otherwise, I’ll have you jump on milk restock and cup staging while I finish the fridge log. Sound good?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes—sound good. I’ll do the quick POS visual first, then I’ll start with milk restock and cup staging while you finish the fridge log. Anything specific you want me to watch for on the promo drink besides the buttons?"
+      ],
+      [
+        "Bernard Lowe",
+        "Good question—besides the buttons, just watch the drink build order on the screen and make sure the recipe calls for the right syrup pump count. If the modifier options look mismatched, flag it before you make the first one. Otherwise, you’re set. I’ll finish the fridge log and be right back to confirm the milk/cup staging is lined up for the first rush."
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it—POS buttons, then I’ll watch the build order on the screen and double-check the syrup pump count and any modifier mismatches before the first promo drink. I’m going to start with the milk restock and cup staging once I’ve done that visual, and I’ll flag anything that looks off right away."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect. One more thing—when you’re staging cups, keep the first-rush stack closest to the register so we don’t have to reach across the counter. I’ll be at the fridge log for a minute; holler if the promo drink screen looks inconsistent or if the syrup pump count doesn’t match the recipe."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—thanks. I’m going to do the quick POS visual now, then I’ll start staging the first-rush cups closest to the register. I’ll flag any modifier mismatches or anything off on the promo drink screen immediately."
+      ],
+      [
+        "Bernard Lowe",
+        "Great. While you’re doing that POS check, I’m going to finish the fridge log and then I’ll confirm the milk level and that the cup staging matches the first-rush order. If you spot anything off on the promo drink screen—buttons, build order, or syrup pump count—stop and flag it before you make the first one."
+      ],
+      [
+        "Dolores Abernathy",
+        "Alright—POS is up. I’m seeing the promo drink button set matches what we discussed, and the build order on the screen looks consistent. The syrup pump count modifier options also line up—no mismatches so far. I’m going to start staging the first-rush cups closest to the register now, and I’ll holler immediately if anything changes."
+      ],
+      [
+        "Bernard Lowe",
+        "Good—thanks for checking that so quickly. I’m logging the fridge temps now; once I’m done, I’ll do a fast pass to confirm the milk level and that the first-rush cup staging matches what we’re expecting. If the promo drink button set stays consistent, you can go ahead and prep the milk for the first batch—just hold off on making any until I give the go."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Bernard. I’ve staged the first-rush cups closest to the register and I’ll prep the milk for the first batch as soon as you give the go. I’ll also keep an eye on the promo drink screen for any changes—if anything looks off, I’ll stop and flag it right away."
+      ],
+      [
+        "Bernard Lowe",
+        "Great—thanks. Fridge log’s almost done. I’m going to do that quick milk level + staging confirmation in a minute, then I’ll give you the go for the first promo batch. If the promo button set changes at all before then, flag it immediately."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Bernard. I’m holding off on making the first batch until you give the go. While you finish the fridge log, I’ll keep the milk prepped and stay watching the promo drink screen—if the button set or build order shifts, I’ll flag it immediately."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect—go ahead and keep the milk staged and ready. I’m done with the fridge log; milk level looks good, and your first-rush cup stack is lined up where I want it. Promo screen is still consistent, so you’re clear to start the first batch when you’re ready. I’ll be right here for the first two builds—if anything feels off, call it immediately and I’ll take over."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—thanks, Bernard. I’m starting the first promo batch now: I’ll follow the build order on the screen and keep the syrup pump count exactly as listed. If anything changes on the promo button set while I’m making, I’ll stop and flag it immediately."
+      ]
+    ]
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:15:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "original_description": "Bernard Lowe is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "embedding_key": "Bernard Lowe is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "poignancy": 1,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_34"
+    ]
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:15:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "original_description": "Dolores Abernathy is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "embedding_key": "Dolores Abernathy is coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:24:50",
+    "expiration": "2023-03-15 09:24:50",
+    "subject": "Bernard Lowe",
+    "predicate": "needs to remember to confirm",
+    "object": "the fridge log, milk level, and first-rush cup staging",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to confirm the fridge log, milk level, and first-rush cup staging before giving Dolores the go to start the first promo batch, and to monitor the first two builds in case the promo screen changes or the syrup pump count/build order becomes inconsistent.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to confirm the fridge log, milk level, and first-rush cup staging before giving Dolores the go to start the first promo batch, and to monitor the first two builds in case the promo screen changes or the syrup pump count/build order becomes inconsistent.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember to confirm the fridge log, milk level, and first-rush cup staging before giving Dolores the go to start the first promo batch, and to monitor the first two builds in case the promo screen changes or the syrup pump count/build order becomes inconsistent.",
+    "poignancy": 6,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "needs to remember to confirm",
+      "the fridge log, milk level, and first-rush cup staging"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:24:50",
+    "expiration": "2023-03-15 09:24:50",
+    "subject": "Dolores",
+    "predicate": "verified",
+    "object": "the promo drink POS button set, build order, and syrup pump count",
+    "description": "Bernard Lowe Bernard Lowe found it noteworthy that Dolores quickly verified the promo drink POS button set, build order, and syrup pump count had no mismatches before starting the first batch.",
+    "original_description": "Bernard Lowe Bernard Lowe found it noteworthy that Dolores quickly verified the promo drink POS button set, build order, and syrup pump count had no mismatches before starting the first batch.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found it noteworthy that Dolores quickly verified the promo drink POS button set, build order, and syrup pump count had no mismatches before starting the first batch.",
+    "poignancy": 3,
+    "valence": 4,
+    "keywords": [
+      "dolores",
+      "verified",
+      "the promo drink pos button set, build order, and syrup pump count"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:25:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room)",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:30",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:refrigerator",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Bernard Lowe's apartment:main room:refrigerator is idle",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:refrigerator is idle",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:refrigerator is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:25:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "being checked and",
+    "object": "restocked",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is being checked and restocked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is being checked and restocked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is being checked and restocked",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "refrigerator",
+      "restocked"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:35:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:35:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "managing",
+    "object": "cafe counter",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being managed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being managed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being managed",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "cafe counter"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:44:50",
+    "expiration": "2023-03-15 09:44:50",
+    "subject": "Bernard Lowe",
+    "predicate": "needs to remember to give",
+    "object": "the go/no-go to Dolores",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to give Dolores the go/no-go only after confirming the fridge log, milk level, and first-rush cup staging, and to monitor the first two builds for any promo-screen changes or syrup pump count/build-order inconsistencies before proceeding normally with the rest of the batch.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to give Dolores the go/no-go only after confirming the fridge log, milk level, and first-rush cup staging, and to monitor the first two builds for any promo-screen changes or syrup pump count/build-order inconsistencies before proceeding normally with the rest of the batch.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember to give Dolores the go/no-go only after confirming the fridge log, milk level, and first-rush cup staging, and to monitor the first two builds for any promo-screen changes or syrup pump count/build-order inconsistencies before proceeding normally with the rest of the batch.",
+    "poignancy": 7,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "needs to remember to give",
+      "the go/no-go to dolores"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:44:50",
+    "expiration": "2023-03-15 09:44:50",
+    "subject": "Bernard Lowe",
+    "predicate": "found it noteworthy",
+    "object": "the promo screen and syrup pump count/build order matching the verified setup during the first two builds",
+    "description": "Bernard Lowe Bernard Lowe found it noteworthy that the promo screen and syrup pump count/build order matched the verified setup during the first two builds, allowing the batch to continue without stopping.",
+    "original_description": "Bernard Lowe Bernard Lowe found it noteworthy that the promo screen and syrup pump count/build order matched the verified setup during the first two builds, allowing the batch to continue without stopping.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found it noteworthy that the promo screen and syrup pump count/build order matched the verified setup during the first two builds, allowing the batch to continue without stopping.",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "found it noteworthy",
+      "the promo screen and syrup pump count/build order matching the verified setup during the first two builds"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:48:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being prepared for",
+    "object": "coffee service",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for coffee service",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for coffee service",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for coffee service",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "coffee service"
+    ],
+    "filling": null
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:48:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening and starting to manage operations",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (prepping the espresso station and grinding fresh beans at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (prepping the espresso station and grinding fresh beans at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (prepping the espresso station and grinding fresh beans at Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:48:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:52:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessible to",
+    "object": "staff",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "staff"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:53:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being used for",
+    "object": "cafe operations",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for cafe operations",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for cafe operations",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for cafe operations",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "cafe operations"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "getting ready",
+    "object": "None",
+    "description": "Bernard Lowe is completing the morning routine and getting ready to head out (showering and getting dressed)",
+    "original_description": "Bernard Lowe is completing the morning routine and getting ready to head out (showering and getting dressed)",
+    "embedding_key": "Bernard Lowe is completing the morning routine and getting ready to head out (showering and getting dressed)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:53:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (opening the register, running a test transaction, and verifying receipt printer output at Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (opening the register, running a test transaction, and verifying receipt printer output at Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (opening the register, running a test transaction, and verifying receipt printer output at Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:53:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "original_description": "Dolores Abernathy is coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "embedding_key": "Dolores Abernathy is coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:03:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is accessible",
+    "object": "accessible to staff",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "accessible to staff"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 10:04:50",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "original_description": "coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "embedding_key": "coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "poignancy": 2,
+    "valence": 6,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Hi Bernard—sorry, I’m here. I can finish the fridge-log and milk level check, then stage the first-rush cups by the register and verify the promo POS button set. Just tell me when you’re ready for the go on the first promo batch."
+      ],
+      [
+        "Bernard Lowe",
+        "Morning, Dolores—thanks. Quick check: fridge-log is complete, milk level looks good, and first-rush cups are staged by the register. Promo POS button set matches what we verified. You’re clear—go ahead and start the first promo batch. I’ll watch the first two builds closely for any promo-screen or syrup pump count/build-order inconsistencies."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—starting the first promo batch now. I’ll visually confirm the promo screen build order and syrup pump count for the first two builds, and I’ll stop/flag immediately if anything doesn’t match what we verified. Let me know if you need me to pivot to register or drinks."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect—thank you. I’m going to stay right here at the counter and watch the first two builds. If the promo screen or pump/build order looks even slightly off, call it immediately and I’ll pause the batch and we’ll re-check."
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it. First build starting—I'll confirm the promo-screen build order and syrup pump count as it runs, then again on the second build. If anything even slightly mismatches, I’ll call you right away and pause."
+      ],
+      [
+        "Bernard Lowe",
+        "Great—I'm watching the first two builds on my end. Keep an eye on the promo screen wording and the syrup pump count/build order as they run; if you see anything off, call “stop” immediately and I’ll pause the batch while we re-check."
+      ],
+      [
+        "Dolores Abernathy",
+        "First build is live on my end—promo screen wording looks consistent, and the syrup pump count/build order matches what we verified. I’ll confirm again at the second build and call you immediately if anything shifts."
+      ],
+      [
+        "Bernard Lowe",
+        "Thanks, Dolores—second build in progress on my end too. Keep me posted as soon as you confirm the promo screen wording and syrup pump count/build order match again; once you give the all-clear, we’ll roll forward normally with the rest of the batch."
+      ],
+      [
+        "Dolores Abernathy",
+        "Second build just completed on my end—promo screen wording matches and the syrup pump count/build order is still consistent with what we verified. All-clear to roll forward normally?"
+      ],
+      [
+        "Bernard Lowe",
+        "Yes—thank you, Dolores. All-clear received. Roll forward normally with the rest of the promo batch. I’ll stay here and keep an eye on the screen and pump/build order as you continue."
+      ],
+      [
+        "Dolores Abernathy",
+        "Thanks, Bernard. I’ll keep monitoring the promo screen and the syrup pump count/build order as the batch continues, and I’ll call “stop” immediately if anything even slightly shifts."
+      ],
+      [
+        "Bernard Lowe",
+        "Great—thanks. I’m going to keep an eye on the next couple builds from here and do a quick spot-check on the receipt/labels as they print. If anything drifts, call it immediately; otherwise, keep rolling and pivot to register/drinks if the line starts building."
+      ],
+      [
+        "Dolores Abernathy",
+        "Understood. I’ll keep monitoring the promo screen wording and syrup pump count/build order on every build from here, and I’ll do a quick spot-check on any labels/receipts that print. If the line starts building or anything shifts, I’ll call “stop” right away and we’ll pivot to register/drinks as needed."
+      ],
+      [
+        "Bernard Lowe",
+        "Awesome—thank you, Dolores. I’ll do a quick spot-check on the first few receipts/labels that print from the ongoing batch, then I’ll step in briefly to confirm the register is ready in case we need to pivot. Keep calling out anything that even looks slightly off on the promo screen or syrup pump/build order."
+      ],
+      [
+        "Dolores Abernathy",
+        "Will do, Bernard. I’m watching the promo screen wording and the syrup pump count/build order on each build, and I’ll spot-check the labels/receipts as they print. If the line starts building or anything even slightly shifts, I’ll call “stop” right away and we’ll pivot to register/drinks as you direct."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect—thanks, Dolores. I’ll start the receipt/label spot-check on the next two prints and confirm the register is standing by. Keep calling out any promo-screen wording or syrup pump/build-order drift immediately; otherwise we’ll keep rolling."
+      ]
+    ]
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:50",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "original_description": "Bernard Lowe is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "embedding_key": "Bernard Lowe is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_54"
+    ]
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:04:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "original_description": "Dolores Abernathy is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "embedding_key": "Dolores Abernathy is coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:12:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "checking",
+    "object": "espresso machine steam pressure",
+    "description": "Maeve Millay is serving customers at the counter and making drinks (checking espresso machine steam pressure)",
+    "original_description": "Maeve Millay is serving customers at the counter and making drinks (checking espresso machine steam pressure)",
+    "embedding_key": "Maeve Millay is serving customers at the counter and making drinks (checking espresso machine steam pressure)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "espresso machine steam pressure"
+    ],
+    "filling": null
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:13:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being used for",
+    "object": "drink preparation",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for drink preparation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for drink preparation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for drink preparation",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "drink preparation"
+    ],
+    "filling": null
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:13:50",
+    "expiration": "2023-03-15 10:13:50",
+    "subject": "Bernard Lowe",
+    "predicate": "staying at",
+    "object": "the counter during the first promo batch",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to stay at the counter during the first promo batch, closely watch the first two builds for any promo-screen wording or syrup pump count/build-order inconsistencies, and be ready to pause the batch and re-check immediately if Dolores calls “stop,” while also doing spot-checks on the next couple receipt/labels prints and confirming the register is standing by for a possible pivot to register/drinks.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to stay at the counter during the first promo batch, closely watch the first two builds for any promo-screen wording or syrup pump count/build-order inconsistencies, and be ready to pause the batch and re-check immediately if Dolores calls “stop,” while also doing spot-checks on the next couple receipt/labels prints and confirming the register is standing by for a possible pivot to register/drinks.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to stay at the counter during the first promo batch, closely watch the first two builds for any promo-screen wording or syrup pump count/build-order inconsistencies, and be ready to pause the batch and re-check immediately if Dolores calls “stop,” while also doing spot-checks on the next couple receipt/labels prints and confirming the register is standing by for a possible pivot to register/drinks.",
+    "poignancy": 6,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "staying at",
+      "the counter during the first promo batch"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:closet",
+    "predicate": "storing and selecting",
+    "object": "clothes",
+    "description": "the Ville:Bernard Lowe's apartment:main room:closet is being used for storing and selecting clothes",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:closet is being used for storing and selecting clothes",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:closet is being used for storing and selecting clothes",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "closet",
+      "clothes"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:13:50",
+    "expiration": "2023-03-15 10:13:50",
+    "subject": "Bernard Lowe",
+    "predicate": "found it noteworthy that",
+    "object": "the promo screen wording and the syrup pump count/build order",
+    "description": "Bernard Lowe Bernard Lowe found it noteworthy that the promo screen wording and the syrup pump count/build order stayed consistent across the first two builds, so they could roll forward normally.",
+    "original_description": "Bernard Lowe Bernard Lowe found it noteworthy that the promo screen wording and the syrup pump count/build order stayed consistent across the first two builds, so they could roll forward normally.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found it noteworthy that the promo screen wording and the syrup pump count/build order stayed consistent across the first two builds, so they could roll forward normally.",
+    "poignancy": 2,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "found it noteworthy that",
+      "the promo screen wording and the syrup pump count/build order"
+    ],
+    "filling": null
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "behind",
+    "object": "idle",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessible to",
+    "object": "staff",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is accessible to staff",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "staff"
+    ],
+    "filling": null
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 10:14:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "original_description": "coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "embedding_key": "coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "poignancy": 1,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Morning, Bernard. I’m here—got my apron and water. I can clock in whenever you’re ready. If you want me on cups/lids by the register first, I’m set, and I’ll stay ready to pivot to drinks or the register if the line starts building."
+      ],
+      [
+        "Bernard Lowe",
+        "Morning, Maeve. Thanks—go ahead and clock in. For now, stay on cups/lids by the register and keep an eye out for any line/ticket build so we can pivot fast. I’m going to finish the opening checks and then we’ll be ready to roll the first promo batch once Dolores gives the go after the fridge log, milk level, and staging are confirmed."
+      ],
+      [
+        "Maeve Millay",
+        "Got it—clocking in now. I’ll keep cups and lids stocked by the register and watch the tickets/register area, and I’ll be ready to jump to drinks or switch over to the register the moment you need."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect, Maeve. While I finish the register opening checks, do a quick spot-check on the cup/lid stack—make sure we’re topped up for the first rush—and keep your radio on. Once I’m done, I’ll give you the signal for the first promo batch go/no-go after Dolores confirms the fridge log, milk level, and staging."
+      ],
+      [
+        "Maeve Millay",
+        "On it, Bernard. I’ll do that spot-check right now—cups/lids topped up by the register—and I’ll keep my radio on. Just tell me when Dolores has the go/no-go and I’ll be ready to pivot immediately if the line starts building."
+      ],
+      [
+        "Bernard Lowe",
+        "Good—thanks. I’m finishing the register test and receipt printer check now. Once that’s clean, I’ll confirm fridge log, milk level, and first-rush staging with Dolores, then I’ll give you the go/no-go for the first promo batch. Keep that cup/lid stack topped and watch for any ticket build."
+      ],
+      [
+        "Maeve Millay",
+        "Thanks, Bernard. I’m spot-checking the cup/lid stack again now—looks topped up. I’ll keep my radio on and stay watching the register/ticket area for the first build, then I’ll be ready to pivot to drinks or jump to the register on your signal."
+      ],
+      [
+        "Bernard Lowe",
+        "Great—appreciate it. I’m going to finish the last register/receipt checks on my end, then I’ll stay at the counter while Dolores confirms the fridge log, milk level, and first-rush staging. Once she calls it, I’ll give the go/no-go for the first promo batch. Keep that cup/lid stack full and be ready to pivot if tickets start climbing."
+      ],
+      [
+        "Maeve Millay",
+        "All set on my end, Bernard. I’ve got the cups/lids topped up by the register and I’m watching the ticket board closely. If you need me to swap to drinks or the register, just give the word—I’m ready to pivot the moment you signal."
+      ],
+      [
+        "Bernard Lowe",
+        "Good—thanks, Maeve. I’m watching the register/receipt output on my side; once Dolores confirms the fridge log, milk level, and first-rush cup staging, I’ll call the go/no-go for the first promo batch. Until then, keep that cup/lid stack topped and stay alert for the first ticket surge."
+      ],
+      [
+        "Maeve Millay",
+        "Copy that, Bernard. I’ll keep the cup/lid stack topped and stay locked on the ticket board/register area—if I see the first surge starting, I’ll let you know immediately and be ready to pivot to drinks or the register on your signal."
+      ],
+      [
+        "Bernard Lowe",
+        "Thanks, Maeve. I’m just waiting on Dolores to finish the fridge log, milk level, and staging confirmation—then I’ll call the go/no-go. Stay on cups/lids, and if you see the first tickets climbing, radio me immediately so we can pivot without hesitation."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I’m staying on the cups/lids by the register and watching the ticket board closely—if I see the first surge, I’ll radio you right away so we can pivot without hesitation."
+      ],
+      [
+        "Bernard Lowe",
+        "Perfect, Maeve. I’m going to stay at the counter while Dolores finishes her checks—fridge log, milk level, and first-rush staging. The moment she gives the all-clear, I’ll call the go/no-go and we’ll roll. Keep that stack topped and keep your eyes on the first ticket build."
+      ],
+      [
+        "Maeve Millay",
+        "Got it, Bernard. I’m still on cups/lids by the register and watching the ticket board—if I see the first surge, I’ll radio you immediately so we can pivot without hesitation. Waiting on Dolores’s all-clear for the promo go/no-go."
+      ],
+      [
+        "Bernard Lowe",
+        "Thanks, Maeve. I’m still waiting on Dolores’s confirmation—fridge log, milk level, and first-rush staging. Stay locked on that cup/lid stack and ticket board; if you see tickets start climbing, call it immediately. As soon as I get the all-clear, I’ll give you the go/no-go for the first promo batch."
+      ]
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "original_description": "Bernard Lowe is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "embedding_key": "Bernard Lowe is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_65"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:14:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "original_description": "Maeve Millay is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "embedding_key": "Maeve Millay is coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:17:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is being prepared",
+    "object": "for work",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for work",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for work",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for work",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "for work"
+    ],
+    "filling": null
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 58,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:22:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being turned on",
+    "object": "equipment",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is equipment being turned on",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is equipment being turned on",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is equipment being turned on",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "equipment"
+    ],
+    "filling": null
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "preparing",
+    "object": "breakfast",
+    "description": "Bernard Lowe is completing the morning routine and getting ready to head out (preparing breakfast and eating)",
+    "original_description": "Bernard Lowe is completing the morning routine and getting ready to head out (preparing breakfast and eating)",
+    "embedding_key": "Bernard Lowe is completing the morning routine and getting ready to head out (preparing breakfast and eating)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:24:50",
+    "expiration": "2023-03-15 10:24:50",
+    "subject": "Bernard Lowe",
+    "predicate": "giving",
+    "object": "the first promo batch go/no-go",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to wait for Dolores’s all-clear confirming the fridge log, milk level, and first-rush staging, then give Maeve the go/no-go for the first promo batch while keeping an eye on the register/receipt output and being ready to pivot if tickets start climbing.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to wait for Dolores’s all-clear confirming the fridge log, milk level, and first-rush staging, then give Maeve the go/no-go for the first promo batch while keeping an eye on the register/receipt output and being ready to pivot if tickets start climbing.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to wait for Dolores’s all-clear confirming the fridge log, milk level, and first-rush staging, then give Maeve the go/no-go for the first promo batch while keeping an eye on the register/receipt output and being ready to pivot if tickets start climbing.",
+    "poignancy": 7,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "giving",
+      "the first promo batch go/no-go"
+    ],
+    "filling": null
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:24:50",
+    "expiration": "2023-03-15 10:24:50",
+    "subject": "Bernard Lowe",
+    "predicate": "giving",
+    "object": "the go/no-go for the first promo batch",
+    "description": "Bernard Lowe Bernard Lowe found it noteworthy that Dolores’s confirmation of the fridge log, milk level, and first-rush staging was the required trigger for giving the go/no-go for the first promo batch.",
+    "original_description": "Bernard Lowe Bernard Lowe found it noteworthy that Dolores’s confirmation of the fridge log, milk level, and first-rush staging was the required trigger for giving the go/no-go for the first promo batch.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found it noteworthy that Dolores’s confirmation of the fridge log, milk level, and first-rush staging was the required trigger for giving the go/no-go for the first promo batch.",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "giving",
+      "the go/no-go for the first promo batch"
+    ],
+    "filling": null
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 59,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:25:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "checking",
+    "object": "espresso machine steam pressure",
+    "description": "Maeve Millay is serving customers at the counter and making drinks (checking espresso machine steam pressure)",
+    "original_description": "Maeve Millay is serving customers at the counter and making drinks (checking espresso machine steam pressure)",
+    "embedding_key": "Maeve Millay is serving customers at the counter and making drinks (checking espresso machine steam pressure)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "espresso machine steam pressure"
+    ],
+    "filling": null
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 60,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:25:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "unattended",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "behind the cafe counter",
+      "unattended"
+    ],
+    "filling": null
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 61,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:25:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "in use for",
+    "object": "drink preparation",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use for drink preparation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use for drink preparation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is in use for drink preparation",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "drink preparation"
+    ],
+    "filling": null
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 62,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:25:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (checking the espresso machine and turning on equipment)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (checking the espresso machine and turning on equipment)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and getting ready for work (checking the espresso machine and turning on equipment)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:refrigerator",
+    "predicate": "being used for",
+    "object": "breakfast storage",
+    "description": "the Ville:Bernard Lowe's apartment:main room:refrigerator is being used for breakfast storage",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:refrigerator is being used for breakfast storage",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:refrigerator is being used for breakfast storage",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "breakfast storage"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "getting ready to head out",
+    "object": "work essentials and checking bag contents",
+    "description": "Bernard Lowe is completing the morning routine and getting ready to head out (gathering work essentials and checking bag contents)",
+    "original_description": "Bernard Lowe is completing the morning routine and getting ready to head out (gathering work essentials and checking bag contents)",
+    "embedding_key": "Bernard Lowe is completing the morning routine and getting ready to head out (gathering work essentials and checking bag contents)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "work essentials and checking bag contents"
+    ],
+    "filling": null
+  }
+}

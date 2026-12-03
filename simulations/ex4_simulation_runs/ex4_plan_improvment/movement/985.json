@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. I’m here—quick check: I can take drinks first if the line builds, or register if tickets start piling up. I’m ready to do the promo POS button verification and stage first-rush cups, but I’ll wait for your go before I start the first batch. What do you need most right now?"
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. Thanks—right now I need the go/no-go confirmations: fridge log looks good, milk level is topped, and first-rush cup staging is set. I’m going to finish the opening checks at the register and then I’ll give you the go for the first promo batch. Also, keep an eye on the first two builds in case the promo screen or syrup pump count/build order doesn’t match what we verified."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll keep my eyes on the promo screen and the syrup pump count/build order for the first two builds, and I’ll stop/flag immediately if anything doesn’t match what we verified. I’m set on fridge log, milk, and staging—just give me the go when you’re done at the register and I’ll start the first batch."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect. I’m finishing the register checks now—once I confirm everything matches on my end, I’ll give you the go. For the first two builds, call it out right away if the promo screen changes or if the syrup pump count/build order looks off."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll stay on promo screen/syrup pump count and be ready to call it immediately if anything shifts. I’m set—once you give the go, I’ll start the first promo batch right away and keep the first two builds under close watch."
+        ],
+        [
+          "Bernard Lowe",
+          "Alright—thanks. I’m confirming the last details on the fridge log and milk level now, and I’ll do a quick look at the first-rush cups one more time. Once I’m satisfied, I’ll give you the go for the first promo batch."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Bernard. I’m going to stay by the promo POS screen and the syrup pump count/build order—cups are staged and ready. Once you give the go, I’ll start immediately, and I’ll call it out on the first two builds if anything looks off."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—I'm done with the register checks. Fridge log matches, milk level is topped, and first-rush cups are staged correctly. Dolores, go ahead and start the first promo batch now. Keep eyes on the first two builds—if the promo screen or syrup pump count/build order doesn’t line up with what we verified, stop and flag me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Go ahead—starting the first promo batch now. I’m watching the promo screen and syrup pump count/build order closely; first two builds coming up. If anything even slightly mismatches what we verified, I’ll stop and flag you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Great—thanks, Dolores. I’m going to monitor the first two builds from here and I’ll watch for any promo-screen changes or syrup pump/build-order inconsistencies. Call out immediately if you see anything drift, otherwise keep the batch moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "On it, Bernard. First two builds in progress now—promo screen and syrup pump count are matching what we verified so far. I’ll call out immediately if anything shifts."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks. I’m watching the first two builds with you. Let me know the moment the first one completes, and again after the second—otherwise keep it moving and stay on promo screen/syrup pump count."
+        ],
+        [
+          "Dolores Abernathy",
+          "First build just completed—promo screen and syrup pump count matched what we verified. Second build is in progress now; I’m staying on the screen and will call out immediately when it finishes."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect—thank you. I’m staying on watch; once the second build completes, give me a quick confirmation that the promo screen and syrup pump count/build order still match. After that, we can keep the batch moving without stopping unless you flag anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Second build just finished—promo screen and syrup pump count/build order still match what we verified. Batch can keep moving; I’m staying on promo screen and will flag immediately if anything drifts."
+        ],
+        [
+          "Bernard Lowe",
+          "Excellent—thanks, Dolores. We’re green on the first two. Keep the promo screen and syrup pump count/build order under watch, but you can proceed normally with the rest of the batch. If anything even looks slightly off, stop and flag me right away."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. I’m here—quick check: I can take drinks first if the line builds, or register if tickets start piling up. I’m ready to do the promo POS button verification and stage first-rush cups, but I’ll wait for your go before I start the first batch. What do you need most right now?"
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. Thanks—right now I need the go/no-go confirmations: fridge log looks good, milk level is topped, and first-rush cup staging is set. I’m going to finish the opening checks at the register and then I’ll give you the go for the first promo batch. Also, keep an eye on the first two builds in case the promo screen or syrup pump count/build order doesn’t match what we verified."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it. I’ll keep my eyes on the promo screen and the syrup pump count/build order for the first two builds, and I’ll stop/flag immediately if anything doesn’t match what we verified. I’m set on fridge log, milk, and staging—just give me the go when you’re done at the register and I’ll start the first batch."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect. I’m finishing the register checks now—once I confirm everything matches on my end, I’ll give you the go. For the first two builds, call it out right away if the promo screen changes or if the syrup pump count/build order looks off."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll stay on promo screen/syrup pump count and be ready to call it immediately if anything shifts. I’m set—once you give the go, I’ll start the first promo batch right away and keep the first two builds under close watch."
+        ],
+        [
+          "Bernard Lowe",
+          "Alright—thanks. I’m confirming the last details on the fridge log and milk level now, and I’ll do a quick look at the first-rush cups one more time. Once I’m satisfied, I’ll give you the go for the first promo batch."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Bernard. I’m going to stay by the promo POS screen and the syrup pump count/build order—cups are staged and ready. Once you give the go, I’ll start immediately, and I’ll call it out on the first two builds if anything looks off."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—I'm done with the register checks. Fridge log matches, milk level is topped, and first-rush cups are staged correctly. Dolores, go ahead and start the first promo batch now. Keep eyes on the first two builds—if the promo screen or syrup pump count/build order doesn’t line up with what we verified, stop and flag me immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Go ahead—starting the first promo batch now. I’m watching the promo screen and syrup pump count/build order closely; first two builds coming up. If anything even slightly mismatches what we verified, I’ll stop and flag you immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Great—thanks, Dolores. I’m going to monitor the first two builds from here and I’ll watch for any promo-screen changes or syrup pump/build-order inconsistencies. Call out immediately if you see anything drift, otherwise keep the batch moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "On it, Bernard. First two builds in progress now—promo screen and syrup pump count are matching what we verified so far. I’ll call out immediately if anything shifts."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks. I’m watching the first two builds with you. Let me know the moment the first one completes, and again after the second—otherwise keep it moving and stay on promo screen/syrup pump count."
+        ],
+        [
+          "Dolores Abernathy",
+          "First build just completed—promo screen and syrup pump count matched what we verified. Second build is in progress now; I’m staying on the screen and will call out immediately when it finishes."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect—thank you. I’m staying on watch; once the second build completes, give me a quick confirmation that the promo screen and syrup pump count/build order still match. After that, we can keep the batch moving without stopping unless you flag anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Second build just finished—promo screen and syrup pump count/build order still match what we verified. Batch can keep moving; I’m staying on promo screen and will flag immediately if anything drifts."
+        ],
+        [
+          "Bernard Lowe",
+          "Excellent—thanks, Dolores. We’re green on the first two. Keep the promo screen and syrup pump count/build order under watch, but you can proceed normally with the rest of the batch. If anything even looks slightly off, stop and flag me right away."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        30
+      ],
+      "pronunciato": "🚶‍♂️☕️",
+      "description": "walking to Hobbs Cafe and arriving by 8:00 am (walking along the street toward Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:43:10"
+  }
+}

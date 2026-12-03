@@ -1,0 +1,116 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe and arriving to start the day (starting opening checks at the register and preparing to greet customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        122,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just finishing up my little snack for the walk—are you all set for the shift handoff? I’ll text you as soon as I check in at Hobbs with whatever looks most urgent first (drinks if the line’s long, register if tickets are piling up), especially if Bernard’s swamped."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yeah—I’m all set for the handoff. I’ve got my apron and water, phone on, and I’ll be at Hobbs a little before eight. Text me as soon as you’re checked in and I’ll jump on the most urgent thing first."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thanks. I’m heading out after I grab my water bottle. I’ll text you the moment I’m checked in at Hobbs with what’s most urgent, and if Bernard looks overwhelmed I’ll jump straight in where you tell me."
+        ],
+        [
+          "Maeve Millay",
+          "Great—thank you. I’ll head out as soon as I finish packing this up. If you get there and it’s calm, just send me what you want me to start with anyway; otherwise I’ll wait for your text and jump in right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll be there around eight—if it’s calm I’ll check in with Bernard first, but otherwise I’ll go straight to whichever you tell me to cover. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good, Dolores. I’ll be by the door with my stuff once I’m done here—see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—then I’ll head out now. I’ll text you the moment I’m checked in at Hobbs with what’s most urgent, and we’ll keep it steady. See you soon."
+        ],
+        [
+          "Maeve Millay",
+          "Alright—thanks, Dolores. Have a good walk over. I’ll be by the door as soon as I’m done here, and I’ll keep my phone on for your text."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m heading out now—see you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Got it—thanks, Dolores. Text me when you’re checked in, and we’ll keep it calm. See you at Hobbs."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        122,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just finishing up my little snack for the walk—are you all set for the shift handoff? I’ll text you as soon as I check in at Hobbs with whatever looks most urgent first (drinks if the line’s long, register if tickets are piling up), especially if Bernard’s swamped."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Yeah—I’m all set for the handoff. I’ve got my apron and water, phone on, and I’ll be at Hobbs a little before eight. Text me as soon as you’re checked in and I’ll jump on the most urgent thing first."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thanks. I’m heading out after I grab my water bottle. I’ll text you the moment I’m checked in at Hobbs with what’s most urgent, and if Bernard looks overwhelmed I’ll jump straight in where you tell me."
+        ],
+        [
+          "Maeve Millay",
+          "Great—thank you. I’ll head out as soon as I finish packing this up. If you get there and it’s calm, just send me what you want me to start with anyway; otherwise I’ll wait for your text and jump in right away."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll be there around eight—if it’s calm I’ll check in with Bernard first, but otherwise I’ll go straight to whichever you tell me to cover. See you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good, Dolores. I’ll be by the door with my stuff once I’m done here—see you at Hobbs."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—then I’ll head out now. I’ll text you the moment I’m checked in at Hobbs with what’s most urgent, and we’ll keep it steady. See you soon."
+        ],
+        [
+          "Maeve Millay",
+          "Alright—thanks, Dolores. Have a good walk over. I’ll be by the door as soon as I’m done here, and I’ll keep my phone on for your text."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’m heading out now—see you at Hobbs."
+        ],
+        [
+          "Maeve Millay",
+          "Got it—thanks, Dolores. Text me when you’re checked in, and we’ll keep it calm. See you at Hobbs."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:58:50"
+  }
+}

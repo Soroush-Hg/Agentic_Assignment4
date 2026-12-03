@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. You’re right on time—go ahead and clock in when you get inside. I’m doing a quick check of the fridge temps and restocking the back, then I’ll run you through today’s prep list. Anything you need before you start?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. Thanks—clocking in now. Um, just—if you can—tell me what looks most urgent right off the bat today. I’m ready to jump in wherever you need me first."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks. First priority: pull the espresso shots for the morning calibration (make sure the grinder’s set and the portafilters are clean), then check we’ve got enough milk and cups for the first rush. After that, prep the afternoon pastry case—there are a couple items we’ll need to rotate and label. \n\nBefore you start: do a quick visual on the POS buttons for the new promo drink—if anything looks off, tell me right away. Otherwise, I’ll have you jump on milk restock and cup staging while I finish the fridge log. Sound good?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes—sound good. I’ll do the quick POS visual first, then I’ll start with milk restock and cup staging while you finish the fridge log. Anything specific you want me to watch for on the promo drink besides the buttons?"
+        ],
+        [
+          "Bernard Lowe",
+          "Good question—besides the buttons, just watch the drink build order on the screen and make sure the recipe calls for the right syrup pump count. If the modifier options look mismatched, flag it before you make the first one. Otherwise, you’re set. I’ll finish the fridge log and be right back to confirm the milk/cup staging is lined up for the first rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it—POS buttons, then I’ll watch the build order on the screen and double-check the syrup pump count and any modifier mismatches before the first promo drink. I’m going to start with the milk restock and cup staging once I’ve done that visual, and I’ll flag anything that looks off right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect. One more thing—when you’re staging cups, keep the first-rush stack closest to the register so we don’t have to reach across the counter. I’ll be at the fridge log for a minute; holler if the promo drink screen looks inconsistent or if the syrup pump count doesn’t match the recipe."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks. I’m going to do the quick POS visual now, then I’ll start staging the first-rush cups closest to the register. I’ll flag any modifier mismatches or anything off on the promo drink screen immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Great. While you’re doing that POS check, I’m going to finish the fridge log and then I’ll confirm the milk level and that the cup staging matches the first-rush order. If you spot anything off on the promo drink screen—buttons, build order, or syrup pump count—stop and flag it before you make the first one."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright—POS is up. I’m seeing the promo drink button set matches what we discussed, and the build order on the screen looks consistent. The syrup pump count modifier options also line up—no mismatches so far. I’m going to start staging the first-rush cups closest to the register now, and I’ll holler immediately if anything changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks for checking that so quickly. I’m logging the fridge temps now; once I’m done, I’ll do a fast pass to confirm the milk level and that the first-rush cup staging matches what we’re expecting. If the promo drink button set stays consistent, you can go ahead and prep the milk for the first batch—just hold off on making any until I give the go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Bernard. I’ve staged the first-rush cups closest to the register and I’ll prep the milk for the first batch as soon as you give the go. I’ll also keep an eye on the promo drink screen for any changes—if anything looks off, I’ll stop and flag it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Great—thanks. Fridge log’s almost done. I’m going to do that quick milk level + staging confirmation in a minute, then I’ll give you the go for the first promo batch. If the promo button set changes at all before then, flag it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Bernard. I’m holding off on making the first batch until you give the go. While you finish the fridge log, I’ll keep the milk prepped and stay watching the promo drink screen—if the button set or build order shifts, I’ll flag it immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect—go ahead and keep the milk staged and ready. I’m done with the fridge log; milk level looks good, and your first-rush cup stack is lined up where I want it. Promo screen is still consistent, so you’re clear to start the first batch when you’re ready. I’ll be right here for the first two builds—if anything feels off, call it immediately and I’ll take over."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks, Bernard. I’m starting the first promo batch now: I’ll follow the build order on the screen and keep the syrup pump count exactly as listed. If anything changes on the promo button set while I’m making, I’ll stop and flag it immediately."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Morning, Dolores. You’re right on time—go ahead and clock in when you get inside. I’m doing a quick check of the fridge temps and restocking the back, then I’ll run you through today’s prep list. Anything you need before you start?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. Thanks—clocking in now. Um, just—if you can—tell me what looks most urgent right off the bat today. I’m ready to jump in wherever you need me first."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks. First priority: pull the espresso shots for the morning calibration (make sure the grinder’s set and the portafilters are clean), then check we’ve got enough milk and cups for the first rush. After that, prep the afternoon pastry case—there are a couple items we’ll need to rotate and label. \n\nBefore you start: do a quick visual on the POS buttons for the new promo drink—if anything looks off, tell me right away. Otherwise, I’ll have you jump on milk restock and cup staging while I finish the fridge log. Sound good?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes—sound good. I’ll do the quick POS visual first, then I’ll start with milk restock and cup staging while you finish the fridge log. Anything specific you want me to watch for on the promo drink besides the buttons?"
+        ],
+        [
+          "Bernard Lowe",
+          "Good question—besides the buttons, just watch the drink build order on the screen and make sure the recipe calls for the right syrup pump count. If the modifier options look mismatched, flag it before you make the first one. Otherwise, you’re set. I’ll finish the fridge log and be right back to confirm the milk/cup staging is lined up for the first rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Got it—POS buttons, then I’ll watch the build order on the screen and double-check the syrup pump count and any modifier mismatches before the first promo drink. I’m going to start with the milk restock and cup staging once I’ve done that visual, and I’ll flag anything that looks off right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect. One more thing—when you’re staging cups, keep the first-rush stack closest to the register so we don’t have to reach across the counter. I’ll be at the fridge log for a minute; holler if the promo drink screen looks inconsistent or if the syrup pump count doesn’t match the recipe."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks. I’m going to do the quick POS visual now, then I’ll start staging the first-rush cups closest to the register. I’ll flag any modifier mismatches or anything off on the promo drink screen immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Great. While you’re doing that POS check, I’m going to finish the fridge log and then I’ll confirm the milk level and that the cup staging matches the first-rush order. If you spot anything off on the promo drink screen—buttons, build order, or syrup pump count—stop and flag it before you make the first one."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright—POS is up. I’m seeing the promo drink button set matches what we discussed, and the build order on the screen looks consistent. The syrup pump count modifier options also line up—no mismatches so far. I’m going to start staging the first-rush cups closest to the register now, and I’ll holler immediately if anything changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks for checking that so quickly. I’m logging the fridge temps now; once I’m done, I’ll do a fast pass to confirm the milk level and that the first-rush cup staging matches what we’re expecting. If the promo drink button set stays consistent, you can go ahead and prep the milk for the first batch—just hold off on making any until I give the go."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Bernard. I’ve staged the first-rush cups closest to the register and I’ll prep the milk for the first batch as soon as you give the go. I’ll also keep an eye on the promo drink screen for any changes—if anything looks off, I’ll stop and flag it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Great—thanks. Fridge log’s almost done. I’m going to do that quick milk level + staging confirmation in a minute, then I’ll give you the go for the first promo batch. If the promo button set changes at all before then, flag it immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Bernard. I’m holding off on making the first batch until you give the go. While you finish the fridge log, I’ll keep the milk prepped and stay watching the promo drink screen—if the button set or build order shifts, I’ll flag it immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect—go ahead and keep the milk staged and ready. I’m done with the fridge log; milk level looks good, and your first-rush cup stack is lined up where I want it. Promo screen is still consistent, so you’re clear to start the first batch when you’re ready. I’ll be right here for the first two builds—if anything feels off, call it immediately and I’ll take over."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay—thanks, Bernard. I’m starting the first promo batch now: I’ll follow the build order on the screen and keep the syrup pump count exactly as listed. If anything changes on the promo button set while I’m making, I’ll stop and flag it immediately."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        116,
+        45
+      ],
+      "pronunciato": "🚶‍♂️☕️",
+      "description": "walking to Hobbs Cafe and arriving by 8:00 am (checking route to Hobbs Cafe) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:16:40"
+  }
+}

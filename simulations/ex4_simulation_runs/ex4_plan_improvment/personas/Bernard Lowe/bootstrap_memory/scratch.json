@@ -1,0 +1,432 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 10:25:10",
+  "curr_tile": [
+    81,
+    19
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "",
+  "learned": "",
+  "currently": "Bernard is heading to the cafe to open up for the day.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 3,
+  "importance_ele_n": 63,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe and arrive by 8:00 am",
+    "open Hobbs Cafe and start managing operations from 8:00 am to 10:00 am",
+    "monitor baristas and handle cafe operations from 10:00 am to 12:00 pm",
+    "have lunch at 12:00 pm",
+    "check inventory and prep for afternoon service from 1:00 pm to 3:00 pm",
+    "monitor baristas and manage operations from 3:00 pm to 4:00 pm",
+    "close Hobbs Cafe at 4:00 pm",
+    "walk home from 4:00 pm to 5:00 pm",
+    "relax and unwind at 5:00 pm",
+    "personal time and light chores from 6:00 pm to 7:00 pm",
+    "have dinner at 8:00 pm",
+    "get ready for bed and wind down from 9:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "completing the morning routine and getting ready to head out (waking up and drinking water)",
+      10
+    ],
+    [
+      "completing the morning routine and getting ready to head out (showering and getting dressed)",
+      10
+    ],
+    [
+      "completing the morning routine and getting ready to head out (preparing breakfast and eating)",
+      10
+    ],
+    [
+      "completing the morning routine and getting ready to head out (gathering work essentials and checking bag contents)",
+      10
+    ],
+    [
+      "completing the morning routine and getting ready to head out (taking a short break and stretching)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (checking weather and choosing walking clothing)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (locking up home and grabbing keys)",
+      5
+    ],
+    [
+      "completing the morning routine and getting ready to head out (walking to Hobbs Cafe and arriving)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and arriving to start the day (walking out of home toward Hobbs Cafe)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and arriving to start the day (passing the corner near the cafe and checking the route)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and arriving to start the day (stopping at a nearby bench for a short breather)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and arriving to start the day (continuing the walk to Hobbs Cafe and approaching the front entrance)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and arriving to start the day (unlocking the front door and turning on exterior lights)",
+      10
+    ],
+    [
+      "walking to Hobbs Cafe and arriving to start the day (stepping inside and assessing the counter area for supplies)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and arriving to start the day (filling the water station and setting out initial cups)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and arriving to start the day (starting opening checks at the register and preparing to greet customers)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (unlocking the front door at Hobbs Cafe)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (turning on lights and powering up the POS system at Hobbs Cafe)",
+      5
+    ],
+    [
+      "coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go",
+      9
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (reviewing the day’s reservation and order notes on the cafe clipboard at Hobbs Cafe)",
+      2
+    ],
+    [
+      "coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched",
+      9
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (reviewing the day’s reservation and order notes on the cafe clipboard at Hobbs Cafe)",
+      3
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (prepping the espresso station and grinding fresh beans at Hobbs Cafe)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (opening the register, running a test transaction, and verifying receipt printer output at Hobbs Cafe)",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+      1
+    ],
+    [
+      "coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies",
+      9
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+      1
+    ],
+    [
+      "coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds",
+      10
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+      1
+    ],
+    [
+      "coordinating a morning promo readiness check by confirming register/receipt output, completing fridge-log and milk level verification, staging first-rush cups, validating promo POS button set and promo screen wording, then issuing “all set” for Maeve’s go/no-go and calling “stop” if any wording or build-order/syrup pump inconsistencies appear",
+      13
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)",
+      2
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (welcoming first customers and monitoring the barista workflow at Hobbs Cafe)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations (logging opening checklist completion and confirming cash float at Hobbs Cafe)",
+      5
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (checking POS system status)",
+      5
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (verifying coffee grinder settings)",
+      5
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (monitoring baristas pulling espresso shots)",
+      10
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (observing milk steaming technique)",
+      5
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (reviewing queue and adjusting staffing)",
+      5
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (handling customer order issues at the counter)",
+      10
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (inspecting pastry display freshness)",
+      5
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (checking inventory levels on the back shelf)",
+      5
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (updating daily prep list on the office computer)",
+      10
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (taking a 5-minute break at the staff table)",
+      5
+    ],
+    [
+      "monitoring the baristas and handling cafe operations (coaching baristas on drink consistency)",
+      5
+    ],
+    [
+      "having lunch while keeping an eye on the cafe",
+      60
+    ],
+    [
+      "checking inventory and prepping for afternoon service",
+      120
+    ],
+    [
+      "monitoring the baristas and managing operations",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and wrapping up operations for the day",
+      60
+    ],
+    [
+      "walking home from Hobbs Cafe",
+      60
+    ],
+    [
+      "relaxing and unwinding after work",
+      60
+    ],
+    [
+      "doing personal time and light chores",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "getting ready for bed and winding down",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "completing the morning routine and getting ready to head out",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe and arriving to start the day",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and starting to manage operations",
+      60
+    ],
+    [
+      "monitoring the baristas and handling cafe operations",
+      120
+    ],
+    [
+      "having lunch while keeping an eye on the cafe",
+      60
+    ],
+    [
+      "checking inventory and prepping for afternoon service",
+      120
+    ],
+    [
+      "monitoring the baristas and managing operations",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and wrapping up operations for the day",
+      60
+    ],
+    [
+      "walking home from Hobbs Cafe",
+      60
+    ],
+    [
+      "relaxing and unwinding after work",
+      60
+    ],
+    [
+      "doing personal time and light chores",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "getting ready for bed and winding down",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "\u003cpersona\u003e Dolores Abernathy",
+  "act_start_time": "February 13, 2023, 10:25:10",
+  "act_duration": 13,
+  "act_description": "coordinating a morning promo readiness check by confirming register/receipt output, completing fridge-log and milk level verification, staging first-rush cups, validating promo POS button set and promo screen wording, then issuing “all set” for Maeve’s go/no-go and calling “stop” if any wording or build-order/syrup pump inconsistencies appear",
+  "act_pronunciatio": "💬",
+  "act_event": [
+    "Bernard Lowe",
+    "chat with",
+    "Dolores Abernathy"
+  ],
+  "act_obj_description": "",
+  "act_obj_pronunciatio": "",
+  "act_obj_event": [
+    "",
+    "",
+    ""
+  ],
+  "chatting_with": "Dolores Abernathy",
+  "chat": [
+    [
+      "Dolores Abernathy",
+      "Morning, Bernard. I’m heading in—did you finish the register and the final checks? I’ll get the fridge-log and milk level check done, stage the first-rush cups by the register, and then verify the promo POS button set and the promo screen wording before I start anything. If you need me to jump in anywhere, tell me where Maeve is most covered."
+    ],
+    [
+      "Bernard Lowe",
+      "Morning, Dolores. Yes—I’ve finished the register and the final checks, and I’m set at the counter with the receipt printer output verified. Go ahead with the fridge-log, milk level, and stage the first-rush cups by the register, then do your promo POS button set + promo screen wording verification.\n\nOnce you give me the all-clear on those three (fridge log, milk level, and first-rush staging), I’ll give Maeve the go/no-go for the first promo batch. Keep an eye on the first two builds for any promo-screen wording changes or syrup pump/build-order inconsistencies—if anything looks off, call “stop” immediately and I’ll pivot."
+    ],
+    [
+      "Dolores Abernathy",
+      "Got it, Bernard. I’ll start with the fridge-log and milk level check now, then stage the first-rush cups by the register. After that, I’ll verify the promo POS button set and the promo screen wording—then I’ll text you “all set” for the go/no-go. I’ll watch the first two builds closely and call “stop” immediately if anything changes."
+    ],
+    [
+      "Bernard Lowe",
+      "Perfect. I’ll stay at the counter and keep an eye on the register/receipt output. Once you text “all set,” I’ll give Maeve the go/no-go for the first promo batch—otherwise we hold. If you see anything off on the promo screen or syrup pump/build order, call “stop” right away."
+    ],
+    [
+      "Dolores Abernathy",
+      "Thanks, Bernard. I’m on it—fridge-log first, then milk level, then I’ll stage the first-rush cups right by the register. After that I’ll verify the promo POS button set and the promo screen wording, and I’ll text you “all set” before we start the first batch."
+    ],
+    [
+      "Bernard Lowe",
+      "Great—thanks. I’m watching the register and the receipt/label prints from here. When you’re done with the fridge log, milk level, and first-rush staging, text me “all set,” and I’ll immediately give Maeve the go/no-go for the first promo batch. If anything on the promo screen looks different, or if the build order/syrup pump count doesn’t match, call “stop” right away—no hesitation."
+    ],
+    [
+      "Dolores Abernathy",
+      "Okay—starting fridge-log and milk level now, then I’ll stage the first-rush cups by the register. Once I’ve verified the promo POS button set and the promo screen wording, I’ll text you “all set.”"
+    ],
+    [
+      "Bernard Lowe",
+      "Good—take your time and do it in that order. I’m staying right here at the counter watching the receipt/label output. When you’re done with the fridge log, milk level, and first-rush staging, and then the promo POS + screen wording, text me “all set.” If anything looks off, call “stop” immediately and we’ll pivot."
+    ],
+    [
+      "Dolores Abernathy",
+      "Alright—fridge-log and milk level are in progress now. I’ll stage the first-rush cups by the register right after, then I’ll verify the promo POS button set and the promo screen wording. Once those three are green, I’ll text you “all set” for the go/no-go."
+    ],
+    [
+      "Bernard Lowe",
+      "Thanks, Dolores. I’m right here at the counter—watching the receipt/label output. Once you’ve staged the first-rush cups and you’re done with the promo POS + screen wording, text me “all set.” If you see anything that doesn’t match the verified setup, call “stop” immediately and we’ll pause before Maeve starts the first promo batch."
+    ],
+    [
+      "Dolores Abernathy",
+      "Fridge-log and milk level are almost wrapped—then I’ll stage the first-rush cups right by the register. After that I’ll verify the promo POS button set and the promo screen wording, and I’ll text you “all set” as soon as those three are green."
+    ],
+    [
+      "Bernard Lowe",
+      "Perfect—take your time. Once the fridge-log, milk level, and first-rush cup staging are done, then when you’ve verified the promo POS button set and the promo screen wording, text me “all set.” I’ll be right here at the counter watching the receipt/label output; if anything looks different, call “stop” immediately so we can pivot before Maeve starts the first promo batch."
+    ],
+    [
+      "Dolores Abernathy",
+      "Bernard—fridge-log and milk level are both green. I’m staging the first-rush cups right by the register now, then I’ll verify the promo POS button set and the promo screen wording. As soon as those are confirmed, I’ll text you “all set”."
+    ],
+    [
+      "Bernard Lowe",
+      "Got it, Dolores—thanks. Once the first-rush cups are staged and you’ve confirmed the promo POS button set + promo screen wording, text me “all set.” I’ll be ready to immediately give Maeve the go/no-go for the first promo batch, and I’m watching the receipt/label output from here. If anything looks off, call “stop” right away."
+    ],
+    [
+      "Dolores Abernathy",
+      "Okay—first-rush cups staged by the register. I’m going to verify the promo POS button set and the promo screen wording now, and I’ll text you “all set” as soon as both match what we checked. If anything even looks different, I’ll call “stop” immediately."
+    ],
+    [
+      "Bernard Lowe",
+      "Perfect, Dolores—take your time. I’m watching the receipt/label output here. Once you confirm the promo POS button set and the promo screen wording (and after the first-rush cups are staged), text me “all set” and I’ll give Maeve the go/no-go for the first promo batch immediately. If anything looks even slightly different, call “stop” right away so we can pivot."
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Dolores Abernathy": 120,
+    "Maeve Millay": 54
+  },
+  "chatting_end_time": "February 13, 2023, 10:39:00",
+  "act_path_set": false,
+  "planned_path": null
+}

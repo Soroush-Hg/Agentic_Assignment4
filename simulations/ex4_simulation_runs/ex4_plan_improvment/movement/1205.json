@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m here—got my apron and water. I can clock in whenever you’re ready. If you want me on cups/lids by the register first, I’m set, and I’ll stay ready to pivot to drinks or the register if the line starts building."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Maeve. Thanks—go ahead and clock in. For now, stay on cups/lids by the register and keep an eye out for any line/ticket build so we can pivot fast. I’m going to finish the opening checks and then we’ll be ready to roll the first promo batch once Dolores gives the go after the fridge log, milk level, and staging are confirmed."
+        ],
+        [
+          "Maeve Millay",
+          "Got it—clocking in now. I’ll keep cups and lids stocked by the register and watch the tickets/register area, and I’ll be ready to jump to drinks or switch over to the register the moment you need."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect, Maeve. While I finish the register opening checks, do a quick spot-check on the cup/lid stack—make sure we’re topped up for the first rush—and keep your radio on. Once I’m done, I’ll give you the signal for the first promo batch go/no-go after Dolores confirms the fridge log, milk level, and staging."
+        ],
+        [
+          "Maeve Millay",
+          "On it, Bernard. I’ll do that spot-check right now—cups/lids topped up by the register—and I’ll keep my radio on. Just tell me when Dolores has the go/no-go and I’ll be ready to pivot immediately if the line starts building."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks. I’m finishing the register test and receipt printer check now. Once that’s clean, I’ll confirm fridge log, milk level, and first-rush staging with Dolores, then I’ll give you the go/no-go for the first promo batch. Keep that cup/lid stack topped and watch for any ticket build."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Bernard. I’m spot-checking the cup/lid stack again now—looks topped up. I’ll keep my radio on and stay watching the register/ticket area for the first build, then I’ll be ready to pivot to drinks or jump to the register on your signal."
+        ],
+        [
+          "Bernard Lowe",
+          "Great—appreciate it. I’m going to finish the last register/receipt checks on my end, then I’ll stay at the counter while Dolores confirms the fridge log, milk level, and first-rush staging. Once she calls it, I’ll give the go/no-go for the first promo batch. Keep that cup/lid stack full and be ready to pivot if tickets start climbing."
+        ],
+        [
+          "Maeve Millay",
+          "All set on my end, Bernard. I’ve got the cups/lids topped up by the register and I’m watching the ticket board closely. If you need me to swap to drinks or the register, just give the word—I’m ready to pivot the moment you signal."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks, Maeve. I’m watching the register/receipt output on my side; once Dolores confirms the fridge log, milk level, and first-rush cup staging, I’ll call the go/no-go for the first promo batch. Until then, keep that cup/lid stack topped and stay alert for the first ticket surge."
+        ],
+        [
+          "Maeve Millay",
+          "Copy that, Bernard. I’ll keep the cup/lid stack topped and stay locked on the ticket board/register area—if I see the first surge starting, I’ll let you know immediately and be ready to pivot to drinks or the register on your signal."
+        ],
+        [
+          "Bernard Lowe",
+          "Thanks, Maeve. I’m just waiting on Dolores to finish the fridge log, milk level, and staging confirmation—then I’ll call the go/no-go. Stay on cups/lids, and if you see the first tickets climbing, radio me immediately so we can pivot without hesitation."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m staying on the cups/lids by the register and watching the ticket board closely—if I see the first surge, I’ll radio you right away so we can pivot without hesitation."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect, Maeve. I’m going to stay at the counter while Dolores finishes her checks—fridge log, milk level, and first-rush staging. The moment she gives the all-clear, I’ll call the go/no-go and we’ll roll. Keep that stack topped and keep your eyes on the first ticket build."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I’m still on cups/lids by the register and watching the ticket board—if I see the first surge, I’ll radio you immediately so we can pivot without hesitation. Waiting on Dolores’s all-clear for the promo go/no-go."
+        ],
+        [
+          "Bernard Lowe",
+          "Thanks, Maeve. I’m still waiting on Dolores’s confirmation—fridge log, milk level, and first-rush staging. Stay locked on that cup/lid stack and ticket board; if you see tickets start climbing, call it immediately. As soon as I get the all-clear, I’ll give you the go/no-go for the first promo batch."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️👔",
+      "description": "walking to Hobbs Cafe and getting ready for work (putting on the cafe apron behind the counter) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m here—got my apron and water. I can clock in whenever you’re ready. If you want me on cups/lids by the register first, I’m set, and I’ll stay ready to pivot to drinks or the register if the line starts building."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning, Maeve. Thanks—go ahead and clock in. For now, stay on cups/lids by the register and keep an eye out for any line/ticket build so we can pivot fast. I’m going to finish the opening checks and then we’ll be ready to roll the first promo batch once Dolores gives the go after the fridge log, milk level, and staging are confirmed."
+        ],
+        [
+          "Maeve Millay",
+          "Got it—clocking in now. I’ll keep cups and lids stocked by the register and watch the tickets/register area, and I’ll be ready to jump to drinks or switch over to the register the moment you need."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect, Maeve. While I finish the register opening checks, do a quick spot-check on the cup/lid stack—make sure we’re topped up for the first rush—and keep your radio on. Once I’m done, I’ll give you the signal for the first promo batch go/no-go after Dolores confirms the fridge log, milk level, and staging."
+        ],
+        [
+          "Maeve Millay",
+          "On it, Bernard. I’ll do that spot-check right now—cups/lids topped up by the register—and I’ll keep my radio on. Just tell me when Dolores has the go/no-go and I’ll be ready to pivot immediately if the line starts building."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks. I’m finishing the register test and receipt printer check now. Once that’s clean, I’ll confirm fridge log, milk level, and first-rush staging with Dolores, then I’ll give you the go/no-go for the first promo batch. Keep that cup/lid stack topped and watch for any ticket build."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Bernard. I’m spot-checking the cup/lid stack again now—looks topped up. I’ll keep my radio on and stay watching the register/ticket area for the first build, then I’ll be ready to pivot to drinks or jump to the register on your signal."
+        ],
+        [
+          "Bernard Lowe",
+          "Great—appreciate it. I’m going to finish the last register/receipt checks on my end, then I’ll stay at the counter while Dolores confirms the fridge log, milk level, and first-rush staging. Once she calls it, I’ll give the go/no-go for the first promo batch. Keep that cup/lid stack full and be ready to pivot if tickets start climbing."
+        ],
+        [
+          "Maeve Millay",
+          "All set on my end, Bernard. I’ve got the cups/lids topped up by the register and I’m watching the ticket board closely. If you need me to swap to drinks or the register, just give the word—I’m ready to pivot the moment you signal."
+        ],
+        [
+          "Bernard Lowe",
+          "Good—thanks, Maeve. I’m watching the register/receipt output on my side; once Dolores confirms the fridge log, milk level, and first-rush cup staging, I’ll call the go/no-go for the first promo batch. Until then, keep that cup/lid stack topped and stay alert for the first ticket surge."
+        ],
+        [
+          "Maeve Millay",
+          "Copy that, Bernard. I’ll keep the cup/lid stack topped and stay locked on the ticket board/register area—if I see the first surge starting, I’ll let you know immediately and be ready to pivot to drinks or the register on your signal."
+        ],
+        [
+          "Bernard Lowe",
+          "Thanks, Maeve. I’m just waiting on Dolores to finish the fridge log, milk level, and staging confirmation—then I’ll call the go/no-go. Stay on cups/lids, and if you see the first tickets climbing, radio me immediately so we can pivot without hesitation."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m staying on the cups/lids by the register and watching the ticket board closely—if I see the first surge, I’ll radio you right away so we can pivot without hesitation."
+        ],
+        [
+          "Bernard Lowe",
+          "Perfect, Maeve. I’m going to stay at the counter while Dolores finishes her checks—fridge log, milk level, and first-rush staging. The moment she gives the all-clear, I’ll call the go/no-go and we’ll roll. Keep that stack topped and keep your eyes on the first ticket build."
+        ],
+        [
+          "Maeve Millay",
+          "Got it, Bernard. I’m still on cups/lids by the register and watching the ticket board—if I see the first surge, I’ll radio you immediately so we can pivot without hesitation. Waiting on Dolores’s all-clear for the promo go/no-go."
+        ],
+        [
+          "Bernard Lowe",
+          "Thanks, Maeve. I’m still waiting on Dolores’s confirmation—fridge log, milk level, and first-rush staging. Stay locked on that cup/lid stack and ticket board; if you see tickets start climbing, call it immediately. As soon as I get the all-clear, I’ll give you the go/no-go for the first promo batch."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:19:50"
+  }
+}
