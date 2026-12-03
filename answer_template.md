@@ -113,7 +113,7 @@ We believe the most effective change was modifying "currently" alongside behavio
 
 **Which Bernard personality did you use (from Exercise 1)?**
 
-Bernard personality version 3.
+Bernard personality version 3.1.
 
 ### 2.2 Qualitative comparison
 
@@ -232,7 +232,7 @@ The negativity bias consists of two mechanisms:
 
 Your answer:
 
-Bernard v3 from Exercise 1.
+Bernard v3.1 from Exercise 1.
 
 ```json
 "innate": "hostile, belittling, impatient, cynical, ruthless",
