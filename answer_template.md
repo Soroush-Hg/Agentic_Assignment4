@@ -236,7 +236,7 @@ Your answer:
 
 **Paste an example of a problematic daily plan and annotate what is wrong with it:**
 
->```text
+```text
 [ 10 min] walking to Hobbs Cafe (checking the time)
 [ 10 min] walking to Hobbs Cafe (gathering essentials)
 [ 15 min] walking to Hobbs Cafe (putting on outerwear)
@@ -259,7 +259,7 @@ List the rules you wrote:
 
 ### 4.3 Improved plan
 
->```text
+```text
 [ 10 min] walking to Hobbs Cafe and getting ready for work (leaving the dorm room)
 [  1 min] walking to Hobbs Cafe and getting ready for work (walking along the street toward Hobbs Cafe)
 [  9 min] coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go
