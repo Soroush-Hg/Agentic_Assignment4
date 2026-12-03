@@ -236,23 +236,41 @@ Your answer:
 
 **Paste an example of a problematic daily plan and annotate what is wrong with it:**
 
->
+>```text
+[ 10 min] walking to Hobbs Cafe (checking the time)
+[ 10 min] walking to Hobbs Cafe (gathering essentials)
+[ 15 min] walking to Hobbs Cafe (putting on outerwear)
+[ 10 min] walking to Hobbs Cafe (locking the dorm room)
+[ 25 min] walking to Hobbs Cafe (walking to the first major intersection)
+```
+
+This is one of the main planning problems we found, as the sub-tasks repeatedly reuse the same general parent label with only minor changes at the end. We wanted to direct the model to make the prompts more distinct and specific. In addition, the time allocated to individual steps is often uneven and unrealistic.
+
+---
 
 ### 4.2 Your planning rules
 
 List the rules you wrote:
 
-1.
-2.
-3.
-4.
-5.
+1. Limit task duration: No single task may take more than 10 minutes. If an activity takes longer, break it into distinct 10-minute steps and do not schedule the same task back-to-back.
+2. Breaks during work: Include at least one 5-minute break during every hour of working.
+3. More detailed actions and locations: Avoid generic descriptions (like "working" or "doing tasks"). Clearly state the specific action and exact location where the character is (following Core Rule 9).
+
 
 ### 4.3 Improved plan
 
-**Paste an example of a daily plan generated with your rules:**
-
->
+>```text
+[ 10 min] walking to Hobbs Cafe and getting ready for work (leaving the dorm room)
+[  1 min] walking to Hobbs Cafe and getting ready for work (walking along the street toward Hobbs Cafe)
+[  9 min] coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go
+[  9 min] walking to Hobbs Cafe and getting ready for work (walking along the street toward Hobbs Cafe)
+[  3 min] walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)
+[  9 min] coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched
+[  7 min] walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)
+[  1 min] walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)
+[ 10 min] coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building
+[  1 min] walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)
+```
 
 ### 4.4 Downstream effects
 
