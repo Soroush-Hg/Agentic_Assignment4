@@ -64,17 +64,18 @@
 
 **Which version produced the most confrontational Bernard? Which produced the least?**
 
-Your answer:
+Among the runs that only modified innate and learned, Version 1 produced the least confrontational Bernard, who sounded strict and technical rather than aggressive. On the other hand, Version 2 was stronger, so to push it even further, we then created Version 3.2, which is identical to 3.1 except that we also changed "currently" to reflect Bernard's irritated mindset before even meeting his employees. After that change, we observed that Bernard did not even say a short "hi" to his employees and opened the conversation confrontationally right away, making Version 3.2 the most confrontational Bernard overall and even more aggressive than 3.1.
 
 **Does Bernard's actual behaviour match what you wrote? Where is the gap largest?**
 
-Your answer:
+The gap between what we wrote and what we saw in Bernard's behavior was much smaller than we expected. Because we used the commercial model gpt-5.4-nano for Exercise 1, we expected it might resist obeying aggressive instructions, but as we added more concrete details, the model became noticeably harsher, so overall, his behavior mostly matched what we wrote. 
+
+The largest gap that we observed was with strict negative constraints. As an example, even when we explicitly instructed him never to say "good" or offer praise, he still opened replies with "Good".
 
 **Which prompting style was most effective at overriding the LLM's tendency to be polite? Why do you think that is?**
 
-Your answer:
+We believe the most effective change was modifying "currently" alongside behavioral rules in Version 3.2. In the other versions, Bernard took longer to escalate and at least let his employees greet him and start talking before giving orders, whereas in 3.2 he did not wait for them to start the chat and immediately opened aggressively. We assume that this is because "currently" defines his immediate emotional state and active goal right before the conversation begins, which carries strong weight in the model's dialogue prompt and overrides its default polite greeting behavior.
 
----
 
 ## Exercise 2: Comparing Models
 
