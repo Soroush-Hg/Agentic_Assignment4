@@ -1,8 +1,8 @@
 # Case Study 4: Answer Template
 
-**Student name(s):** Soroush Haghmoradi
+**Student name(s):** Soroush Haghmoradi, Hippolyte Le Carreres
 
-**Student number(s):** Hippolyte Le Carreres 
+**Student number(s):** s4816013 ,s4099699
 
 **Date:** 03-12-2026
 
