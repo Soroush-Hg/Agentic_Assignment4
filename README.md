@@ -11,7 +11,7 @@ This repository contains the simulation files, execution logs, analysis outputs,
 │   └── Simulation files for each exercise (1–4)
 │
 ├── simulations.zip
-│   └── Compressed archive containing simulations for Exercises 1–3
+│   └── Compressed archive containing simulations for Exercises 1–4
 │
 ├── output_analysis/
 │   ├── Valence plots
@@ -37,7 +37,7 @@ This repository contains the simulation files, execution logs, analysis outputs,
 
 The `simulations/` directory contains the simulation files for each of the four exercises (Exercises 1–4).
 
-Additionally, `simulations.zip` provides a compressed archive of the simulation files for Exercises 1–3.
+Additionally, `simulations.zip` provides a compressed archive of the simulation files for Exercises 1–4.
 
 ## 3. Execution Logs
 
