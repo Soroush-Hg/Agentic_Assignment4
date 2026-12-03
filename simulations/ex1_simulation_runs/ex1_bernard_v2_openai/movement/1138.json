@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here—ready to stay on the register and keep the usual flow. If anything unusual comes up, I’ll flag it right away with a quick look to Maeve at the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores. Good. Stay on register—no wandering, no “I’ll catch up later.” Be ready to hand off immediately if Maeve calls out anything unusual at 7:58–8:00. I want the printer/POS running and the first ticket taken cleanly the moment we open. Confirm: POS and receipt printer are both live right now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard—POS is live and the receipt printer is working. I’ll stay on the register and keep it usual until 7:58, then be ready to hand off immediately at 8:00. If anything changes, I’ll flag Maeve right away with a quick look at the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your eyes on the screen and the printer—if you see a delay or a misprint, you stop and fix it immediately, not “later.” At 7:58 I need Maeve’s exact dial/test-shot/milk-and-cup log delivered to the counter—if it’s missing a number, you flag it before 8:00. At 8:00 you hand off instantly when I signal, and you do not touch the espresso setup. Understood?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll keep my eyes on the POS screen and receipt printer, stop for any delay or misprint immediately, and I’ll make sure Maeve’s dial/test-shot/milk-and-cup log is in hand and complete before 8:00. At 8:00 I’ll hand off instantly when you signal and I won’t touch the espresso setup."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t wait for me to notice—if the screen lags, the printer jams, or a ticket prints wrong, you stop the flow and fix it immediately. At 7:58, when Maeve’s page is at the counter, you confirm you can read every number on it—dial, test-shot log, and milk/cup status—before 8:00. Understood?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard—POS screen and receipt printer in view. If the screen lags, the printer jams, or any ticket prints wrong, I stop the flow and fix it immediately. At 7:58 I’ll confirm I can read every number on Maeve’s dial/test-shot/milk-and-cup log before 8:00, then I’ll hand off instantly when you signal and won’t touch the espresso setup."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Then you’re responsible for the gate on your side: keep the screen/printer clean, watch for jams, and if anything prints wrong you stop and correct before the next ticket. At 7:58, you don’t “look over”—you verify the page is legible end-to-end: grinder dial number, full test-shot log with final time/dose/yield and the exact adjustment or “no change,” plus the single-line milk texture call and cup stock status. If any number is missing or unreadable, you flag it immediately—before 8:00. Understood?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll keep the POS screen and receipt printer in view, watch for any lag or jams, and I’ll verify Maeve’s 7:58 page is fully legible end-to-end—grinder dial, complete test-shot log (time/dose/yield and adjustment or “no change”), plus the milk texture call and cup stock line—before I hand off at 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then you’re not “waiting for 7:58”—you’re watching continuously. If Maeve’s page isn’t at the counter by 7:58, you stop the line and call it out immediately; if it is there, you read it end-to-end and confirm aloud that every number is present: grinder dial, test-shot time/dose/yield, and either the exact adjustment or “no change,” plus the single-line milk texture and cup stock status. Do you have that page location and handoff point marked in your head right now?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard—I have it marked. Maeve’s page needs to be at the counter by 7:58; I’ll read it end-to-end and confirm aloud that every number is present—grinder dial, test-shot time/dose/yield, adjustment or “no change,” plus the milk texture call and cup stock status—before 8:00. I’ll stop the line and call it out immediately if it isn’t there."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then you do exactly that—continuous watch, no drifting.\nAt 7:58 you confirm aloud: (1) grinder dial number, (2) full test-shot log with time/dose/yield and either the exact adjustment or “no change,” (3) single-line milk texture call and cup stock status. If any one of those is missing or illegible, you stop the line and flag it before 8:00.\nNow: screen and printer—status check in 10 seconds. Then stay locked on register until I signal the 8:00 handoff."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Screen and printer—status check in 10. I’ll stay locked on the register until you signal the 8:00 handoff, and at 7:58 I’ll confirm aloud the grinder dial, the full test-shot log (time/dose/yield + exact adjustment or “no change”), and the single-line milk texture plus cup stock—stop the line immediately if anything’s missing or unreadable."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Ten seconds—then you report back: “POS live, printer live, no jams, no misprints.” And at 7:58 you don’t “check”—you read aloud every required field end-to-end exactly as written. If you can’t read a number, we stop the line. Understood?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Ten seconds—then I’ll report: “POS live, printer live, no jams, no misprints.” And at 7:58 I’ll read aloud every required field end-to-end exactly as written—dial number, full test-shot log with time/dose/yield and adjustment or “no change,” plus the single-line milk texture and cup stock—stopping the line immediately if anything is missing or unreadable."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the clock—10 seconds from now you report: “POS live, printer live, no jams, no misprints.” Then you stay locked on register. At 7:58 you don’t summarize—you read the dial number, the full test-shot time/dose/yield plus exact adjustment or “no change,” and the single-line milk texture + cup stock status. If you can’t read a number, you stop the line and flag it immediately. Understood?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m here—ready to stay on the register and keep the usual flow. If anything unusual comes up, I’ll flag it right away with a quick look to Maeve at the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores. Good. Stay on register—no wandering, no “I’ll catch up later.” Be ready to hand off immediately if Maeve calls out anything unusual at 7:58–8:00. I want the printer/POS running and the first ticket taken cleanly the moment we open. Confirm: POS and receipt printer are both live right now."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard—POS is live and the receipt printer is working. I’ll stay on the register and keep it usual until 7:58, then be ready to hand off immediately at 8:00. If anything changes, I’ll flag Maeve right away with a quick look at the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then keep your eyes on the screen and the printer—if you see a delay or a misprint, you stop and fix it immediately, not “later.” At 7:58 I need Maeve’s exact dial/test-shot/milk-and-cup log delivered to the counter—if it’s missing a number, you flag it before 8:00. At 8:00 you hand off instantly when I signal, and you do not touch the espresso setup. Understood?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll keep my eyes on the POS screen and receipt printer, stop for any delay or misprint immediately, and I’ll make sure Maeve’s dial/test-shot/milk-and-cup log is in hand and complete before 8:00. At 8:00 I’ll hand off instantly when you signal and I won’t touch the espresso setup."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then don’t wait for me to notice—if the screen lags, the printer jams, or a ticket prints wrong, you stop the flow and fix it immediately. At 7:58, when Maeve’s page is at the counter, you confirm you can read every number on it—dial, test-shot log, and milk/cup status—before 8:00. Understood?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard—POS screen and receipt printer in view. If the screen lags, the printer jams, or any ticket prints wrong, I stop the flow and fix it immediately. At 7:58 I’ll confirm I can read every number on Maeve’s dial/test-shot/milk-and-cup log before 8:00, then I’ll hand off instantly when you signal and won’t touch the espresso setup."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Then you’re responsible for the gate on your side: keep the screen/printer clean, watch for jams, and if anything prints wrong you stop and correct before the next ticket. At 7:58, you don’t “look over”—you verify the page is legible end-to-end: grinder dial number, full test-shot log with final time/dose/yield and the exact adjustment or “no change,” plus the single-line milk texture call and cup stock status. If any number is missing or unreadable, you flag it immediately—before 8:00. Understood?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll keep the POS screen and receipt printer in view, watch for any lag or jams, and I’ll verify Maeve’s 7:58 page is fully legible end-to-end—grinder dial, complete test-shot log (time/dose/yield and adjustment or “no change”), plus the milk texture call and cup stock line—before I hand off at 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then you’re not “waiting for 7:58”—you’re watching continuously. If Maeve’s page isn’t at the counter by 7:58, you stop the line and call it out immediately; if it is there, you read it end-to-end and confirm aloud that every number is present: grinder dial, test-shot time/dose/yield, and either the exact adjustment or “no change,” plus the single-line milk texture and cup stock status. Do you have that page location and handoff point marked in your head right now?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard—I have it marked. Maeve’s page needs to be at the counter by 7:58; I’ll read it end-to-end and confirm aloud that every number is present—grinder dial, test-shot time/dose/yield, adjustment or “no change,” plus the milk texture call and cup stock status—before 8:00. I’ll stop the line and call it out immediately if it isn’t there."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Then you do exactly that—continuous watch, no drifting.\nAt 7:58 you confirm aloud: (1) grinder dial number, (2) full test-shot log with time/dose/yield and either the exact adjustment or “no change,” (3) single-line milk texture call and cup stock status. If any one of those is missing or illegible, you stop the line and flag it before 8:00.\nNow: screen and printer—status check in 10 seconds. Then stay locked on register until I signal the 8:00 handoff."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Screen and printer—status check in 10. I’ll stay locked on the register until you signal the 8:00 handoff, and at 7:58 I’ll confirm aloud the grinder dial, the full test-shot log (time/dose/yield + exact adjustment or “no change”), and the single-line milk texture plus cup stock—stop the line immediately if anything’s missing or unreadable."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Ten seconds—then you report back: “POS live, printer live, no jams, no misprints.” And at 7:58 you don’t “check”—you read aloud every required field end-to-end exactly as written. If you can’t read a number, we stop the line. Understood?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Ten seconds—then I’ll report: “POS live, printer live, no jams, no misprints.” And at 7:58 I’ll read aloud every required field end-to-end exactly as written—dial number, full test-shot log with time/dose/yield and adjustment or “no change,” plus the single-line milk texture and cup stock—stopping the line immediately if anything is missing or unreadable."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the clock—10 seconds from now you report: “POS live, printer live, no jams, no misprints.” Then you stay locked on register. At 7:58 you don’t summarize—you read the dial number, the full test-shot time/dose/yield plus exact adjustment or “no change,” and the single-line milk texture + cup stock status. If you can’t read a number, you stop the line and flag it immediately. Understood?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️🔧",
+      "description": "arriving at Hobbs Cafe and preparing for the shift (turning on equipment) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:08:40"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🚿🚽",
+      "description": "waking up (brushing teeth and washing face) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        117,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and coordinating their morning shifts @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I'm running a bit behind schedule. What's the plan for today?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Don't worry, I'm running a bit behind too. I was just making some breakfast. Would you like some toast or eggs?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I think I'll just grab a coffee and head out to Hobbs Cafe. I've got a lot to do today."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done making breakfast, would you like to grab a cup of coffee with me before we head out?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love a coffee, thank you! I'm going to head out to Hobbs Cafe now, I've got to get started on my shift."
+        ],
+        [
+          "Maeve Millay",
+          "I'll just get the coffee ready for you, and then we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd better get going, Maeve. I'll see you at the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Here's your coffee, Dolores. I'll walk with you to Hobbs Cafe. We can talk about our shifts and make sure everything is ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'll see you at the cafe. I've got to get started on my shift."
+        ],
+        [
+          "Maeve Millay",
+          "Here's your coffee, Dolores. I'll walk with you to Hobbs Cafe. We can talk about our shifts and make sure everything is ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'll see you at the cafe. I've got to get started on my shift."
+        ],
+        [
+          "Maeve Millay",
+          "Here's your coffee, Dolores. I'll walk with you to Hobbs Cafe. We can talk about our shifts and make sure everything is ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'll see you at the cafe. I've got to get started on my shift."
+        ],
+        [
+          "Maeve Millay",
+          "Let's walk together to Hobbs Cafe and get started on our shifts. I'll show you the new coffee machine we're trying out today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll see you at the cafe. I've got to get started on my shift. Thanks for the coffee, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Let's walk together to Hobbs Cafe and get started on our shifts. I'll show you the new coffee machine we're trying out today."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        117,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and coordinating their morning shifts @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I'm running a bit behind schedule. What's the plan for today?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Don't worry, I'm running a bit behind too. I was just making some breakfast. Would you like some toast or eggs?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I think I'll just grab a coffee and head out to Hobbs Cafe. I've got a lot to do today."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done making breakfast, would you like to grab a cup of coffee with me before we head out?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love a coffee, thank you! I'm going to head out to Hobbs Cafe now, I've got to get started on my shift."
+        ],
+        [
+          "Maeve Millay",
+          "I'll just get the coffee ready for you, and then we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd better get going, Maeve. I'll see you at the cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Here's your coffee, Dolores. I'll walk with you to Hobbs Cafe. We can talk about our shifts and make sure everything is ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'll see you at the cafe. I've got to get started on my shift."
+        ],
+        [
+          "Maeve Millay",
+          "Here's your coffee, Dolores. I'll walk with you to Hobbs Cafe. We can talk about our shifts and make sure everything is ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'll see you at the cafe. I've got to get started on my shift."
+        ],
+        [
+          "Maeve Millay",
+          "Here's your coffee, Dolores. I'll walk with you to Hobbs Cafe. We can talk about our shifts and make sure everything is ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I'll see you at the cafe. I've got to get started on my shift."
+        ],
+        [
+          "Maeve Millay",
+          "Let's walk together to Hobbs Cafe and get started on our shifts. I'll show you the new coffee machine we're trying out today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll see you at the cafe. I've got to get started on my shift. Thanks for the coffee, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "Let's walk together to Hobbs Cafe and get started on our shifts. I'll show you the new coffee machine we're trying out today."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:20:20"
+  }
+}

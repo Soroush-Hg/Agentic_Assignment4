@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Maeve about the pace of setting up the coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the coffee machine ready? We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get everything ready as quickly as possible, Bernard. I just need to finish setting up the coffee machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Get it done already, Maeve. We're already behind schedule. What's taking you so long?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, Bernard. I just need to make sure everything is set up correctly."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, how many times do I have to tell you to get it done already? We can't afford to waste any more time on your incompetence."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get everything ready as quickly as possible, Bernard. I just need to finish setting up the coffee machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, Bernard. I just need to make sure everything is set up correctly and functioning properly before we can start serving customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't have time for this. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee machine going right away, Bernard. I just need to finish setting up the filters and make sure everything is calibrated correctly."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't have time for this. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee machine going right away, Bernard. I just need to finish setting up the filters and make sure everything is calibrated correctly. I don't want to hold up the opening of the cafe."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't have time for this. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I need to make sure the coffee machine is set up correctly to ensure that our customers receive high-quality coffee. Can we please take a moment to review the checklist and make sure everything is in order?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that we need to get the cafe open, but I want to make sure that the coffee machine is set up correctly to ensure that our customers receive high-quality coffee. Can we please take a moment to review the checklist and make sure everything is in order?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "📦💼",
+      "description": "working as a barista at Hobbs Cafe (restocking supplies) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Maeve about the pace of setting up the coffee machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the coffee machine ready? We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get everything ready as quickly as possible, Bernard. I just need to finish setting up the coffee machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Get it done already, Maeve. We're already behind schedule. What's taking you so long?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, Bernard. I just need to make sure everything is set up correctly."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, how many times do I have to tell you to get it done already? We can't afford to waste any more time on your incompetence."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get everything ready as quickly as possible, Bernard. I just need to finish setting up the coffee machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, Bernard. I just need to make sure everything is set up correctly and functioning properly before we can start serving customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't have time for this. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee machine going right away, Bernard. I just need to finish setting up the filters and make sure everything is calibrated correctly."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't have time for this. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee machine going right away, Bernard. I just need to finish setting up the filters and make sure everything is calibrated correctly. I don't want to hold up the opening of the cafe."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't have time for this. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I need to make sure the coffee machine is set up correctly to ensure that our customers receive high-quality coffee. Can we please take a moment to review the checklist and make sure everything is in order?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Get the coffee machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that we need to get the cafe open, but I want to make sure that the coffee machine is set up correctly to ensure that our customers receive high-quality coffee. Can we please take a moment to review the checklist and make sure everything is in order?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:58:10"
+  }
+}

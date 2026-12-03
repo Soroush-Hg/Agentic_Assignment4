@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with her boss about work delays @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get ready? We're opening in 20 minutes and I still haven't seen you fire up the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll try to get everything ready as quickly as possible. I just need a few more minutes to get the espresso machine going."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still messing around, Dolores. Get the espresso machine going now, and let's get this place open."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll try to get everything ready as quickly as possible. I just need a few more minutes to get the espresso machine going."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get the espresso machine going now and let's get this place open."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll try to get everything ready as quickly as possible. I just need a few more minutes to get the espresso machine going and I'll have everything ready for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear to God, if I have to tell you one more time to get the espresso machine going, I'll fire you on the spot. Just get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll get the espresso machine going right away. I just need to finish washing these dishes first."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the espresso machine going and let's get this place open already!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with her boss about work delays @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get ready? We're opening in 20 minutes and I still haven't seen you fire up the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll try to get everything ready as quickly as possible. I just need a few more minutes to get the espresso machine going."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still messing around, Dolores. Get the espresso machine going now, and let's get this place open."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll try to get everything ready as quickly as possible. I just need a few more minutes to get the espresso machine going."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get the espresso machine going now and let's get this place open."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll try to get everything ready as quickly as possible. I just need a few more minutes to get the espresso machine going and I'll have everything ready for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear to God, if I have to tell you one more time to get the espresso machine going, I'll fire you on the spot. Just get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll get the espresso machine going right away. I just need to finish washing these dishes first."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the espresso machine going and let's get this place open already!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "🍳🕰️",
+      "description": "waking up and having breakfast (checking schedule) @ the Ville:Dorm for Oak Hill College:kitchen:toaster",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:58:00"
+  }
+}

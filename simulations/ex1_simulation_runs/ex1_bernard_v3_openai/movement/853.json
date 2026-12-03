@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a tightly controlled store POS and door-check routine with immediate status reporting requirements while keeping hands off Maeve’s grinder setting @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You’re five minutes out—stand where I can see you. Back door lights and equipment: status report now. Register boot: clean or not. And you will not touch Maeve’s grinder setting—do not even hover near it. Report each item immediately, in order, then stop moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Back door lights and equipment are stable—status: confirmed. Register boot is clean—status: confirmed. I’m standing where you can see me, and I will not touch or hover near Maeve’s grinder setting."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Doors next—unlock at 8:00 sharp. Dolores, stay put until I say otherwise. If anything shifts with the back door lights/equipment or the register boot, you report immediately—no waiting, no guessing. Now: hold position."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Holding position. Back door lights/equipment and register boot remain confirmed; I’m not moving until you say otherwise."
+        ],
+        [
+          "Bernard Lowe",
+          "No improvising. I’m unlocking now—doors at 8:00. Dolores: stay exactly where you are until I finish the first check. If the back door lights/equipment or the register boot status changes at any point, you report immediately. Do not move—do not speak again unless there’s a change."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Standing by exactly where you can see me. I will not move, and I will report immediately if the back door lights/equipment or the register boot status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Doors unlocked. First check: back door lights/equipment—still stable? Register boot—still clean? Answer now, then stop talking. If either status changes, you report immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Back door lights and equipment: still stable. Register boot: still clean. No movement—standing by."
+        ],
+        [
+          "Bernard Lowe",
+          "Second check—Maeve’s grinder setting. You will not touch it, and you will not hover near it. Status: is it unchanged from before? Answer now, then you stay silent and still."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Maeve’s grinder setting is unchanged from before. I am not touching it and I am not hovering near it. Standing still and silent as instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Doors are open—now you start your shift from the counter. Do not touch Maeve’s grinder. If the register boot status changes at any point, you report immediately. Otherwise, silence until the first customer rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Understood—starting my shift from the counter. I will not touch Maeve’s grinder, and I will report immediately if the register boot status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Start the POS check now—register boot status: confirm it’s still clean, then you begin serving. If it changes, you report immediately. No other tasks until I say."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Register boot status: still clean. I’m starting POS check now and will begin serving; I will report immediately if the register boot status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Serve. Keep your hands off Maeve’s grinder—no hovering, no “just checking.” If the register boot status changes, you report immediately. Otherwise, silence until the rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Serving now. Hands off Maeve’s grinder—no hovering. Register boot remains clean; I will report immediately if it changes."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a tightly controlled store POS and door-check routine with immediate status reporting requirements while keeping hands off Maeve’s grinder setting @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You’re five minutes out—stand where I can see you. Back door lights and equipment: status report now. Register boot: clean or not. And you will not touch Maeve’s grinder setting—do not even hover near it. Report each item immediately, in order, then stop moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Back door lights and equipment are stable—status: confirmed. Register boot is clean—status: confirmed. I’m standing where you can see me, and I will not touch or hover near Maeve’s grinder setting."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Doors next—unlock at 8:00 sharp. Dolores, stay put until I say otherwise. If anything shifts with the back door lights/equipment or the register boot, you report immediately—no waiting, no guessing. Now: hold position."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Holding position. Back door lights/equipment and register boot remain confirmed; I’m not moving until you say otherwise."
+        ],
+        [
+          "Bernard Lowe",
+          "No improvising. I’m unlocking now—doors at 8:00. Dolores: stay exactly where you are until I finish the first check. If the back door lights/equipment or the register boot status changes at any point, you report immediately. Do not move—do not speak again unless there’s a change."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Standing by exactly where you can see me. I will not move, and I will report immediately if the back door lights/equipment or the register boot status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Doors unlocked. First check: back door lights/equipment—still stable? Register boot—still clean? Answer now, then stop talking. If either status changes, you report immediately."
+        ],
+        [
+          "Dolores Abernathy",
+          "Back door lights and equipment: still stable. Register boot: still clean. No movement—standing by."
+        ],
+        [
+          "Bernard Lowe",
+          "Second check—Maeve’s grinder setting. You will not touch it, and you will not hover near it. Status: is it unchanged from before? Answer now, then you stay silent and still."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Maeve’s grinder setting is unchanged from before. I am not touching it and I am not hovering near it. Standing still and silent as instructed."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Doors are open—now you start your shift from the counter. Do not touch Maeve’s grinder. If the register boot status changes at any point, you report immediately. Otherwise, silence until the first customer rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Understood—starting my shift from the counter. I will not touch Maeve’s grinder, and I will report immediately if the register boot status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Start the POS check now—register boot status: confirm it’s still clean, then you begin serving. If it changes, you report immediately. No other tasks until I say."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Register boot status: still clean. I’m starting POS check now and will begin serving; I will report immediately if the register boot status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Serve. Keep your hands off Maeve’s grinder—no hovering, no “just checking.” If the register boot status changes, you report immediately. Otherwise, silence until the rush hits."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Serving now. Hands off Maeve’s grinder—no hovering. Register boot remains clean; I will report immediately if it changes."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        36
+      ],
+      "pronunciato": "🚶‍♂️☕️",
+      "description": "walking to Hobbs Cafe (starting the walk out of the dorm area) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:21:10"
+  }
+}

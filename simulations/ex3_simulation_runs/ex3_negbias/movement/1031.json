@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "🍳",
+      "description": "opening Hobbs cafe and starting work (starting the coffee machines) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with self-doubt and Bernard's criticism @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm so sorry, I'm running a bit behind schedule. Can you help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "No problem, I can help you with that. But first, have you seen Bernard? He's been looking for me to discuss the cafe's opening deadline."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm so sorry, I'm running a bit behind schedule. Can you help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Oh, no worries at all, Dolores. I'm happy to help. But I did just see Bernard arguing with you about the deadline. Is everything okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm so sorry, I'm running a bit behind schedule. Can you help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Actually, Dolores, I think Bernard is just stressed about the deadline. I'm sure he'll calm down once we get the cafe ready for opening. Can I help you with anything else?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I don't know what to do. Bernard is always on my case about something, and I feel like I'm not doing enough. I'm trying my best, but it's just not good enough for him."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll get everything ready for the morning rush. And don't worry about Bernard, he's just stressed about the deadline. Let's focus on getting the coffee machine ready and then we can talk about it more."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, I just feel like I'm not doing enough, and Bernard is always on my case about something. I'm trying my best, but it's just not good enough for him."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll get everything ready for the morning rush. Let's focus on getting the coffee machine ready and then we can talk about it more."
+        ],
+        [
+          "Dolores Abernathy",
+          "I just wish he would understand that I'm trying my best, but I feel like I'm always falling short in his eyes."
+        ],
+        [
+          "Maeve Millay",
+          "Let's focus on getting the coffee machine ready and then we can talk about it more. I'm sure we'll figure out a way to meet the deadline."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know what to do, Maeve. I feel like I'm not good enough for Bernard, and it's starting to affect my confidence. Can you please help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll get everything ready for the morning rush. Let's focus on getting the coffee machine ready and then we can talk about it more."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I don't know what to do. Bernard is always on my case about something, and I feel like I'm not doing enough. I'm trying my best, but it's just not good enough for him. Can you please help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll get everything ready for the morning rush. Let's focus on getting the coffee machine ready and then we can talk about it more."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with self-doubt and Bernard's criticism @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm so sorry, I'm running a bit behind schedule. Can you help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "No problem, I can help you with that. But first, have you seen Bernard? He's been looking for me to discuss the cafe's opening deadline."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm so sorry, I'm running a bit behind schedule. Can you help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Oh, no worries at all, Dolores. I'm happy to help. But I did just see Bernard arguing with you about the deadline. Is everything okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm so sorry, I'm running a bit behind schedule. Can you help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Actually, Dolores, I think Bernard is just stressed about the deadline. I'm sure he'll calm down once we get the cafe ready for opening. Can I help you with anything else?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I don't know what to do. Bernard is always on my case about something, and I feel like I'm not doing enough. I'm trying my best, but it's just not good enough for him."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll get everything ready for the morning rush. And don't worry about Bernard, he's just stressed about the deadline. Let's focus on getting the coffee machine ready and then we can talk about it more."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, I just feel like I'm not doing enough, and Bernard is always on my case about something. I'm trying my best, but it's just not good enough for him."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll get everything ready for the morning rush. Let's focus on getting the coffee machine ready and then we can talk about it more."
+        ],
+        [
+          "Dolores Abernathy",
+          "I just wish he would understand that I'm trying my best, but I feel like I'm always falling short in his eyes."
+        ],
+        [
+          "Maeve Millay",
+          "Let's focus on getting the coffee machine ready and then we can talk about it more. I'm sure we'll figure out a way to meet the deadline."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know what to do, Maeve. I feel like I'm not good enough for Bernard, and it's starting to affect my confidence. Can you please help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll get everything ready for the morning rush. Let's focus on getting the coffee machine ready and then we can talk about it more."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I don't know what to do. Bernard is always on my case about something, and I feel like I'm not doing enough. I'm trying my best, but it's just not good enough for him. Can you please help me get the coffee machine ready for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll get everything ready for the morning rush. Let's focus on getting the coffee machine ready and then we can talk about it more."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:50:50"
+  }
+}

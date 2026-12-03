@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "making plans for breakfast and heading to work @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! How are you doing today?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm doing well, thanks for asking. I was just finishing up my morning routine. Shall we head to Hobbs Cafe for breakfast?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm doing great, thanks for asking. I was just getting ready to head out. Shall we grab breakfast together like we always do?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could grab breakfast together like we always do, and then head to work. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds great. I'm almost ready, just need to grab my bag. Shall we meet in the common room in 10 minutes?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we meet in the common room in 10 minutes?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, just need to grab my bag. Shall we meet in the common room in 10 minutes?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we meet in the common room in 10 minutes, then head to Hobbs Cafe together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Shall we meet in the common room in 10 minutes, then head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that sounds great. I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. Oh, and by the way, I was thinking we could grab breakfast together like we always do. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good, I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. Oh, and by the way, I was thinking we could grab breakfast together like we always do. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds great. I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, just need to grab my bag. Shall we meet in the common room in 10 minutes, and then head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we meet in the common room in 10 minutes, then head to Hobbs Cafe together?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        130,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "making plans for breakfast and heading to work @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! How are you doing today?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm doing well, thanks for asking. I was just finishing up my morning routine. Shall we head to Hobbs Cafe for breakfast?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm doing great, thanks for asking. I was just getting ready to head out. Shall we grab breakfast together like we always do?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could grab breakfast together like we always do, and then head to work. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds great. I'm almost ready, just need to grab my bag. Shall we meet in the common room in 10 minutes?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we meet in the common room in 10 minutes?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, just need to grab my bag. Shall we meet in the common room in 10 minutes?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we meet in the common room in 10 minutes, then head to Hobbs Cafe together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Shall we meet in the common room in 10 minutes, then head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that sounds great. I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. Oh, and by the way, I was thinking we could grab breakfast together like we always do. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good, I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. Oh, and by the way, I was thinking we could grab breakfast together like we always do. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds great. I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, and we can head to Hobbs Cafe together. I'm almost ready, just need to grab my bag."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, just need to grab my bag. Shall we meet in the common room in 10 minutes, and then head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we meet in the common room in 10 minutes, then head to Hobbs Cafe together?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:50:50"
+  }
+}

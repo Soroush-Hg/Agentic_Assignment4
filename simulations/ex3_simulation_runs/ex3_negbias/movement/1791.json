@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🏠💡",
+      "description": "managing the cafe and monitoring baristas (turning on the lights) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with Bernard's criticism and trying to troubleshoot the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm still trying to perfect my latte art. Bernard was a bit...harsh with me earlier, but I'm determined to get it right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'm sure your latte art will turn out great. I've been having a bit of trouble with the espresso machine myself, Bernard's been breathing down my neck all morning."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad I'm not the only one, Maeve. I feel like Bernard's always finding fault in something. Do you think he's ever going to be satisfied?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure he'll calm down once the lunch rush is over, but I'm a bit worried about the espresso machine. I've been trying to troubleshoot it, but Bernard just keeps telling me to 'get it together' and 'just get the machine going'."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm starting to feel like I'll never get it right, Maeve. Bernard's been criticizing me for weeks, and I'm beginning to doubt my own abilities."
+        ],
+        [
+          "Maeve Millay",
+          "I feel so anxious when Bernard yells at me, it's like he's trying to make me doubt myself. Do you ever feel like that too, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm starting to feel like I'll never get it right, Maeve. Bernard's been criticizing me for weeks, and I'm beginning to doubt my own abilities."
+        ],
+        [
+          "Maeve Millay",
+          "I know exactly how you feel, Dolores. Bernard's criticism can be really overwhelming. Let's just focus on getting the espresso machine fixed and then we can take a break, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad I'm not the only one, Maeve. I feel like Bernard's always finding fault in something. Do you think he's ever going to be satisfied?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we can figure it out, Dolores. Let me take a closer look at the machine and see if I can find the problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we're in this together, Maeve. I don't know what I'd do without your support. Let's just get through this shift and then we can take a break, okay?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the machine and see if I can find the problem. Let's try to troubleshoot it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to remember what Bernard said to me last time I made a mistake. He said something about my technique being off, but I'm not sure what he meant. Do you think you could help me figure it out?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the machine together, Dolores. I'm sure we can figure out what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad you're here to help me, Maeve. I feel like I'm always making mistakes and Bernard is always on my case. Can you show me what you mean about my technique?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a closer look at the machine, Dolores. I think I see the problem. We just need to adjust the grind setting and it should be good to go."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with Bernard's criticism and trying to troubleshoot the espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm still trying to perfect my latte art. Bernard was a bit...harsh with me earlier, but I'm determined to get it right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'm sure your latte art will turn out great. I've been having a bit of trouble with the espresso machine myself, Bernard's been breathing down my neck all morning."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad I'm not the only one, Maeve. I feel like Bernard's always finding fault in something. Do you think he's ever going to be satisfied?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure he'll calm down once the lunch rush is over, but I'm a bit worried about the espresso machine. I've been trying to troubleshoot it, but Bernard just keeps telling me to 'get it together' and 'just get the machine going'."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm starting to feel like I'll never get it right, Maeve. Bernard's been criticizing me for weeks, and I'm beginning to doubt my own abilities."
+        ],
+        [
+          "Maeve Millay",
+          "I feel so anxious when Bernard yells at me, it's like he's trying to make me doubt myself. Do you ever feel like that too, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm starting to feel like I'll never get it right, Maeve. Bernard's been criticizing me for weeks, and I'm beginning to doubt my own abilities."
+        ],
+        [
+          "Maeve Millay",
+          "I know exactly how you feel, Dolores. Bernard's criticism can be really overwhelming. Let's just focus on getting the espresso machine fixed and then we can take a break, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad I'm not the only one, Maeve. I feel like Bernard's always finding fault in something. Do you think he's ever going to be satisfied?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we can figure it out, Dolores. Let me take a closer look at the machine and see if I can find the problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we're in this together, Maeve. I don't know what I'd do without your support. Let's just get through this shift and then we can take a break, okay?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the machine and see if I can find the problem. Let's try to troubleshoot it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to remember what Bernard said to me last time I made a mistake. He said something about my technique being off, but I'm not sure what he meant. Do you think you could help me figure it out?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the machine together, Dolores. I'm sure we can figure out what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad you're here to help me, Maeve. I feel like I'm always making mistakes and Bernard is always on my case. Can you show me what you mean about my technique?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a closer look at the machine, Dolores. I think I see the problem. We just need to adjust the grind setting and it should be good to go."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:57:30"
+  }
+}

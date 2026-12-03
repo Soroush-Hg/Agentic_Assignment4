@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "📅📝",
+      "description": "planning and organizing tasks @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        30
+      ],
+      "pronunciato": "📝💼",
+      "description": "working on group project (preparing for the next task or phase) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 11:33:20"
+  }
+}

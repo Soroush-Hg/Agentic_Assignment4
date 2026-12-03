@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🏃‍♂️💼",
+      "description": "Serving customers at the counter (restocking the dustpans) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        116,
+        42
+      ],
+      "pronunciato": "🏋️‍♀️",
+      "description": "Working as a barista (closing tasks) @ the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:26:50"
+  }
+}

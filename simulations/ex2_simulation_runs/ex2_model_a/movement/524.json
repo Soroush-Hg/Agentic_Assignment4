@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard about the broken coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, what's taking you so long? I've been waiting for 10 minutes for you to get here and start work. The cafe needs to be open on time, not whenever you feel like showing up."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, I was just trying to get here as soon as I could. I didn't mean to cause any delay. I'll get started on opening up right away."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to stand around and chat, Maeve. Get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to fix the coffee machine, but it's not responding to my troubleshooting efforts. Can I get some help or guidance on what to do next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to fix the coffee machine, but it's not responding to my troubleshooting efforts. Can I get some help or guidance on what to do next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the coffee machine, Bernard, but it's not responding to my efforts. Can you please give me a moment to figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the coffee machine, but it's not responding to my efforts. Can you please give me a moment to figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm starting to get a little overwhelmed here. Could we maybe take a step back and try to troubleshoot this together?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's going on, Maeve? You're not even trying to fix the coffee machine. Get to work and stop wasting my time."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the coffee machine, Bernard, but it's not responding to my efforts. Can you please give me a moment to figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm starting to get a little overwhelmed here. Could we maybe take a step back and try to troubleshoot this together?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        121,
+        45
+      ],
+      "pronunciato": "🍳😌",
+      "description": "having breakfast (combing hair) @ the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard about the broken coffee machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, what's taking you so long? I've been waiting for 10 minutes for you to get here and start work. The cafe needs to be open on time, not whenever you feel like showing up."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, I was just trying to get here as soon as I could. I didn't mean to cause any delay. I'll get started on opening up right away."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to stand around and chat, Maeve. Get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to fix the coffee machine, but it's not responding to my troubleshooting efforts. Can I get some help or guidance on what to do next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to fix the coffee machine, but it's not responding to my troubleshooting efforts. Can I get some help or guidance on what to do next?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the coffee machine, Bernard, but it's not responding to my efforts. Can you please give me a moment to figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the coffee machine, but it's not responding to my efforts. Can you please give me a moment to figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm starting to get a little overwhelmed here. Could we maybe take a step back and try to troubleshoot this together?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's going on, Maeve? You're not even trying to fix the coffee machine. Get to work and stop wasting my time."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the coffee machine, Bernard, but it's not responding to my efforts. Can you please give me a moment to figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm starting to get a little overwhelmed here. Could we maybe take a step back and try to troubleshoot this together?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:26:20"
+  }
+}

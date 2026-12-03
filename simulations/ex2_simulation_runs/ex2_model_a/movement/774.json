@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Bernard, I'm trying to get the coffee machine working, but I'm having some trouble. Can you help me figure out what's wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up. Now, let's get this machine fixed before the customers start coming in."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up. Now, let's get this machine fixed before the customers start coming in."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up. Now, let's get this machine fixed before the customers start coming in."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see I'm busy trying to fix the coffee machine? Just get out of my way and let me work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really trying my best to fix the machine, Bernard. Can you please just give me a minute to figure out what's wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see I'm busy trying to fix the coffee machine? Just get out of my way and let me work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really trying my best to fix the machine, Bernard. Can you please just give me a minute to figure out what's wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see I'm busy trying to fix the coffee machine? Just get out of my way and let me work."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciato": "🚶‍♂️📝",
+      "description": "walking to Hobbs Cafe (reviewing notes) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Bernard, I'm trying to get the coffee machine working, but I'm having some trouble. Can you help me figure out what's wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up. Now, let's get this machine fixed before the customers start coming in."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up. Now, let's get this machine fixed before the customers start coming in."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up. Now, let's get this machine fixed before the customers start coming in."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see I'm busy trying to fix the coffee machine? Just get out of my way and let me work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really trying my best to fix the machine, Bernard. Can you please just give me a minute to figure out what's wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see I'm busy trying to fix the coffee machine? Just get out of my way and let me work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really trying my best to fix the machine, Bernard. Can you please just give me a minute to figure out what's wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see I'm busy trying to fix the coffee machine? Just get out of my way and let me work."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:08:00"
+  }
+}

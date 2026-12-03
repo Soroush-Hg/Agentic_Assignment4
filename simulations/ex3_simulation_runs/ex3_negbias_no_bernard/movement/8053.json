@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        88,
+        30
+      ],
+      "pronunciato": "🏖️👙",
+      "description": "engaging in relaxation and leisure activities @ the Ville:Dorm for Oak Hill College:garden:dorm garden",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        98,
+        38
+      ],
+      "pronunciato": "📚👨‍🏫",
+      "description": "reviewing and practicing new skills with a tutor (checking the tutor's feedback) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 12:20:10"
+  }
+}

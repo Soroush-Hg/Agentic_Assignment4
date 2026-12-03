@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        37
+      ],
+      "pronunciato": "🍳🏠",
+      "description": "waking up and having breakfast (leaving the house) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        114,
+        47
+      ],
+      "pronunciato": "🚿💧",
+      "description": "waking up and completing morning routine (finishing morning routine) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 07:58:40"
+  }
+}

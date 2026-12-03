@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🏢🕒",
+      "description": "managing the cafe and monitoring baristas (checking barista schedules) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "offering reassurance and support to a coworker struggling with criticism from their supervisor @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I'm just getting ready for the lunch rush. Can I help you with anything on the computer?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm just getting the coffee machine ready for the lunch rush. I think Bernard is coming to check on us soon, so let's make sure everything is perfect."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds good, Dolores. I'll get the coffee beans ready and start making drinks. Do you need any help with the computer?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get the coffee machine ready for the lunch rush, but Bernard is being really hard on me. He keeps saying I'm not doing it right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. I'll help you get everything ready for Bernard. Let's work together to make sure everything is perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not good enough for Bernard. He's always criticizing me and making me feel like I'm not doing anything right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. I'll help you get everything ready for Bernard. Let's work together to make sure everything is perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just really nervous around Bernard, Maeve. He always makes me feel like I'm not good enough."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. I'll help you get everything ready for Bernard. Let's work together to make sure everything is perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not good enough for Bernard. He's always criticizing me and making me feel like I'm not doing anything right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. Let's focus on getting everything ready for the lunch rush. I'll help you troubleshoot the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not good enough for Bernard. He's always criticizing me and making me feel like I'm not doing anything right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. Let's focus on getting everything ready for the lunch rush. I'll help you troubleshoot the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just really nervous around Bernard, Maeve. He always makes me feel like I'm not good enough."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. Let's focus on getting everything ready for the lunch rush. I'll help you troubleshoot the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I don't know how much more of this I can take. Bernard's constant criticism is really getting to me."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "offering reassurance and support to a coworker struggling with criticism from their supervisor @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I'm just getting ready for the lunch rush. Can I help you with anything on the computer?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm just getting the coffee machine ready for the lunch rush. I think Bernard is coming to check on us soon, so let's make sure everything is perfect."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds good, Dolores. I'll get the coffee beans ready and start making drinks. Do you need any help with the computer?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get the coffee machine ready for the lunch rush, but Bernard is being really hard on me. He keeps saying I'm not doing it right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. I'll help you get everything ready for Bernard. Let's work together to make sure everything is perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not good enough for Bernard. He's always criticizing me and making me feel like I'm not doing anything right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. I'll help you get everything ready for Bernard. Let's work together to make sure everything is perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just really nervous around Bernard, Maeve. He always makes me feel like I'm not good enough."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. I'll help you get everything ready for Bernard. Let's work together to make sure everything is perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not good enough for Bernard. He's always criticizing me and making me feel like I'm not doing anything right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. Let's focus on getting everything ready for the lunch rush. I'll help you troubleshoot the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not good enough for Bernard. He's always criticizing me and making me feel like I'm not doing anything right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. Let's focus on getting everything ready for the lunch rush. I'll help you troubleshoot the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just really nervous around Bernard, Maeve. He always makes me feel like I'm not good enough."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. Let's focus on getting everything ready for the lunch rush. I'll help you troubleshoot the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I don't know how much more of this I can take. Bernard's constant criticism is really getting to me."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:36:30"
+  }
+}

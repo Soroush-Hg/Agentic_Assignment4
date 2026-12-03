@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        26
+      ],
+      "pronunciato": "🚶‍♂️🍳",
+      "description": "walking to Hobbs Cafe (checking the inventory) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting a malfunctioning coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I'm glad I saw you. I was just about to head out to Hobbs Cafe. How was your morning so far?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. It's been a bit of a chaotic morning so far. The coffee machine is malfunctioning and I'm trying to troubleshoot it before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh no, that's not good! Can I help you troubleshoot the coffee machine? I'm sure we can figure it out before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I think I've found the problem. It's just a faulty sensor. I'll replace it and we should be good to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad I could help. I'm going to head out to Hobbs Cafe now. See you there!"
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'm glad we were able to figure it out. I'll meet you at the cafe in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, I'm glad we were able to figure it out. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the sensor replaced, so we should be good to go. I'll meet you at the cafe in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to figure it out. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it fixed now, but I'm still a bit worried that Bernard will be upset with me for not getting it working sooner."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to figure it out, Maeve. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we were able to figure it out, Dolores. I'll meet you at the cafe in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to figure it out, Maeve. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we were able to figure it out, Dolores. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to fix the coffee machine, Maeve. I'll see you at the cafe in a few minutes. Oh, and by the way, I've been meaning to ask you, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it fixed now, but I'm still a bit worried that Bernard will be upset with me for not getting it working sooner."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting a malfunctioning coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. I'm glad I saw you. I was just about to head out to Hobbs Cafe. How was your morning so far?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. It's been a bit of a chaotic morning so far. The coffee machine is malfunctioning and I'm trying to troubleshoot it before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh no, that's not good! Can I help you troubleshoot the coffee machine? I'm sure we can figure it out before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I think I've found the problem. It's just a faulty sensor. I'll replace it and we should be good to go."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad I could help. I'm going to head out to Hobbs Cafe now. See you there!"
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'm glad we were able to figure it out. I'll meet you at the cafe in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, I'm glad we were able to figure it out. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the sensor replaced, so we should be good to go. I'll meet you at the cafe in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to figure it out. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it fixed now, but I'm still a bit worried that Bernard will be upset with me for not getting it working sooner."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to figure it out, Maeve. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we were able to figure it out, Dolores. I'll meet you at the cafe in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to figure it out, Maeve. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we were able to figure it out, Dolores. I'll meet you at the cafe in a few minutes. Oh, and by the way, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to fix the coffee machine, Maeve. I'll see you at the cafe in a few minutes. Oh, and by the way, I've been meaning to ask you, have you tried the new coffee machine that Bernard installed? I heard it's a bit tricky to use."
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it fixed now, but I'm still a bit worried that Bernard will be upset with me for not getting it working sooner."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:51:40"
+  }
+}

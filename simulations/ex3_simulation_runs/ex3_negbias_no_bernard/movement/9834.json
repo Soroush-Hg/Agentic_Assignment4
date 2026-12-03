@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        45
+      ],
+      "pronunciato": "🚶‍♂️💡",
+      "description": "commuting home from work (turning on the lights) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:computer",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🏃‍♂️🏞️",
+      "description": "walking in Johnson Park (arriving at Johnson Park) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 17:17:00"
+  }
+}

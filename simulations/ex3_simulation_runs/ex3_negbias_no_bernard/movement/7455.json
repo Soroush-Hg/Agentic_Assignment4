@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "offering support and assistance to a colleague with a heavy workload @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm glad we're both working on our projects together. I was just breaking down some tasks into smaller steps. Want to take a look and see if you have any suggestions?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I, uh, I think we should focus on getting the orders right first, before we worry about anything else. I've been trying to keep up with the pace, but it's been a bit overwhelming."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, and I think we're making good progress. I was thinking we could take a break and grab a cup of coffee together. Would you like that?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to, but I should probably get back to work. Bernard's been breathing down my neck about the coffee machine, and I don't want to make things worse."
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. Why don't I take a look at the coffee machine and see if I can help with that? Maybe we can work on the orders together later?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I don't know how you always manage to stay so calm. I'm just really worried about getting everything right, especially with Bernard breathing down my neck."
+        ],
+        [
+          "Maeve Millay",
+          "I'd be happy to take a look at the coffee machine, Dolores. Let me just finish up this task real quick and then I'll head over to take a look."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, can you really handle the coffee machine? I don't want to add to your workload, but I'd feel so much better if you took a look at it."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the coffee machine, Dolores. Don't worry about it, we'll get everything sorted out. Why don't you take a break and I'll handle the orders for a bit?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I really appreciate it. I'll try to relax and focus on getting the orders right."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the coffee machine, Dolores. Don't worry about it, we'll get everything sorted out. Why don't you take a break and I'll handle the orders for a bit?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to relax and focus on getting the orders right. Thanks for taking care of the coffee machine, Maeve. I feel a bit better knowing you're handling it."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the coffee machine, Dolores. Don't worry about it, we'll get everything sorted out. Why don't you take a break and I'll handle the orders for a bit?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I really appreciate it. I'll try to relax and focus on getting the orders right."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the coffee machine, Dolores. Don't worry about it, we'll get everything sorted out. Why don't you take a break and I'll handle the orders for a bit?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I really appreciate it. I'll try to relax and focus on getting the orders right."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "offering support and assistance to a colleague with a heavy workload @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm glad we're both working on our projects together. I was just breaking down some tasks into smaller steps. Want to take a look and see if you have any suggestions?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I, uh, I think we should focus on getting the orders right first, before we worry about anything else. I've been trying to keep up with the pace, but it's been a bit overwhelming."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, and I think we're making good progress. I was thinking we could take a break and grab a cup of coffee together. Would you like that?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to, but I should probably get back to work. Bernard's been breathing down my neck about the coffee machine, and I don't want to make things worse."
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. Why don't I take a look at the coffee machine and see if I can help with that? Maybe we can work on the orders together later?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I don't know how you always manage to stay so calm. I'm just really worried about getting everything right, especially with Bernard breathing down my neck."
+        ],
+        [
+          "Maeve Millay",
+          "I'd be happy to take a look at the coffee machine, Dolores. Let me just finish up this task real quick and then I'll head over to take a look."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, can you really handle the coffee machine? I don't want to add to your workload, but I'd feel so much better if you took a look at it."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the coffee machine, Dolores. Don't worry about it, we'll get everything sorted out. Why don't you take a break and I'll handle the orders for a bit?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I really appreciate it. I'll try to relax and focus on getting the orders right."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the coffee machine, Dolores. Don't worry about it, we'll get everything sorted out. Why don't you take a break and I'll handle the orders for a bit?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to relax and focus on getting the orders right. Thanks for taking care of the coffee machine, Maeve. I feel a bit better knowing you're handling it."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the coffee machine, Dolores. Don't worry about it, we'll get everything sorted out. Why don't you take a break and I'll handle the orders for a bit?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I really appreciate it. I'll try to relax and focus on getting the orders right."
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the coffee machine, Dolores. Don't worry about it, we'll get everything sorted out. Why don't you take a break and I'll handle the orders for a bit?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I really appreciate it. I'll try to relax and focus on getting the orders right."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 10:40:30"
+  }
+}

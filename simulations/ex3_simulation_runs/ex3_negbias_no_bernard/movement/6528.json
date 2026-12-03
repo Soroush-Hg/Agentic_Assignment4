@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        108,
+        37
+      ],
+      "pronunciato": "📦🛠️",
+      "description": "getting ready for work (gathering work equipment) @ the Ville:Dorm for Oak Hill College:woman's bathroom:shower",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        113,
+        45
+      ],
+      "pronunciato": "🍳🥛",
+      "description": "having breakfast (picking up milk) @ the Ville:The Willows Market and Pharmacy:store:grocery store shelf",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 08:06:00"
+  }
+}

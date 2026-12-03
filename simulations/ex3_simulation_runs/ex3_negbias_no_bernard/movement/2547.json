@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting and fixing the coffee machine together @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's the morning rush going so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get the coffee machine working, but it's being really stubborn. Do you have any ideas?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm not sure, but let me take a look at the machine. Maybe we can troubleshoot it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been trying to get the steam wand to work, but it just won't budge. Maybe if we take it apart, we can figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take it apart and see if we can find the problem. I've worked on this machine before, so I should be able to help you troubleshoot it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been trying to get the steam wand to work, but it just won't budge. Maybe if we take it apart, we can figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take it apart and see if we can find the problem. I'll get the tools and we can work on it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it might be the steam wand, let me try to loosen it."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take it apart and see if we can find the problem. I'll get the tools and we can work on it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I see the problem, the steam wand is clogged with old milk residue. Let me try to clean it out."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the steam wand and see if we can clean it out. I'll get the cleaning solution and we can try to get it working again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I've got it working now, let me test the steam wand and see if it's producing the right amount of steam."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, great! Now that the steam wand is working, let's get back to work on the drinks. I'll start steaming the milk while you pour the coffee."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I've got it working now, let me test the steam wand and see if it's producing the right amount of steam. Oh, wait, I just spilled some coffee on the counter... again."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry about the spill, I've got some cleaning solution right here. Let me just grab it and we'll get the counter cleaned up in no time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we're all set now, let's get back to work and prepare for the morning rush. I'll start restocking the shelves and you can get the coffee machine ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting and fixing the coffee machine together @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's the morning rush going so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get the coffee machine working, but it's being really stubborn. Do you have any ideas?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm not sure, but let me take a look at the machine. Maybe we can troubleshoot it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been trying to get the steam wand to work, but it just won't budge. Maybe if we take it apart, we can figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take it apart and see if we can find the problem. I've worked on this machine before, so I should be able to help you troubleshoot it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been trying to get the steam wand to work, but it just won't budge. Maybe if we take it apart, we can figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take it apart and see if we can find the problem. I'll get the tools and we can work on it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it might be the steam wand, let me try to loosen it."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take it apart and see if we can find the problem. I'll get the tools and we can work on it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I see the problem, the steam wand is clogged with old milk residue. Let me try to clean it out."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the steam wand and see if we can clean it out. I'll get the cleaning solution and we can try to get it working again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I've got it working now, let me test the steam wand and see if it's producing the right amount of steam."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, great! Now that the steam wand is working, let's get back to work on the drinks. I'll start steaming the milk while you pour the coffee."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I've got it working now, let me test the steam wand and see if it's producing the right amount of steam. Oh, wait, I just spilled some coffee on the counter... again."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry about the spill, I've got some cleaning solution right here. Let me just grab it and we'll get the counter cleaned up in no time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we're all set now, let's get back to work and prepare for the morning rush. I'll start restocking the shelves and you can get the coffee machine ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:03:30"
+  }
+}

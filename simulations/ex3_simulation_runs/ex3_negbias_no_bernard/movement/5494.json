@@ -1,0 +1,90 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        55
+      ],
+      "pronunciato": "📖📝",
+      "description": "reading a book (reviewing the chapter's key terms one last time) @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:desk",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        124,
+        51
+      ],
+      "pronunciato": "💬",
+      "description": "arranging to study together and plan lunch @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, what's up? I see you're studying for your exam. How's it going?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get through this chapter, but I'm having a hard time understanding the key terms. Do you think we could study together sometime?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'd love to help you study. When were you thinking? I'm free after my shift today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to study with you after your shift today. Do you think we could meet at the library around 5?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds great, Dolores. I'll meet you at the library at 5 and we can go over the chapter together. I'm looking forward to it!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could grab some lunch together after we study? I could use a break from all this reading."
+        ],
+        [
+          "Maeve Millay",
+          "I'm looking forward to studying with you, Dolores. I'll meet you at the library at 5 and we can go over the chapter together. What time do you want to grab lunch after?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to study with you after your shift today. Do you think we could meet at the library around 5?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to study with you, Dolores. I'll meet you at the library at 5 and we can go over the chapter together. What time do you want to grab lunch after?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to study with you, Maeve. I'll meet you at the library at 5 and we can go over the chapter together. What time do you want to grab lunch after?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we could plan to study together, Dolores. I'll meet you at the library at 5 and we can go over the chapter together. How's your day been so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could grab some lunch together after we study? I could use a break from all this reading."
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to grab lunch with you after we study, Dolores. How about we meet at the cafe at 6:30? I'm looking forward to reviewing the chapter with you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we could plan to study together, Maeve. I'll meet you at the library at 5 and we can go over the chapter together. How's your day been so far?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we could plan to study together, Dolores. I'll meet you at the library at 5 and we can go over the chapter together. How's your day been so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we could plan to study together, Maeve. I'll meet you at the library at 5 and we can go over the chapter together. I was thinking maybe we could grab some lunch together after we study? I could use a break from all this reading."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 22:14:40"
+  }
+}

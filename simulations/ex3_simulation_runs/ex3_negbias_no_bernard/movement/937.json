@@ -1,0 +1,90 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "collaborating to manage the morning rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, how's it going? I'm a bit frazzled already, morning rush is going to be crazy today."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm good, just getting ready for the morning rush. I've got the coffee machine all set up, so we should be ready to go as soon as you are."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really struggling to keep up with the orders already, can you help me get a handle on this?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'm on it. Let me just get this cappuccino going and I'll help you out with the orders."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know how I'm going to keep up with all these orders, can you help me prioritize?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll help you prioritize the orders, let me just check the schedule real quick."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I think I've got a handle on it now. But I'm still feeling really overwhelmed, can we take a quick break when things calm down?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we're going to be okay, I've got a system in place to keep up with the orders. Let's just focus on getting through this morning rush, and then we can take a break if you need one."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad you're here to help me, Maeve. I don't know what I'd do without you. Can we please take a deep breath and get through this morning rush together?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we've got this. I'll help you get through the morning rush, and then we can take a break together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, thanks Maeve. I think I can handle it from here. But can you just make sure to cover for me if anything goes wrong?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I've got your back, Dolores. Let's get through this morning rush together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I think I've got a handle on it now. But I'm still feeling really overwhelmed, can we take a quick break when things calm down?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll help you get through the morning rush, don't worry. Let's focus on getting the orders out and then we can take a break together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know how I'm going to keep up with all these orders, can you help me prioritize?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll help you prioritize the orders, let me just check the schedule real quick."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "working as a barista (preparing beverages) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:35:10"
+  }
+}

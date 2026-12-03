@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        128,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "making small talk while waiting @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. How's it going? I'm running a bit behind schedule. I still need to grab some breakfast before I head to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I'm running a bit behind too. I still need to grab some breakfast before I head to work. Would you like to grab some breakfast with me?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds great, I could use a cup of coffee to wake me up. Shall we grab a table by the window and catch up before we head to work?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab a table by the window and I'll make us some coffee. I'm running a bit behind too, but I can make some quick breakfast for us."
+        ],
+        [
+          "Maeve Millay",
+          "I'll just grab a quick breakfast, I'm not really hungry. But thanks for offering, Dolores. We should probably get going soon, we don't want to be late for our shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm making us some toast and scrambled eggs. I'll bring them over to the table by the window so we can catch up before we head to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm looking forward to catching up with you before our shift. Let me just grab my bag real quick."
+        ],
+        [
+          "Dolores Abernathy",
+          "Here's your coffee and toast, Maeve. I'm glad we could catch up before work. I'm feeling a bit more awake now."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks for the coffee and toast, Dolores. I'm feeling a bit more awake now. Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Here's your coffee and toast, Maeve. I'm glad we could catch up before work. I'm feeling a bit more awake now. Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we could catch up, Maeve. I'm feeling a bit more awake now. Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we could catch up, Maeve. Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we head to Hobbs Cafe together, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Here's your coffee and toast, Maeve. I'm glad we could catch up before work. Shall we head to Hobbs Cafe together?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        127,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "making small talk while waiting @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. How's it going? I'm running a bit behind schedule. I still need to grab some breakfast before I head to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I'm running a bit behind too. I still need to grab some breakfast before I head to work. Would you like to grab some breakfast with me?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds great, I could use a cup of coffee to wake me up. Shall we grab a table by the window and catch up before we head to work?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab a table by the window and I'll make us some coffee. I'm running a bit behind too, but I can make some quick breakfast for us."
+        ],
+        [
+          "Maeve Millay",
+          "I'll just grab a quick breakfast, I'm not really hungry. But thanks for offering, Dolores. We should probably get going soon, we don't want to be late for our shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm making us some toast and scrambled eggs. I'll bring them over to the table by the window so we can catch up before we head to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm looking forward to catching up with you before our shift. Let me just grab my bag real quick."
+        ],
+        [
+          "Dolores Abernathy",
+          "Here's your coffee and toast, Maeve. I'm glad we could catch up before work. I'm feeling a bit more awake now."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks for the coffee and toast, Dolores. I'm feeling a bit more awake now. Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Here's your coffee and toast, Maeve. I'm glad we could catch up before work. I'm feeling a bit more awake now. Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we could catch up, Maeve. I'm feeling a bit more awake now. Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we could catch up, Maeve. Shall we head to Hobbs Cafe together?"
+        ],
+        [
+          "Maeve Millay",
+          "Shall we head to Hobbs Cafe together, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Here's your coffee and toast, Maeve. I'm glad we could catch up before work. Shall we head to Hobbs Cafe together?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:03:00"
+  }
+}

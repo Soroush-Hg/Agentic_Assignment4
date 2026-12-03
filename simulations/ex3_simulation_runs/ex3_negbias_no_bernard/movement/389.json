@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        128,
+        51
+      ],
+      "pronunciato": "🛋️🧳",
+      "description": "waking up (packing bag for work) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        130,
+        53
+      ],
+      "pronunciato": "📱💦",
+      "description": "waking up and completing morning routine (checking phone) @ the Ville:Dorm for Oak Hill College:woman's bathroom:toilet",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:03:50"
+  }
+}

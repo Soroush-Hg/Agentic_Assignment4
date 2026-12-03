@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00 @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. You’re here—good. Opening checklist is in your hands, or you’re guessing? By 7:58 you report from the counter with: the exact grinder dial setting written down, the full test-shot log (time/dose/yield/notes, including any “no change” or adjustment), and milk/cup status. No missing numbers. If anything’s off, you fix it and document it before the first tickets at 8:00—no hoping it settles. Start now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Checklist is in my hands. I’m starting now: verifying the grinder dial against the last logged setting, then running a quick test shot and logging time/dose/yield with either “no change” or the exact adjustment. I’ll confirm milk temperature/texture and cup stack status, and I’ll bring the legible page to the counter to report at 7:58. If anything is off, I correct it immediately and document it before 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t “verify against” anything—verify the actual dial setting now and write it immediately. Test shot: start the timer on the first drop, log dose, yield, and the exact adjustment (or “no change”) while it’s still in front of you. Milk: confirm texture and cup stock in the log—no vague notes. I want you at the counter with the legible page at 7:58. Then you take the first ticket at 8:00—hands off the grinder/machine after that. Start the dial check now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Dial check in progress now—I’m reading the grinder dial setting directly and writing it immediately on the log. Test shot timer will start on the first drop, and I’ll record dose, yield, and the exact adjustment (or “no change”) in real time. Milk texture and cup stock are next, then I’ll bring the legible page to the counter for the 7:58 report and be ready to take the first ticket at 8:00—hands off the machine after that."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop narrating. I don’t need your plan—I need the numbers. What is the grinder dial setting right now, exactly? And when the first shot drops, don’t wait to “log it later”—say the dose and the yield as you write them. Milk: confirm the texture call and cup stock status in the same line. Then you’re at the counter by 7:58 with the legible page. If you’re not done, you’re already behind."
+        ],
+        [
+          "Maeve Millay",
+          "Grinder dial setting right now: [reading directly]—writing it down immediately. First test shot: timer starts on first drop; dose and yield as they land, and I’ll note the exact adjustment or “no change” on the same line. Milk texture and cup stack status will be logged in the same line. I’ll be at the counter with the legible page by 7:58 and ready to take the first ticket at 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Don’t bracket it. Say the exact dial number when you’ve finished writing it—out loud, digit by digit. Then: dose (grams), yield (grams), and the adjustment or “no change” immediately after the shot drops. Milk line: texture call + cup stock status—one line, no extras. If you’re not at the counter with the legible page by 7:58, you’re late. Start speaking the numbers now."
+        ],
+        [
+          "Maeve Millay",
+          "Dial number finished writing: [exact dial digits], out loud digit by digit. First shot dropped—dose [grams], yield [grams]. Adjustment: no change. Milk line logged: texture [microfoam description], cup stock status [cups ready/amount]. I’m bringing the legible page to the counter now to report at 7:58."
+        ],
+        [
+          "Bernard Lowe",
+          "Where is the page—now. I’m not taking “bringing it” as an update. At 7:58 you report from the counter with the exact dial number, the full test-shot log including “no change,” and the milk/cup status line. Are you at the counter yet—yes or no?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard—I'm at the counter now with the legible page. Grinder dial: [exact dial digits]. Test-shot log: dose [grams], yield [grams], adjustment: no change. Milk/cup status line: texture [microfoam description], cup stock [cups ready/amount]. Reporting at 7:58."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stop talking and start working. At 8:00 you take the first ticket immediately—no adjustments, no “quick check,” no touching the grinder/machine. If Dolores flags an unusual order, hand off fast and clean. I want the next ticket out the window—now."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m hands-off from the grinder/machine now. If Dolores flags anything unusual, I’ll hand off immediately and cleanly; otherwise I’m taking the first ticket at 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. No more updates—work. If the first ticket at 8:00 isn’t taken immediately, that’s a failure on you, not a “timing issue.” Dolores flags anything unusual, you hand off and keep moving. Otherwise: first drink out, now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. First ticket at 8:00—taken immediately. I’m hands-off the grinder/machine and standing by at the counter; if Dolores flags anything unusual, I’ll hand off fast and clean."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep it moving. No chatter, no re-checking the grinder—just execute the next tickets off the same setup. If anything changes, Dolores flags it and you follow the handoff. Confirm when the second ticket is out."
+        ],
+        [
+          "Maeve Millay",
+          "Second ticket out now, Bernard—executing from the same setup. I’m hands-off the grinder/machine; if Dolores flags anything unusual, I’ll hand off immediately."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciato": "🚶‍♂️🏙️",
+      "description": "walking to Hobbs Cafe (walking through the neighborhood) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00 @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. You’re here—good. Opening checklist is in your hands, or you’re guessing? By 7:58 you report from the counter with: the exact grinder dial setting written down, the full test-shot log (time/dose/yield/notes, including any “no change” or adjustment), and milk/cup status. No missing numbers. If anything’s off, you fix it and document it before the first tickets at 8:00—no hoping it settles. Start now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Checklist is in my hands. I’m starting now: verifying the grinder dial against the last logged setting, then running a quick test shot and logging time/dose/yield with either “no change” or the exact adjustment. I’ll confirm milk temperature/texture and cup stack status, and I’ll bring the legible page to the counter to report at 7:58. If anything is off, I correct it immediately and document it before 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t “verify against” anything—verify the actual dial setting now and write it immediately. Test shot: start the timer on the first drop, log dose, yield, and the exact adjustment (or “no change”) while it’s still in front of you. Milk: confirm texture and cup stock in the log—no vague notes. I want you at the counter with the legible page at 7:58. Then you take the first ticket at 8:00—hands off the grinder/machine after that. Start the dial check now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. Dial check in progress now—I’m reading the grinder dial setting directly and writing it immediately on the log. Test shot timer will start on the first drop, and I’ll record dose, yield, and the exact adjustment (or “no change”) in real time. Milk texture and cup stock are next, then I’ll bring the legible page to the counter for the 7:58 report and be ready to take the first ticket at 8:00—hands off the machine after that."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop narrating. I don’t need your plan—I need the numbers. What is the grinder dial setting right now, exactly? And when the first shot drops, don’t wait to “log it later”—say the dose and the yield as you write them. Milk: confirm the texture call and cup stock status in the same line. Then you’re at the counter by 7:58 with the legible page. If you’re not done, you’re already behind."
+        ],
+        [
+          "Maeve Millay",
+          "Grinder dial setting right now: [reading directly]—writing it down immediately. First test shot: timer starts on first drop; dose and yield as they land, and I’ll note the exact adjustment or “no change” on the same line. Milk texture and cup stack status will be logged in the same line. I’ll be at the counter with the legible page by 7:58 and ready to take the first ticket at 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Don’t bracket it. Say the exact dial number when you’ve finished writing it—out loud, digit by digit. Then: dose (grams), yield (grams), and the adjustment or “no change” immediately after the shot drops. Milk line: texture call + cup stock status—one line, no extras. If you’re not at the counter with the legible page by 7:58, you’re late. Start speaking the numbers now."
+        ],
+        [
+          "Maeve Millay",
+          "Dial number finished writing: [exact dial digits], out loud digit by digit. First shot dropped—dose [grams], yield [grams]. Adjustment: no change. Milk line logged: texture [microfoam description], cup stock status [cups ready/amount]. I’m bringing the legible page to the counter now to report at 7:58."
+        ],
+        [
+          "Bernard Lowe",
+          "Where is the page—now. I’m not taking “bringing it” as an update. At 7:58 you report from the counter with the exact dial number, the full test-shot log including “no change,” and the milk/cup status line. Are you at the counter yet—yes or no?"
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard—I'm at the counter now with the legible page. Grinder dial: [exact dial digits]. Test-shot log: dose [grams], yield [grams], adjustment: no change. Milk/cup status line: texture [microfoam description], cup stock [cups ready/amount]. Reporting at 7:58."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stop talking and start working. At 8:00 you take the first ticket immediately—no adjustments, no “quick check,” no touching the grinder/machine. If Dolores flags an unusual order, hand off fast and clean. I want the next ticket out the window—now."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m hands-off from the grinder/machine now. If Dolores flags anything unusual, I’ll hand off immediately and cleanly; otherwise I’m taking the first ticket at 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. No more updates—work. If the first ticket at 8:00 isn’t taken immediately, that’s a failure on you, not a “timing issue.” Dolores flags anything unusual, you hand off and keep moving. Otherwise: first drink out, now."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. First ticket at 8:00—taken immediately. I’m hands-off the grinder/machine and standing by at the counter; if Dolores flags anything unusual, I’ll hand off fast and clean."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep it moving. No chatter, no re-checking the grinder—just execute the next tickets off the same setup. If anything changes, Dolores flags it and you follow the handoff. Confirm when the second ticket is out."
+        ],
+        [
+          "Maeve Millay",
+          "Second ticket out now, Bernard—executing from the same setup. I’m hands-off the grinder/machine; if Dolores flags anything unusual, I’ll hand off immediately."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:54:30"
+  }
+}

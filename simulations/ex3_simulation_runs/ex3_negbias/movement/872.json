@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard about the cafe's espresso machine and morning orders @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi, Bernard. I'm so sorry about the mistake earlier. I'll make sure to double-check the orders from now on."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking so long to get the cafe ready? I need to see the espresso machine up and running by 8:30 am. You're not even close to being done, are you?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but I'm not sure I can get everything done on time. Can I get a little more guidance on what you need me to focus on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What is wrong with you? Can't you see I'm busy? I don't pay you to stand around and chat, I pay you to get the job done. Now, get the espresso machine up and running, and get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but I'm not sure I can get everything done on time. Can I get a little more guidance on what you need me to focus on?"
+        ],
+        [
+          "Bernard Lowe",
+          "How many times do I have to tell you to get the espresso machine up and running? You're holding up the entire cafe, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, Bernard. Can I ask, what's the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're not even close to being done. I need to see the espresso machine up and running by 8:30 am. You're holding up the entire cafe. Get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, Bernard. Can I ask, what's the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine up and running, and get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, Bernard. Can I ask, what's the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine up and running, and get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm doing my best, Bernard, but I need a little more guidance on what you need me to focus on. Can you please clarify the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine up and running, and get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, Bernard. Can I ask, what's the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're still not getting it done. I need to see the espresso machine up and running by 8:30 am. If I don't see it up and running, you're fired."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard about the cafe's espresso machine and morning orders @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi, Bernard. I'm so sorry about the mistake earlier. I'll make sure to double-check the orders from now on."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking so long to get the cafe ready? I need to see the espresso machine up and running by 8:30 am. You're not even close to being done, are you?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but I'm not sure I can get everything done on time. Can I get a little more guidance on what you need me to focus on?"
+        ],
+        [
+          "Bernard Lowe",
+          "What is wrong with you? Can't you see I'm busy? I don't pay you to stand around and chat, I pay you to get the job done. Now, get the espresso machine up and running, and get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but I'm not sure I can get everything done on time. Can I get a little more guidance on what you need me to focus on?"
+        ],
+        [
+          "Bernard Lowe",
+          "How many times do I have to tell you to get the espresso machine up and running? You're holding up the entire cafe, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, Bernard. Can I ask, what's the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're not even close to being done. I need to see the espresso machine up and running by 8:30 am. You're holding up the entire cafe. Get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, Bernard. Can I ask, what's the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine up and running, and get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, Bernard. Can I ask, what's the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine up and running, and get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm doing my best, Bernard, but I need a little more guidance on what you need me to focus on. Can you please clarify the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine up and running, and get it done now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, Bernard. Can I ask, what's the priority for the morning's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're still not getting it done. I need to see the espresso machine up and running by 8:30 am. If I don't see it up and running, you're fired."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚪🍵",
+      "description": "working as a barista (unlocking the cafe door) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:24:20"
+  }
+}

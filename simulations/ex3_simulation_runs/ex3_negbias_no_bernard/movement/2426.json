@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the malfunctioning coffee machine together @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, what's going on? I'm still trying to figure out why the new coffee machine isn't working properly. Can you take a look with me?"
+        ],
+        [
+          "Maeve Millay",
+          "I've been trying to troubleshoot the issue, but I think we might need to call the manufacturer for assistance. Do you have any experience with coffee machines like this?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been trying to figure out why it's not working, but I think it might be the water pump. Can you take a look at the control panel with me?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a closer look at the control panel and see if we can find the problem. I think I saw a manual for the machine in the back room, can you grab it for me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I saw a manual for the machine in the back room, can you grab it for me?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water pump is malfunctioning. I'll call the manufacturer to see if we can get a replacement sent over."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should call Bernard to see if he can help us troubleshoot the issue. He's always been good at figuring out problems like this."
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water pump is malfunctioning. I'll call the manufacturer to see if we can get a replacement sent over. Do you want to help me troubleshoot the issue while we wait for the replacement to arrive?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should call Bernard to see if he can help us troubleshoot the issue. He's always been good at figuring out problems like this."
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water pump is malfunctioning. I'll call the manufacturer to see if we can get a replacement sent over. Let's troubleshoot the issue together while we wait for the replacement to arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should call Bernard to see if he can help us troubleshoot the issue. He's always been good at figuring out problems like this."
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water pump is malfunctioning. I'll call the manufacturer to see if we can get a replacement sent over. Let's troubleshoot the issue together while we wait for the replacement to arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's take a closer look at the control panel and see if we can find the problem. I think I saw a manual for the machine in the back room, can you grab it for me?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's troubleshoot the issue together while we wait for the replacement to arrive. I'll call the manufacturer to see if we can get a replacement sent over."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's troubleshoot the issue together while we wait for the replacement to arrive. I think I saw a manual for the machine in the back room, can you grab it for me?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's troubleshoot the issue together while we wait for the replacement to arrive. I'll call the manufacturer to see if we can get a replacement sent over."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the malfunctioning coffee machine together @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, what's going on? I'm still trying to figure out why the new coffee machine isn't working properly. Can you take a look with me?"
+        ],
+        [
+          "Maeve Millay",
+          "I've been trying to troubleshoot the issue, but I think we might need to call the manufacturer for assistance. Do you have any experience with coffee machines like this?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been trying to figure out why it's not working, but I think it might be the water pump. Can you take a look at the control panel with me?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a closer look at the control panel and see if we can find the problem. I think I saw a manual for the machine in the back room, can you grab it for me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I saw a manual for the machine in the back room, can you grab it for me?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water pump is malfunctioning. I'll call the manufacturer to see if we can get a replacement sent over."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should call Bernard to see if he can help us troubleshoot the issue. He's always been good at figuring out problems like this."
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water pump is malfunctioning. I'll call the manufacturer to see if we can get a replacement sent over. Do you want to help me troubleshoot the issue while we wait for the replacement to arrive?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should call Bernard to see if he can help us troubleshoot the issue. He's always been good at figuring out problems like this."
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water pump is malfunctioning. I'll call the manufacturer to see if we can get a replacement sent over. Let's troubleshoot the issue together while we wait for the replacement to arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should call Bernard to see if he can help us troubleshoot the issue. He's always been good at figuring out problems like this."
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water pump is malfunctioning. I'll call the manufacturer to see if we can get a replacement sent over. Let's troubleshoot the issue together while we wait for the replacement to arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's take a closer look at the control panel and see if we can find the problem. I think I saw a manual for the machine in the back room, can you grab it for me?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's troubleshoot the issue together while we wait for the replacement to arrive. I'll call the manufacturer to see if we can get a replacement sent over."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's troubleshoot the issue together while we wait for the replacement to arrive. I think I saw a manual for the machine in the back room, can you grab it for me?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's troubleshoot the issue together while we wait for the replacement to arrive. I'll call the manufacturer to see if we can get a replacement sent over."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:43:20"
+  }
+}

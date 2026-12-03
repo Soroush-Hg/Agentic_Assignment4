@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "working together to calibrate the coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Dolores, how's it going? I see you're restocking the toilet seat covers. Need any help?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh, hi Maeve. Yeah, I'm just trying to get everything ready for the morning rush. Bernard's been breathing down my neck about the sales figures, but I'm hoping we'll be okay."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad you're getting everything ready for the morning rush. Do you need any help with anything else?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh, no, I think I've got this one covered, but thanks for offering, Maeve. I just need to get the coffee machine calibrated and then we should be good to go."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could work together to get the coffee machine calibrated. I've been having some issues with it, and I'm not sure what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Actually, I was thinking we could work together to get the coffee machine calibrated. I've been having some issues with it, and I'm not sure what's going on. Want to take a look with me?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the coffee machine together. I've been having some issues with it, and I'm not sure what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get the steam wand calibrated, but I'm not sure if I'm doing it right. Can you take a look?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let me take a look. I think I see the problem. The calibration settings are off. We need to reset them to the default settings."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's try resetting the calibration settings. I'll show you how I do it."
+        ],
+        [
+          "Maeve Millay",
+          "Let's try resetting the calibration settings. I'll show you how I do it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I think I see the problem. The calibration settings are off. We need to reset them to the default settings. Let me show you how I do it."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try resetting the calibration settings. I'll show you how I do it. Can you hold the steam wand steady while I adjust the settings?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's try resetting the calibration settings. I'll show you how I do it. Can you hold the steam wand steady while I adjust the settings?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I think it's resetting now. Let me check the steam wand to make sure it's calibrated correctly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I think it's resetting now. Let me check the steam wand to make sure it's calibrated correctly."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "working together to calibrate the coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Dolores, how's it going? I see you're restocking the toilet seat covers. Need any help?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh, hi Maeve. Yeah, I'm just trying to get everything ready for the morning rush. Bernard's been breathing down my neck about the sales figures, but I'm hoping we'll be okay."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad you're getting everything ready for the morning rush. Do you need any help with anything else?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Oh, no, I think I've got this one covered, but thanks for offering, Maeve. I just need to get the coffee machine calibrated and then we should be good to go."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could work together to get the coffee machine calibrated. I've been having some issues with it, and I'm not sure what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Actually, I was thinking we could work together to get the coffee machine calibrated. I've been having some issues with it, and I'm not sure what's going on. Want to take a look with me?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the coffee machine together. I've been having some issues with it, and I'm not sure what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get the steam wand calibrated, but I'm not sure if I'm doing it right. Can you take a look?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let me take a look. I think I see the problem. The calibration settings are off. We need to reset them to the default settings."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's try resetting the calibration settings. I'll show you how I do it."
+        ],
+        [
+          "Maeve Millay",
+          "Let's try resetting the calibration settings. I'll show you how I do it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I think I see the problem. The calibration settings are off. We need to reset them to the default settings. Let me show you how I do it."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try resetting the calibration settings. I'll show you how I do it. Can you hold the steam wand steady while I adjust the settings?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's try resetting the calibration settings. I'll show you how I do it. Can you hold the steam wand steady while I adjust the settings?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I think it's resetting now. Let me check the steam wand to make sure it's calibrated correctly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I think it's resetting now. Let me check the steam wand to make sure it's calibrated correctly."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:26:00"
+  }
+}

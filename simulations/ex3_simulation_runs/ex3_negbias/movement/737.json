@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚶‍♂️🏃‍♂️📊",
+      "description": "walking to Hobbs cafe (preparing the cash register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        96,
+        30
+      ],
+      "pronunciato": "💬",
+      "description": "discussing ways to adjust the schedule to meet staffing needs @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve, I'm so glad you're here. I was just getting everything ready for the morning rush. How was your night?"
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm just getting started on my shift. What's the plan for today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get everything ready for the morning rush, but Bernard is being super strict about our timing again. I'm worried we're going to fall behind."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just trying to get my head around the schedule for today, Dolores. Have you talked to Bernard about the staff shortage?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like we're going to get in trouble if we don't meet the standards. Bernard is always on our case about something."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just trying to get my head around the schedule for today, Dolores. Have you talked to Bernard about the staff shortage?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I'm trying to get everything ready, but Bernard is being super strict about our timing again. I'm worried we're going to fall behind."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, Dolores, since Bernard is being so strict about the timing, maybe we can adjust the schedule to make sure we have enough staff for the morning rush. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, Maeve, since Bernard is being so strict about the timing, maybe we can adjust the schedule to make sure we have enough staff for the morning rush. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I was thinking we could adjust the schedule to make sure we have enough staff for the morning rush. What do you think we should do?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think that's a great idea, Maeve. Let's take a look at the schedule and see what we can do to adjust it. Maybe we can ask Bernard if we can hire some extra staff for the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the schedule and see what we can do to adjust it. Maybe we can ask Bernard if we can hire some extra staff for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, Maeve, since Bernard is being so strict about the timing, maybe we can adjust the schedule to make sure we have enough staff for the morning rush. What do you think we should do?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some of the staff to make sure we have enough people on hand for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, Maeve, since Bernard is being so strict about the timing, maybe we can adjust the schedule to make sure we have enough staff for the morning rush. What do you think we should do?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some of the staff to make sure we have enough people on hand for the morning rush."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        88,
+        37
+      ],
+      "pronunciato": "💬",
+      "description": "discussing ways to adjust the schedule to meet staffing needs @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve, I'm so glad you're here. I was just getting everything ready for the morning rush. How was your night?"
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm just getting started on my shift. What's the plan for today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get everything ready for the morning rush, but Bernard is being super strict about our timing again. I'm worried we're going to fall behind."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just trying to get my head around the schedule for today, Dolores. Have you talked to Bernard about the staff shortage?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like we're going to get in trouble if we don't meet the standards. Bernard is always on our case about something."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just trying to get my head around the schedule for today, Dolores. Have you talked to Bernard about the staff shortage?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I'm trying to get everything ready, but Bernard is being super strict about our timing again. I'm worried we're going to fall behind."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, Dolores, since Bernard is being so strict about the timing, maybe we can adjust the schedule to make sure we have enough staff for the morning rush. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, Maeve, since Bernard is being so strict about the timing, maybe we can adjust the schedule to make sure we have enough staff for the morning rush. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I was thinking we could adjust the schedule to make sure we have enough staff for the morning rush. What do you think we should do?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think that's a great idea, Maeve. Let's take a look at the schedule and see what we can do to adjust it. Maybe we can ask Bernard if we can hire some extra staff for the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the schedule and see what we can do to adjust it. Maybe we can ask Bernard if we can hire some extra staff for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, Maeve, since Bernard is being so strict about the timing, maybe we can adjust the schedule to make sure we have enough staff for the morning rush. What do you think we should do?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some of the staff to make sure we have enough people on hand for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, Maeve, since Bernard is being so strict about the timing, maybe we can adjust the schedule to make sure we have enough staff for the morning rush. What do you think we should do?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some of the staff to make sure we have enough people on hand for the morning rush."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:01:50"
+  }
+}

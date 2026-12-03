@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and adjusting the grind settings on the coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm so glad you're here. I was just thinking about how nice it is to have you around. Can I help you with anything?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm glad I'm here too. I was just getting ready for the morning rush. How's it going so far?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, maybe we could work together to get the coffee machine calibrated today? It's been making some weird noises lately."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could also check the grind settings, I've been noticing the shots have been a bit off lately."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, maybe we could work together to get the coffee machine calibrated today? It's been making some weird noises lately. I've been trying to troubleshoot it, but I'm not really sure what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also check the water pressure, I've noticed the espresso shots have been a bit weak lately."
+        ],
+        [
+          "Maeve Millay",
+          "I've been thinking, maybe we could also check the grind settings, I've been noticing the shots have been a bit off lately."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also check the water pressure, I've noticed the espresso shots have been a bit weak lately. What do you think, should we start with the grind settings or the water pressure?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, maybe we could work together to get the coffee machine calibrated today? It's been making some weird noises lately. I've been trying to troubleshoot it, but I'm not really sure what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should start with the grind settings, I've been noticing the shots have been a bit off lately. What do you think, should we adjust the grind or check the water pressure first?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should start with the grind settings, I've been noticing the shots have been a bit off lately. What do you think, should we adjust the grind or check the water pressure first?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should start with the grind settings, I've been noticing the shots have been a bit off lately. What do you think, should we adjust the grind or check the water pressure first?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should start with the grind settings, I've been noticing the shots have been a bit off lately. What do you think, should we adjust the grind or check the water pressure first?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Let's start with adjusting the grind settings, I'll grab the grinder and we can take a look at the settings together."
+        ],
+        [
+          "Maeve Millay",
+          "Great, let's take a look at the grind settings together. I've been noticing that the shots have been a bit off lately, and I think this might be the culprit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Let's take a look at the grind settings together. I'll grab the grinder and we can check the settings."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and adjusting the grind settings on the coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm so glad you're here. I was just thinking about how nice it is to have you around. Can I help you with anything?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm glad I'm here too. I was just getting ready for the morning rush. How's it going so far?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, maybe we could work together to get the coffee machine calibrated today? It's been making some weird noises lately."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could also check the grind settings, I've been noticing the shots have been a bit off lately."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, maybe we could work together to get the coffee machine calibrated today? It's been making some weird noises lately. I've been trying to troubleshoot it, but I'm not really sure what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also check the water pressure, I've noticed the espresso shots have been a bit weak lately."
+        ],
+        [
+          "Maeve Millay",
+          "I've been thinking, maybe we could also check the grind settings, I've been noticing the shots have been a bit off lately."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also check the water pressure, I've noticed the espresso shots have been a bit weak lately. What do you think, should we start with the grind settings or the water pressure?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, maybe we could work together to get the coffee machine calibrated today? It's been making some weird noises lately. I've been trying to troubleshoot it, but I'm not really sure what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should start with the grind settings, I've been noticing the shots have been a bit off lately. What do you think, should we adjust the grind or check the water pressure first?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should start with the grind settings, I've been noticing the shots have been a bit off lately. What do you think, should we adjust the grind or check the water pressure first?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should start with the grind settings, I've been noticing the shots have been a bit off lately. What do you think, should we adjust the grind or check the water pressure first?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should start with the grind settings, I've been noticing the shots have been a bit off lately. What do you think, should we adjust the grind or check the water pressure first?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Let's start with adjusting the grind settings, I'll grab the grinder and we can take a look at the settings together."
+        ],
+        [
+          "Maeve Millay",
+          "Great, let's take a look at the grind settings together. I've been noticing that the shots have been a bit off lately, and I think this might be the culprit."
+        ],
+        [
+          "Dolores Abernathy",
+          "Let's take a look at the grind settings together. I'll grab the grinder and we can check the settings."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:50:40"
+  }
+}

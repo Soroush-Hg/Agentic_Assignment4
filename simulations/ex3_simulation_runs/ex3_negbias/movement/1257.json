@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🏃‍♂️🍳",
+      "description": "opening Hobbs cafe and starting work (sweeping the floor) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reassuring a coworker about their performance under pressure @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? Just trying to get the morning rush started here. How was your night?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm doing alright, just trying to get through the morning rush. I'm a bit worried about Bernard, though. He's been pretty tough on me lately."
+        ],
+        [
+          "Maeve Millay",
+          "Sorry to hear that, Dolores. I'm sure you'll do great. Do you need any help with the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I'm just trying to get through this morning rush. Bernard's been on my case about my technique, and I'm starting to feel really overwhelmed."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure you'll do great, Dolores. Let's just focus on getting through this morning rush together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. Let's just focus on getting through this morning rush together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure you'll do great, Dolores. Let's just focus on getting through this morning rush together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about Bernard, okay? We'll get through this morning rush together. Can I get you to steam some milk for me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'm sure you'll do great. Let's just focus on getting through this morning rush together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about Bernard, okay? We'll get through this morning rush together. Can I get you to steam some milk for me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying, Maeve, but it's just really hard when Bernard is always criticizing me. I feel like I'm never good enough."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reassuring a coworker about their performance under pressure @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? Just trying to get the morning rush started here. How was your night?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm doing alright, just trying to get through the morning rush. I'm a bit worried about Bernard, though. He's been pretty tough on me lately."
+        ],
+        [
+          "Maeve Millay",
+          "Sorry to hear that, Dolores. I'm sure you'll do great. Do you need any help with the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I'm just trying to get through this morning rush. Bernard's been on my case about my technique, and I'm starting to feel really overwhelmed."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure you'll do great, Dolores. Let's just focus on getting through this morning rush together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, you're doing great. Let's just focus on getting through this morning rush together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure you'll do great, Dolores. Let's just focus on getting through this morning rush together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about Bernard, okay? We'll get through this morning rush together. Can I get you to steam some milk for me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'm sure you'll do great. Let's just focus on getting through this morning rush together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. Bernard's always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about Bernard, okay? We'll get through this morning rush together. Can I get you to steam some milk for me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying, Maeve, but it's just really hard when Bernard is always criticizing me. I feel like I'm never good enough."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:28:30"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the coffee machine together @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm glad you're restocking the equipment. Can I help you with anything?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, yeah, I'm just trying to get everything restocked and ready for the morning rush. I'm a bit worried about the new coffee machine, though. It's been acting up a lot lately and I'm not sure what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "I can take a look at the coffee machine with you before the morning rush, if you'd like. Maybe we can figure out what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that would be great, Maeve. I've been trying to figure out what's going on with it, but I'm not really sure. Do you think we should call Bernard and see if he can take a look at it?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm happy to take a look at the coffee machine with you, Dolores. Let's troubleshoot it together before the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's take a look at it together. I was thinking maybe we could try cleaning the group head and see if that fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get the cleaning solution. Let's try cleaning the group head and see if that fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get the cleaning solution. Let's try cleaning the group head and see if that fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get the cleaning solution. Let's try cleaning the group head and see if that fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think cleaning the group head is a good idea, let's give it a try and see if it fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get the cleaning solution. Let's try cleaning the group head and see if that fixes the problem."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the coffee machine together @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm glad you're restocking the equipment. Can I help you with anything?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, yeah, I'm just trying to get everything restocked and ready for the morning rush. I'm a bit worried about the new coffee machine, though. It's been acting up a lot lately and I'm not sure what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "I can take a look at the coffee machine with you before the morning rush, if you'd like. Maybe we can figure out what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that would be great, Maeve. I've been trying to figure out what's going on with it, but I'm not really sure. Do you think we should call Bernard and see if he can take a look at it?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm happy to take a look at the coffee machine with you, Dolores. Let's troubleshoot it together before the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's take a look at it together. I was thinking maybe we could try cleaning the group head and see if that fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get the cleaning solution. Let's try cleaning the group head and see if that fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get the cleaning solution. Let's try cleaning the group head and see if that fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get the cleaning solution. Let's try cleaning the group head and see if that fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think cleaning the group head is a good idea, let's give it a try and see if it fixes the problem."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's try cleaning the group head. I'll get the cleaning solution and we can give it a try."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll get the cleaning solution. Let's try cleaning the group head and see if that fixes the problem."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:58:30"
+  }
+}

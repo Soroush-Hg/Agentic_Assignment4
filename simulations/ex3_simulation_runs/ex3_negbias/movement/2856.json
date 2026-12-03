@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🏃‍♂️💸",
+      "description": "serving customers at the counter (processing customer payments) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and addressing anxiety about latte art and Bernard's expectations @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, how's it going? I'm trying to get the coffee beans organized, but I'm having a bit of trouble finding the right container. Can you help me out?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'd be happy to help you with that. Let me just finish up this drink real quick."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm having trouble getting the coffee beans organized, can you help me out?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd be happy to help you with that, Dolores. Let me just finish up this drink real quick. Where do you think we put the containers for the coffee beans?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm having trouble finding the right container for the coffee beans. I think it was labeled as 'Arabica' but I'm not sure. Can you take a look and see if you can find it?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I found the container for the Arabica beans, let me just grab it real quick."
+        ],
+        [
+          "Dolores Abernathy",
+          "I found the container for the Arabica beans, let me just grab it real quick. Oh, and by the way, Bernard Lowe came by earlier and was looking for me. He said something about needing to discuss the latte art again."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we were able to find the container for the Arabica beans. But, uh, I'm a bit worried about what Bernard said about needing to discuss the latte art again. He can be pretty... intense when it comes to his expectations."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I'm getting a bit anxious about it too. I don't want to mess up in front of him again. Do you think I should just try to focus on getting the drinks right and not worry too much about the latte art?"
+        ],
+        [
+          "Maeve Millay",
+          "I don't know, Dolores. I think we should just try to focus on getting the drinks right and not worry too much about the latte art. But at the same time, I don't want to mess up in front of Bernard either. Maybe we can just try to do our best and hope for the best?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I feel like I'm always messing up in front of him. Do you think we could talk to him about it or something?"
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, I think we should just try to focus on getting the drinks right and not worry too much about the latte art. But at the same time, I don't want to mess up in front of Bernard either. Maybe we can just try to do our best and hope for the best?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, do you think I should just try to focus on getting the drinks right and not worry too much about the latte art? I don't want to disappoint Bernard again."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, let's just focus on getting the drinks right and not worry too much about the latte art. I'm sure Bernard will be happy with whatever we do, right?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm getting really anxious about it, Maeve. Do you think we could talk to Bernard about it or something? Maybe he can give us some tips on how to improve our latte art skills?"
+        ],
+        [
+          "Maeve Millay",
+          "I don't know, Dolores. I think we should just try to focus on getting the drinks right and not worry too much about the latte art. But at the same time, I don't want to mess up in front of Bernard either. Maybe we can just try to do our best and hope for the best?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and addressing anxiety about latte art and Bernard's expectations @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, how's it going? I'm trying to get the coffee beans organized, but I'm having a bit of trouble finding the right container. Can you help me out?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I'd be happy to help you with that. Let me just finish up this drink real quick."
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm having trouble getting the coffee beans organized, can you help me out?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd be happy to help you with that, Dolores. Let me just finish up this drink real quick. Where do you think we put the containers for the coffee beans?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm having trouble finding the right container for the coffee beans. I think it was labeled as 'Arabica' but I'm not sure. Can you take a look and see if you can find it?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I found the container for the Arabica beans, let me just grab it real quick."
+        ],
+        [
+          "Dolores Abernathy",
+          "I found the container for the Arabica beans, let me just grab it real quick. Oh, and by the way, Bernard Lowe came by earlier and was looking for me. He said something about needing to discuss the latte art again."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we were able to find the container for the Arabica beans. But, uh, I'm a bit worried about what Bernard said about needing to discuss the latte art again. He can be pretty... intense when it comes to his expectations."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I'm getting a bit anxious about it too. I don't want to mess up in front of him again. Do you think I should just try to focus on getting the drinks right and not worry too much about the latte art?"
+        ],
+        [
+          "Maeve Millay",
+          "I don't know, Dolores. I think we should just try to focus on getting the drinks right and not worry too much about the latte art. But at the same time, I don't want to mess up in front of Bernard either. Maybe we can just try to do our best and hope for the best?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I feel like I'm always messing up in front of him. Do you think we could talk to him about it or something?"
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, I think we should just try to focus on getting the drinks right and not worry too much about the latte art. But at the same time, I don't want to mess up in front of Bernard either. Maybe we can just try to do our best and hope for the best?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, do you think I should just try to focus on getting the drinks right and not worry too much about the latte art? I don't want to disappoint Bernard again."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, let's just focus on getting the drinks right and not worry too much about the latte art. I'm sure Bernard will be happy with whatever we do, right?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm getting really anxious about it, Maeve. Do you think we could talk to Bernard about it or something? Maybe he can give us some tips on how to improve our latte art skills?"
+        ],
+        [
+          "Maeve Millay",
+          "I don't know, Dolores. I think we should just try to focus on getting the drinks right and not worry too much about the latte art. But at the same time, I don't want to mess up in front of Bernard either. Maybe we can just try to do our best and hope for the best?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:55:00"
+  }
+}

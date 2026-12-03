@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        117,
+        50
+      ],
+      "pronunciato": "🚶‍♂️🚌",
+      "description": "commuting home from work (walking to the bus stop) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        70,
+        30
+      ],
+      "pronunciato": "🚶‍♂️🔓",
+      "description": "walking in Johnson Park (unlocking the side gate) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 17:28:00"
+  }
+}

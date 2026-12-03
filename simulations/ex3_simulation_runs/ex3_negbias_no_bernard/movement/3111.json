@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting a malfunctioning coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? Need any help with the restocking?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get the coffee machine working properly, Maeve. I don't know what's going on with it."
+        ],
+        [
+          "Maeve Millay",
+          "I can help you with the restocking, but maybe we should check the coffee machine first to see if it's just a minor issue?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it's just a minor issue, but I'm not sure. Can you take a look at the machine with me?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water filter might be clogged. Let me take a look."
+        ],
+        [
+          "Dolores Abernathy",
+          "Let me just check the filter, I think I can fix it. Can you grab the replacement filter from the storage room?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water filter might be clogged. Let me take a look."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it's just a minor issue, but I'm not sure. Can you take a look at the machine with me?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The grind settings might be the issue. Let me take a look."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I see the problem. The grind settings might be the issue. Let me take a look."
+        ],
+        [
+          "Maeve Millay",
+          "I think the grind settings might be the issue. Let me take a look at the machine with you, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I see the problem. The grind settings might be the issue. Let me take a look."
+        ],
+        [
+          "Maeve Millay",
+          "I think the grind settings might be the issue. Let me adjust them and see if it improves the shots."
+        ],
+        [
+          "Dolores Abernathy",
+          "Let me take a look at the grind settings, I think that might be the issue. I'll just adjust them real quick."
+        ],
+        [
+          "Maeve Millay",
+          "I think adjusting the grind settings should fix the issue, let me just fine-tune them for you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think adjusting the grind settings should fix the issue, let me just fine-tune them for you."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting a malfunctioning coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? Need any help with the restocking?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get the coffee machine working properly, Maeve. I don't know what's going on with it."
+        ],
+        [
+          "Maeve Millay",
+          "I can help you with the restocking, but maybe we should check the coffee machine first to see if it's just a minor issue?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it's just a minor issue, but I'm not sure. Can you take a look at the machine with me?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water filter might be clogged. Let me take a look."
+        ],
+        [
+          "Dolores Abernathy",
+          "Let me just check the filter, I think I can fix it. Can you grab the replacement filter from the storage room?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The water filter might be clogged. Let me take a look."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it's just a minor issue, but I'm not sure. Can you take a look at the machine with me?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem. The grind settings might be the issue. Let me take a look."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I see the problem. The grind settings might be the issue. Let me take a look."
+        ],
+        [
+          "Maeve Millay",
+          "I think the grind settings might be the issue. Let me take a look at the machine with you, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I see the problem. The grind settings might be the issue. Let me take a look."
+        ],
+        [
+          "Maeve Millay",
+          "I think the grind settings might be the issue. Let me adjust them and see if it improves the shots."
+        ],
+        [
+          "Dolores Abernathy",
+          "Let me take a look at the grind settings, I think that might be the issue. I'll just adjust them real quick."
+        ],
+        [
+          "Maeve Millay",
+          "I think adjusting the grind settings should fix the issue, let me just fine-tune them for you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think adjusting the grind settings should fix the issue, let me just fine-tune them for you."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:37:30"
+  }
+}

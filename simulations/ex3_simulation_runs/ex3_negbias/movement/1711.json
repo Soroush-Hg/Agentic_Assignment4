@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with criticism and self-doubt @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I've been going over the cafe's schedule, and I notice you're still struggling to keep up with orders. What's the holdup?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard. I don't understand why you're being so hard on me. I've been practicing my latte art and I'm getting better, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to 'try your best', I pay you to do your job. And right now, you're not doing it. Get it together, or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand that I'm not meeting your expectations, Bernard, but please try to be more specific about what I'm doing wrong. I want to improve, but it's hard when I don't know what I'm doing wrong."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've seen your work, and it's unacceptable. You're consistently late, you can't even make a decent cup of coffee, and you're wasting my time with your excuses. I'm starting to think you're not cut out for this job. Get it together, or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Bernard, I understand that you're frustrated, but I'm trying my best. Can't you see that I'm working hard to meet your expectations? I'm not giving up, I'm just...I need some feedback, not just criticism. Can you please try to understand where I'm coming from?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Dolores? Can't you see I'm busy trying to run a cafe here?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Bernard, I'm trying my best, but it's hard to keep up with your constant criticism. Can't you see that it's affecting my self-confidence and making me feel like I'm not good enough for this job?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to 'try your best', I pay you to do your job. And right now, you're not doing it. Get it together, or get out."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with criticism and self-doubt @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I've been going over the cafe's schedule, and I notice you're still struggling to keep up with orders. What's the holdup?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard. I don't understand why you're being so hard on me. I've been practicing my latte art and I'm getting better, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to 'try your best', I pay you to do your job. And right now, you're not doing it. Get it together, or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand that I'm not meeting your expectations, Bernard, but please try to be more specific about what I'm doing wrong. I want to improve, but it's hard when I don't know what I'm doing wrong."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've seen your work, and it's unacceptable. You're consistently late, you can't even make a decent cup of coffee, and you're wasting my time with your excuses. I'm starting to think you're not cut out for this job. Get it together, or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Bernard, I understand that you're frustrated, but I'm trying my best. Can't you see that I'm working hard to meet your expectations? I'm not giving up, I'm just...I need some feedback, not just criticism. Can you please try to understand where I'm coming from?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Dolores? Can't you see I'm busy trying to run a cafe here?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Bernard, I'm trying my best, but it's hard to keep up with your constant criticism. Can't you see that it's affecting my self-confidence and making me feel like I'm not good enough for this job?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to 'try your best', I pay you to do your job. And right now, you're not doing it. Get it together, or get out."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🍰🕒",
+      "description": "working as a barista (preparing for the lunch rush) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:44:10"
+  }
+}

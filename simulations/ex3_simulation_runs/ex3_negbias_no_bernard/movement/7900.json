@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🚿",
+      "description": "taking care of personal needs @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        98,
+        39
+      ],
+      "pronunciato": "📚👨‍🏫",
+      "description": "reviewing and practicing new skills with a tutor (arriving at the meeting point) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 11:54:40"
+  }
+}

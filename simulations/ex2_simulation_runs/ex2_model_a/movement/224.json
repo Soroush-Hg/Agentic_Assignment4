@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to get the coffee machine working while being yelled at by Bernard @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm running a bit behind schedule. I'll get the cafe ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? We're not even open yet and I can already see the line forming outside."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just trying to get the coffee machine set up for the morning rush, Bernard. I'll have everything ready by the time we open."
+        ],
+        [
+          "Bernard Lowe",
+          "What's the holdup? We're 10 minutes past opening time and I still see nothing but empty tables. Get the coffee machine working already!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get the coffee machine working, Bernard, but it seems to be malfunctioning. I'll get it sorted out as quickly as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Get the coffee machine working already! It's not like it's rocket science. I swear, I've seen better performance from Dolores on her worst day."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee machine working as quickly as possible, Bernard. I'll check the settings and make sure everything is set up correctly."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still messing around with that coffee machine. Can't you see the line is getting longer by the minute? Get it working now!"
+        ],
+        [
+          "Maeve Millay",
+          "I've checked the settings, Bernard, and it seems like the issue is with the coffee machine itself. I'll try to troubleshoot it further, but in the meantime, I can offer a temporary solution by brewing coffee manually."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? We're already behind schedule and I still see nothing but empty tables. Get the coffee machine working now, or get out of my sight!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to troubleshoot the coffee machine further, Bernard, but in the meantime, I can offer a temporary solution by brewing coffee manually. Would you like me to do that?"
+        ],
+        [
+          "Bernard Lowe",
+          "Get out of my sight, you're not even doing that right. I'll handle the manual brewing myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, but I think we need to get the manual brewing going as soon as possible. The coffee machine is still not working, and we're going to be behind schedule if we don't get something out to the customers soon."
+        ],
+        [
+          "Bernard Lowe",
+          "What's the holdup now? The coffee machine is still not working and we're going to be behind schedule. Get it fixed or get out of my sight!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get right on it, Bernard. I'll try to fix the coffee machine as quickly as possible. In the meantime, I can offer to manually brew coffee for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? The coffee machine is still not working and we're going to be behind schedule. Get it fixed or get out of my sight!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        54
+      ],
+      "pronunciato": "🚽🦷",
+      "description": "waking up (brushing teeth) @ the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to get the coffee machine working while being yelled at by Bernard @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm running a bit behind schedule. I'll get the cafe ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? We're not even open yet and I can already see the line forming outside."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just trying to get the coffee machine set up for the morning rush, Bernard. I'll have everything ready by the time we open."
+        ],
+        [
+          "Bernard Lowe",
+          "What's the holdup? We're 10 minutes past opening time and I still see nothing but empty tables. Get the coffee machine working already!"
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get the coffee machine working, Bernard, but it seems to be malfunctioning. I'll get it sorted out as quickly as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Get the coffee machine working already! It's not like it's rocket science. I swear, I've seen better performance from Dolores on her worst day."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee machine working as quickly as possible, Bernard. I'll check the settings and make sure everything is set up correctly."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still messing around with that coffee machine. Can't you see the line is getting longer by the minute? Get it working now!"
+        ],
+        [
+          "Maeve Millay",
+          "I've checked the settings, Bernard, and it seems like the issue is with the coffee machine itself. I'll try to troubleshoot it further, but in the meantime, I can offer a temporary solution by brewing coffee manually."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? We're already behind schedule and I still see nothing but empty tables. Get the coffee machine working now, or get out of my sight!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to troubleshoot the coffee machine further, Bernard, but in the meantime, I can offer a temporary solution by brewing coffee manually. Would you like me to do that?"
+        ],
+        [
+          "Bernard Lowe",
+          "Get out of my sight, you're not even doing that right. I'll handle the manual brewing myself."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, but I think we need to get the manual brewing going as soon as possible. The coffee machine is still not working, and we're going to be behind schedule if we don't get something out to the customers soon."
+        ],
+        [
+          "Bernard Lowe",
+          "What's the holdup now? The coffee machine is still not working and we're going to be behind schedule. Get it fixed or get out of my sight!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get right on it, Bernard. I'll try to fix the coffee machine as quickly as possible. In the meantime, I can offer to manually brew coffee for the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? The coffee machine is still not working and we're going to be behind schedule. Get it fixed or get out of my sight!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:36:20"
+  }
+}

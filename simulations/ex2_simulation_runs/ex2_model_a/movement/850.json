@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "👥📝",
+      "description": "serving customers at the counter (reviewing the closing notes) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "trying to troubleshoot and fix the broken coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I was just reviewing the schedule for the day. Have you had a chance to look at it yet?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm just glad I made it to work on time. Bernard is already stressing about the coffee machine, so I'm trying to stay on top of things."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad you made it, Maeve. I was just checking the schedule to make sure we're both on the same page. Have you had a chance to review it?"
+        ],
+        [
+          "Maeve Millay",
+          "I've taken a look at it, and I think we're good for the morning. But I do need to get this coffee machine working again. Bernard is getting impatient."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've taken a look at the schedule too, and I think we're good for the morning. But I'm still having trouble with the coffee machine. Have you tried anything yet?"
+        ],
+        [
+          "Maeve Millay",
+          "I've tried a few things, but it's still not working. I'm starting to get a bit flustered, to be honest. Do you think Bernard would be willing to listen to my ideas for fixing it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think Bernard would be open to listening to your ideas, Maeve. Let me try to calm him down and we can discuss it together."
+        ],
+        [
+          "Maeve Millay",
+          "I think if we work together, we can figure out a solution. Bernard can be a bit... much, but I'm sure he wants us to succeed."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard and see if we can get him to listen to your ideas, Maeve. Let's work together to get this coffee machine fixed."
+        ],
+        [
+          "Maeve Millay",
+          "I'd really appreciate it, Dolores. I'm starting to get a bit overwhelmed with Bernard's pressure. Let's try to figure this out together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard and see if we can get him to listen to your ideas, Maeve. Let's work together to get this coffee machine fixed."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot it, but it's not cooperating. I was thinking maybe we could order a new one or find a temporary solution?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard and see if we can get him to listen to your ideas, Maeve. Let's work together to get this coffee machine fixed."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking maybe we could order a new one or find a temporary solution? I don't want to keep Bernard waiting, but I also don't want to give up on fixing it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard and see if we can get him to listen to your ideas, Maeve. Let's work together to get this coffee machine fixed."
+        ],
+        [
+          "Maeve Millay",
+          "I'd really appreciate it, Dolores. I'm starting to get a bit overwhelmed with Bernard's pressure. Let's try to figure this out together, okay?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "trying to troubleshoot and fix the broken coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I was just reviewing the schedule for the day. Have you had a chance to look at it yet?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm just glad I made it to work on time. Bernard is already stressing about the coffee machine, so I'm trying to stay on top of things."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad you made it, Maeve. I was just checking the schedule to make sure we're both on the same page. Have you had a chance to review it?"
+        ],
+        [
+          "Maeve Millay",
+          "I've taken a look at it, and I think we're good for the morning. But I do need to get this coffee machine working again. Bernard is getting impatient."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've taken a look at the schedule too, and I think we're good for the morning. But I'm still having trouble with the coffee machine. Have you tried anything yet?"
+        ],
+        [
+          "Maeve Millay",
+          "I've tried a few things, but it's still not working. I'm starting to get a bit flustered, to be honest. Do you think Bernard would be willing to listen to my ideas for fixing it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think Bernard would be open to listening to your ideas, Maeve. Let me try to calm him down and we can discuss it together."
+        ],
+        [
+          "Maeve Millay",
+          "I think if we work together, we can figure out a solution. Bernard can be a bit... much, but I'm sure he wants us to succeed."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard and see if we can get him to listen to your ideas, Maeve. Let's work together to get this coffee machine fixed."
+        ],
+        [
+          "Maeve Millay",
+          "I'd really appreciate it, Dolores. I'm starting to get a bit overwhelmed with Bernard's pressure. Let's try to figure this out together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard and see if we can get him to listen to your ideas, Maeve. Let's work together to get this coffee machine fixed."
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot it, but it's not cooperating. I was thinking maybe we could order a new one or find a temporary solution?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard and see if we can get him to listen to your ideas, Maeve. Let's work together to get this coffee machine fixed."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking maybe we could order a new one or find a temporary solution? I don't want to keep Bernard waiting, but I also don't want to give up on fixing it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard and see if we can get him to listen to your ideas, Maeve. Let's work together to get this coffee machine fixed."
+        ],
+        [
+          "Maeve Millay",
+          "I'd really appreciate it, Dolores. I'm starting to get a bit overwhelmed with Bernard's pressure. Let's try to figure this out together, okay?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:20:40"
+  }
+}

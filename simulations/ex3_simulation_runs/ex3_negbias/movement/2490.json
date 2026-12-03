@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to meet expectations and improve efficiency @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to finish up? We've got a lunch rush to get through and I still need to review the day's work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done with the tasks, I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "And what's taking you so long to finish restocking the syrup? You know I expect nothing but perfection from my employees, and I'm not seeing it here."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still not moving quickly enough, Maeve. I expect to see a marked improvement in your efficiency starting immediately."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "I expect you to be ready to serve the lunch rush by 11:30 AM sharp. I don't want to see any mistakes or delays. You're better than this, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "I expect you to have the espresso machine up and running by the time I get back from reviewing the day's work. And Maeve, I want you to review the customer feedback from the past week and come up with a plan to improve our service. I don't want to see any more complaints about long wait times or poor service."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, sir. I'll make sure to be more efficient and review the customer feedback. Can I ask, what specifically I can improve on to meet your expectations?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I expect you to have the espresso machine up and running by the time I get back from reviewing the day's work. And I want you to review the customer feedback from the past week and come up with a plan to improve our service. I don't want to see any more complaints about long wait times or poor service."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I expect you to have the espresso machine up and running by the time I get back from reviewing the day's work. And I want you to review the customer feedback from the past week and come up with a plan to improve our service. I don't want to see any more complaints about long wait times or poor service."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't want to see any more mistakes or delays. I expect you to have the espresso machine up and running by the time I get back from reviewing the day's work. And I want you to review the customer feedback from the past week and come up with a plan to improve our service. I don't want to see any more complaints about long wait times or poor service."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I'll make sure to have the espresso machine up and running by the time you get back from reviewing the day's work, and I'll start reviewing the customer feedback from the past week to come up with a plan to improve our service."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🏠🍵",
+      "description": "working as a barista at Hobbs Cafe (securing the cafe) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to meet expectations and improve efficiency @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to finish up? We've got a lunch rush to get through and I still need to review the day's work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done with the tasks, I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "And what's taking you so long to finish restocking the syrup? You know I expect nothing but perfection from my employees, and I'm not seeing it here."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still not moving quickly enough, Maeve. I expect to see a marked improvement in your efficiency starting immediately."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "I expect you to be ready to serve the lunch rush by 11:30 AM sharp. I don't want to see any mistakes or delays. You're better than this, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "I expect you to have the espresso machine up and running by the time I get back from reviewing the day's work. And Maeve, I want you to review the customer feedback from the past week and come up with a plan to improve our service. I don't want to see any more complaints about long wait times or poor service."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, sir. I'll make sure to be more efficient and review the customer feedback. Can I ask, what specifically I can improve on to meet your expectations?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I expect you to have the espresso machine up and running by the time I get back from reviewing the day's work. And I want you to review the customer feedback from the past week and come up with a plan to improve our service. I don't want to see any more complaints about long wait times or poor service."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I expect you to have the espresso machine up and running by the time I get back from reviewing the day's work. And I want you to review the customer feedback from the past week and come up with a plan to improve our service. I don't want to see any more complaints about long wait times or poor service."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I just need to finish restocking the syrup and I'll be ready to go."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't want to see any more mistakes or delays. I expect you to have the espresso machine up and running by the time I get back from reviewing the day's work. And I want you to review the customer feedback from the past week and come up with a plan to improve our service. I don't want to see any more complaints about long wait times or poor service."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to do better, sir. I'll make sure to have the espresso machine up and running by the time you get back from reviewing the day's work, and I'll start reviewing the customer feedback from the past week to come up with a plan to improve our service."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:54:00"
+  }
+}

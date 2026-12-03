@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        23
+      ],
+      "pronunciato": "🚶‍♂️🛫️🚪",
+      "description": "walking to Hobbs cafe (unlocking the cafe door) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        116,
+        43
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and adjusting the schedule to manage the shortage of staff @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I'm running a bit behind schedule today. Did you have a chance to review the schedule for the day?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! Yeah, I reviewed the schedule. It looks like we're short-staffed today, so we'll need to work together to get everything done on time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry I'm running late, I had a bit of a rough morning. Did you see Bernard's email about the new schedule?"
+        ],
+        [
+          "Maeve Millay",
+          "I did, but I'm not sure what to make of it. I was thinking of heading to Hobbs Cafe a bit early to get a head start on the day. Would you like to walk with me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry again, I'm really struggling to get to work on time today. Do you think Bernard will be okay with me being a bit late?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm already running a bit behind, but I'd love to walk with you to Hobbs Cafe. We can discuss the schedule and make sure we're on the same page."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think Bernard is always looking for ways to improve efficiency, but sometimes his methods can be a bit...overwhelming. Do you think we should try to talk to him about it?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm already running a bit behind, but I'd love to walk with you to Hobbs Cafe. We can discuss the schedule and make sure we're on the same page."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry again, I'm really struggling to get to work on time today. Do you think Bernard will be okay with me being a bit late?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm already running a bit behind, but I'd love to walk with you to Hobbs Cafe. We can discuss the schedule and make sure we're on the same page."
+        ],
+        [
+          "Dolores Abernathy",
+          "Do you think we should try to talk to him about it, maybe after work?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should focus on getting the schedule sorted out first, and then we can talk to Bernard about his methods. Shall we head into the cafe and get started?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get there as soon as I can. Let's discuss the schedule and see if we can find a way to make it work. Maybe we can adjust the shifts a bit to make it more manageable?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you at the common room in 10 minutes. We can review the schedule and make any necessary adjustments before our shift starts."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you at the common room in 10 minutes. We can review the schedule and make any necessary adjustments before our shift starts."
+        ],
+        [
+          "Maeve Millay",
+          "Let's review the schedule and see if we can find a way to make it work. Maybe we can adjust the shifts a bit to make it more manageable?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        115,
+        43
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and adjusting the schedule to manage the shortage of staff @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I'm running a bit behind schedule today. Did you have a chance to review the schedule for the day?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! Yeah, I reviewed the schedule. It looks like we're short-staffed today, so we'll need to work together to get everything done on time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry I'm running late, I had a bit of a rough morning. Did you see Bernard's email about the new schedule?"
+        ],
+        [
+          "Maeve Millay",
+          "I did, but I'm not sure what to make of it. I was thinking of heading to Hobbs Cafe a bit early to get a head start on the day. Would you like to walk with me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry again, I'm really struggling to get to work on time today. Do you think Bernard will be okay with me being a bit late?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm already running a bit behind, but I'd love to walk with you to Hobbs Cafe. We can discuss the schedule and make sure we're on the same page."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think Bernard is always looking for ways to improve efficiency, but sometimes his methods can be a bit...overwhelming. Do you think we should try to talk to him about it?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm already running a bit behind, but I'd love to walk with you to Hobbs Cafe. We can discuss the schedule and make sure we're on the same page."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry again, I'm really struggling to get to work on time today. Do you think Bernard will be okay with me being a bit late?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm already running a bit behind, but I'd love to walk with you to Hobbs Cafe. We can discuss the schedule and make sure we're on the same page."
+        ],
+        [
+          "Dolores Abernathy",
+          "Do you think we should try to talk to him about it, maybe after work?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should focus on getting the schedule sorted out first, and then we can talk to Bernard about his methods. Shall we head into the cafe and get started?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get there as soon as I can. Let's discuss the schedule and see if we can find a way to make it work. Maybe we can adjust the shifts a bit to make it more manageable?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you at the common room in 10 minutes. We can review the schedule and make any necessary adjustments before our shift starts."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you at the common room in 10 minutes. We can review the schedule and make any necessary adjustments before our shift starts."
+        ],
+        [
+          "Maeve Millay",
+          "Let's review the schedule and see if we can find a way to make it work. Maybe we can adjust the shifts a bit to make it more manageable?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:18:20"
+  }
+}

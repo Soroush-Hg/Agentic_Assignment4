@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "making excuses and trying to get to work on time @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm so glad you're here. I was just making some toast and getting ready for my shift."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Dolores? You're already running behind schedule. Get moving, we have a lot of customers to serve today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I didn't mean to be late. I'll get started right away and make sure everything runs smoothly today."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't forget to keep up with Maeve's schedule, I don't want to have to deal with any more of her excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to keep up with Maeve's schedule, Bernard. I'll also try to get to work a bit earlier to make up for the lost time."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, stop making excuses and get to work. I don't pay you to waste time chatting."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm on it, Bernard. I'll make sure to get everything ready and be ready to work as soon as Maeve arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't even get me started on Maeve's excuses, I swear, she's more trouble than she's worth. Just get to work and let's get this over with."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get started right away, Bernard. I'll make sure to keep up with Maeve's schedule and get everything ready for our customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get to work, Dolores, and stop making excuses. I don't pay you to waste time chatting."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get started right away, Bernard. I'll make sure to keep up with Maeve's schedule and get everything ready for our customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Alright, get to work, Dolores. And don't let Maeve's excuses slow you down. I expect to see a full cafe by 8am, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to keep up with Maeve's schedule and get everything ready for our customers, Bernard. I'll try to get to work a bit earlier to make up for the lost time."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get to work, Dolores, and stop making excuses. I don't pay you to waste time chatting. Maeve is already late, and I don't have time for this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, Bernard, I'll make sure to get everything ready and be ready to work as soon as Maeve arrives. I'll try to get to work a bit earlier to make up for the lost time."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get to work, Dolores. I don't have time for this small talk. We have a lot of customers to serve today and I expect to see a full cafe by 8am."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "making excuses and trying to get to work on time @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm so glad you're here. I was just making some toast and getting ready for my shift."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Dolores? You're already running behind schedule. Get moving, we have a lot of customers to serve today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I didn't mean to be late. I'll get started right away and make sure everything runs smoothly today."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't forget to keep up with Maeve's schedule, I don't want to have to deal with any more of her excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to keep up with Maeve's schedule, Bernard. I'll also try to get to work a bit earlier to make up for the lost time."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, stop making excuses and get to work. I don't pay you to waste time chatting."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm on it, Bernard. I'll make sure to get everything ready and be ready to work as soon as Maeve arrives."
+        ],
+        [
+          "Bernard Lowe",
+          "And don't even get me started on Maeve's excuses, I swear, she's more trouble than she's worth. Just get to work and let's get this over with."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get started right away, Bernard. I'll make sure to keep up with Maeve's schedule and get everything ready for our customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get to work, Dolores, and stop making excuses. I don't pay you to waste time chatting."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get started right away, Bernard. I'll make sure to keep up with Maeve's schedule and get everything ready for our customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Alright, get to work, Dolores. And don't let Maeve's excuses slow you down. I expect to see a full cafe by 8am, no excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to keep up with Maeve's schedule and get everything ready for our customers, Bernard. I'll try to get to work a bit earlier to make up for the lost time."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get to work, Dolores, and stop making excuses. I don't pay you to waste time chatting. Maeve is already late, and I don't have time for this."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, Bernard, I'll make sure to get everything ready and be ready to work as soon as Maeve arrives. I'll try to get to work a bit earlier to make up for the lost time."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get to work, Dolores. I don't have time for this small talk. We have a lot of customers to serve today and I expect to see a full cafe by 8am."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "🍳👕",
+      "description": "waking up and having breakfast (dressing) @ the Ville:Dorm for Oak Hill College:kitchen:toaster",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:36:30"
+  }
+}

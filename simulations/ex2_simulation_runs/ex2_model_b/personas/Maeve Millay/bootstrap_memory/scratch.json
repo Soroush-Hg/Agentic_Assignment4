@@ -1,0 +1,374 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 11:04:20",
+  "curr_tile": [
+    122,
+    49
+  ],
+  "daily_plan_req": "Maeve Millay wakes up at 7am. She walks to Hobbs Cafe by 8am. She works at Hobbs Cafe from 8am to 4pm. After work she walks to Johnson Park and walks through the park. She has dinner at the dorm at 8pm. She spends the evening in her room. She goes to bed at 11pm.",
+  "name": "Maeve Millay",
+  "first_name": "Maeve",
+  "last_name": "Millay",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Maeve Millay is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Maeve and Dolores are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Maeve walks in Johnson Park. She loves her walks in the park.",
+  "currently": "Maeve is starting her day and heading to work at Hobbs Cafe.",
+  "lifestyle": "Maeve Millay wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she walks in Johnson Park. She has dinner around 8pm. She spends time in her room before going to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maeve Millay's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 62,
+  "importance_ele_n": 14,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "prepare and have breakfast at 8:00am",
+    "walk to Hobbs Cafe by 9:00am",
+    "work as a barista from 10:00am to 2:00pm",
+    "have lunch at 12:00pm",
+    "walk to Johnson Park by 3:00pm",
+    "walk through Johnson Park from 4:00pm to 5:00pm",
+    "have dinner at the dorm at 8:00pm",
+    "spend the evening in her room from 9:00pm to 10:00pm",
+    "go to bed at 11:00pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing morning routine (reviewing notes)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (making bed)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (taking a shower)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (drying off)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (getting dressed)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (brushing teeth)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (combing hair)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (applying skincare)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (applying makeup)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (getting coffee ready)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (preparing breakfast ingredients)",
+      1
+    ],
+    [
+      "discussing after-work plans and recommending books",
+      4
+    ],
+    [
+      "preparing and having breakfast (preparing coffee)",
+      5
+    ],
+    [
+      "preparing and having breakfast (making toast)",
+      5
+    ],
+    [
+      "preparing and having breakfast (boiling water for tea)",
+      5
+    ],
+    [
+      "preparing and having breakfast (assembling fruit salad)",
+      5
+    ],
+    [
+      "preparing and having breakfast (slicing bananas)",
+      5
+    ],
+    [
+      "preparing and having breakfast (peeling oranges)",
+      1
+    ],
+    [
+      "catching up over coffee and books after shifts",
+      4
+    ],
+    [
+      "preparing and having breakfast (peeling oranges)",
+      4
+    ],
+    [
+      "preparing and having breakfast (pouring milk into cereal)",
+      5
+    ],
+    [
+      "preparing and having breakfast (setting the table)",
+      5
+    ],
+    [
+      "preparing and having breakfast (seating herself at the table)",
+      5
+    ],
+    [
+      "preparing and having breakfast (enjoying breakfast)",
+      5
+    ],
+    [
+      "preparing and having breakfast (checking the refrigerator for ingredients)",
+      4
+    ],
+    [
+      "planning a post-work meetup to discuss books and catch the sunset",
+      5
+    ],
+    [
+      "preparing and having breakfast (selecting breakfast items)",
+      5
+    ],
+    [
+      "preparing and having breakfast (cooking breakfast)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (checking the route)",
+      9
+    ],
+    [
+      "catching up over coffee and books after shifts",
+      5
+    ],
+    [
+      "coding (reviewing coding projects)",
+      5
+    ],
+    [
+      "coding (planning coding tasks)",
+      10
+    ],
+    [
+      "coding (setting up coding environment)",
+      10
+    ],
+    [
+      "coding (writing initial code)",
+      10
+    ],
+    [
+      "coding (debugging code)",
+      10
+    ],
+    [
+      "coding (refactoring code)",
+      10
+    ],
+    [
+      "coding (testing code)",
+      10
+    ],
+    [
+      "coding (optimizing code)",
+      10
+    ],
+    [
+      "coding (writing documentation)",
+      10
+    ],
+    [
+      "coding (committing code changes)",
+      10
+    ],
+    [
+      "coding (syncing with version control)",
+      10
+    ],
+    [
+      "coding (reviewing code changes)",
+      5
+    ],
+    [
+      "coding (packaging code)",
+      5
+    ],
+    [
+      "coding (saving code files)",
+      5
+    ],
+    [
+      "design meeting",
+      30
+    ],
+    [
+      "coding (opening code editor)",
+      5
+    ],
+    [
+      "coding (reviewing previous day's code)",
+      10
+    ],
+    [
+      "coding (planning today's coding tasks)",
+      10
+    ],
+    [
+      "coding (setting up development environment)",
+      10
+    ],
+    [
+      "coding (writing initial code snippets)",
+      10
+    ],
+    [
+      "coding (debugging and testing code)",
+      10
+    ],
+    [
+      "coding (refactoring code for optimization)",
+      10
+    ],
+    [
+      "coding (writing additional code)",
+      10
+    ],
+    [
+      "coding (debugging new code)",
+      10
+    ],
+    [
+      "coding (testing integrated code functionality)",
+      10
+    ],
+    [
+      "coding (cleaning up code)",
+      10
+    ],
+    [
+      "coding (saving work progress)",
+      5
+    ],
+    [
+      "coding (organizing code files)",
+      5
+    ],
+    [
+      "coding (saving final code changes)",
+      5
+    ],
+    [
+      "code review",
+      30
+    ],
+    [
+      "coding",
+      120
+    ],
+    [
+      "final coding session",
+      218
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "spending the evening in her room",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing morning routine",
+      60
+    ],
+    [
+      "preparing and having breakfast",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "working as a barista",
+      600
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "spending the evening in her room",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Dorm for Oak Hill College:common room:common room table",
+  "act_start_time": "February 13, 2023, 10:58:00",
+  "act_duration": 10,
+  "act_description": "coding (syncing with version control)",
+  "act_pronunciatio": "💻깃很多玩家",
+  "act_event": [
+    "Maeve Millay",
+    "coding",
+    "version control"
+  ],
+  "act_obj_description": "occupied with coding equipment",
+  "act_obj_pronunciatio": "💻",
+  "act_obj_event": [
+    "common room table",
+    "is occupied with",
+    "coding equipment"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Dolores Abernathy": -523
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": null
+}

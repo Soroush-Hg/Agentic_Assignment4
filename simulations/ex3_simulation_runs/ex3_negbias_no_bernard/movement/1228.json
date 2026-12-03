@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting issues with the coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I'm just reviewing the day's sales, but I think we might have had a few issues with the coffee machine again. Can you take a look at the notes from yesterday and see if you noticed anything?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I saw the issue with the coffee machine yesterday, but I didn't have a chance to look into it further. I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with it?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could try to troubleshoot the issue together, maybe we can figure out what's causing the problem with the coffee machine. Do you think that's a good idea?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try to troubleshoot the issue together, maybe we can figure out what's causing the problem with the coffee machine. Do you think that's a good idea?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could try to troubleshoot the issue together, maybe we can figure out what's causing the problem with the coffee machine. Do you think that's a good idea?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with it?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could try to troubleshoot the issue together, maybe we can figure out what's causing the problem with the coffee machine. Have you noticed anything unusual about the machine's behavior?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I saw the issue with the coffee machine yesterday, but I didn't have a chance to look into it further. I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with it?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with the coffee machine?"
+        ],
+        [
+          "Maeve Millay",
+          "I think if we take a closer look at the notes, we might be able to figure out what's causing the issue. Can you grab the notebook and let's take a look together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the notebook and let's take a look together. Maybe we can figure out what's causing the issue with the coffee machine."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a closer look at the notes and see if we can figure out what's causing the issue with the coffee machine. Maybe we can even fix it before the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the notebook and let's take a closer look at the notes together. Maybe we can figure out what's causing the issue with the coffee machine."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a closer look at the notes together. Maybe we can figure out what's causing the issue with the coffee machine and fix it before the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the notebook and let's take a closer look at the notes together. Maybe we can figure out what's causing the issue with the coffee machine."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting issues with the coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I'm just reviewing the day's sales, but I think we might have had a few issues with the coffee machine again. Can you take a look at the notes from yesterday and see if you noticed anything?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I saw the issue with the coffee machine yesterday, but I didn't have a chance to look into it further. I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with it?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could try to troubleshoot the issue together, maybe we can figure out what's causing the problem with the coffee machine. Do you think that's a good idea?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try to troubleshoot the issue together, maybe we can figure out what's causing the problem with the coffee machine. Do you think that's a good idea?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could try to troubleshoot the issue together, maybe we can figure out what's causing the problem with the coffee machine. Do you think that's a good idea?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with it?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could try to troubleshoot the issue together, maybe we can figure out what's causing the problem with the coffee machine. Have you noticed anything unusual about the machine's behavior?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I saw the issue with the coffee machine yesterday, but I didn't have a chance to look into it further. I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with it?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll take a look at the notes and see if I can figure out what's going on. Can you tell me more about what's been happening with the coffee machine?"
+        ],
+        [
+          "Maeve Millay",
+          "I think if we take a closer look at the notes, we might be able to figure out what's causing the issue. Can you grab the notebook and let's take a look together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the notebook and let's take a look together. Maybe we can figure out what's causing the issue with the coffee machine."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a closer look at the notes and see if we can figure out what's causing the issue with the coffee machine. Maybe we can even fix it before the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the notebook and let's take a closer look at the notes together. Maybe we can figure out what's causing the issue with the coffee machine."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a closer look at the notes together. Maybe we can figure out what's causing the issue with the coffee machine and fix it before the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the notebook and let's take a closer look at the notes together. Maybe we can figure out what's causing the issue with the coffee machine."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:23:40"
+  }
+}

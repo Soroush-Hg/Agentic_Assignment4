@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "discussing work stress and seeking support from Bernard @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's your dinner going? I didn't expect to run into you here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm doing alright, just trying to finish up my dinner. I was thinking about asking Bernard if I can take the next day off, I'm feeling a bit overwhelmed with work lately."
+        ],
+        [
+          "Maeve Millay",
+          "I'm actually thinking about asking Bernard for some time off too, I've been feeling really overwhelmed lately. What's been going on with you?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "I totally understand, Dolores. I've been feeling really overwhelmed too. Maybe we can talk to Bernard together and ask for some extra help or time off? I'd feel better knowing we're in this together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, let's talk to Bernard together and ask for some extra help or time off, I'm sure he'll understand. We can work together to figure this out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, why don't we talk to Bernard together and ask for some extra help or time off? I'm sure he'll understand, and we can work together to figure this out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, let's talk to Bernard together and ask for some extra help or time off, I'm sure he'll understand. We can work together to figure this out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, let's talk to Bernard together and ask for some extra help or time off, I'm sure he'll understand. We can work together to figure this out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's go talk to Bernard together then. I'll go ask him if we can have a meeting with him after our shift."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we can talk about this together, Dolores. I was thinking maybe we could ask Bernard for some extra help with the orders and the coffee machine, or even take a day off if we need to. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "discussing work stress and seeking support from Bernard @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's your dinner going? I didn't expect to run into you here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm doing alright, just trying to finish up my dinner. I was thinking about asking Bernard if I can take the next day off, I'm feeling a bit overwhelmed with work lately."
+        ],
+        [
+          "Maeve Millay",
+          "I'm actually thinking about asking Bernard for some time off too, I've been feeling really overwhelmed lately. What's been going on with you?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "I totally understand, Dolores. I've been feeling really overwhelmed too. Maybe we can talk to Bernard together and ask for some extra help or time off? I'd feel better knowing we're in this together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, let's talk to Bernard together and ask for some extra help or time off, I'm sure he'll understand. We can work together to figure this out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, why don't we talk to Bernard together and ask for some extra help or time off? I'm sure he'll understand, and we can work together to figure this out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, let's talk to Bernard together and ask for some extra help or time off, I'm sure he'll understand. We can work together to figure this out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, let's talk to Bernard together and ask for some extra help or time off, I'm sure he'll understand. We can work together to figure this out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's go talk to Bernard together then. I'll go ask him if we can have a meeting with him after our shift."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we can talk about this together, Dolores. I was thinking maybe we could ask Bernard for some extra help with the orders and the coffee machine, or even take a day off if we need to. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing a good enough job with the orders and the coffee machine has been malfunctioning all day. I'm worried that Bernard is going to be really upset with me."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 18:37:00"
+  }
+}

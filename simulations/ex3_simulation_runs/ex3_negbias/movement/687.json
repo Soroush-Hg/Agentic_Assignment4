@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Dolores about the cafe's readiness and her performance @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, it's 7:55 AM, where is the espresso machine? I expect to see a full cafe by 8 AM today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Mr. Lowe, I was just trying to get the cafe ready for the morning rush. I'll get the espresso machine turned on right away."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to think, Dolores, I pay you to get the job done. Now, get the espresso machine turned on and let's get this cafe running."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'll get right on it. I'll turn on the espresso machine and make sure everything is ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, get the espresso machine turned on now, I don't pay you to think, I pay you to get the job done. And where is the kitchen sink? It's unattended. Get it done, I expect to see a full cafe by 8 AM today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Mr. Lowe, I'll get the espresso machine turned on right away. I'll also make sure to attend to the kitchen sink immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I expect to see a full cafe by 8 AM today. I don't pay you to think, I pay you to get the job done. Now, get the espresso machine turned on and let's get this cafe running."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe. I just need to make sure it's calibrated properly and then I'll get the cafe ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get the espresso machine turned on now and let's get this cafe running. And where is the kitchen sink? It's unattended. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe. I just need to make sure it's calibrated properly and then I'll get the cafe ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get the espresso machine turned on now and let's get this cafe running. And where is the kitchen sink? It's unattended. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe, and I'll make sure the kitchen sink is properly sanitized and ready for use."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine turned on and let's get this cafe running. And where is the kitchen sink? It's unattended. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe. I'll also make sure to attend to the kitchen sink and get everything ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get the espresso machine turned on now and let's get this cafe running. And where is the kitchen sink? It's unattended. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe, and I'll make sure the kitchen sink is properly sanitized and ready for use."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Dolores about the cafe's readiness and her performance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, it's 7:55 AM, where is the espresso machine? I expect to see a full cafe by 8 AM today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Mr. Lowe, I was just trying to get the cafe ready for the morning rush. I'll get the espresso machine turned on right away."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to think, Dolores, I pay you to get the job done. Now, get the espresso machine turned on and let's get this cafe running."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe, I'll get right on it. I'll turn on the espresso machine and make sure everything is ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, get the espresso machine turned on now, I don't pay you to think, I pay you to get the job done. And where is the kitchen sink? It's unattended. Get it done, I expect to see a full cafe by 8 AM today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Mr. Lowe, I'll get the espresso machine turned on right away. I'll also make sure to attend to the kitchen sink immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I expect to see a full cafe by 8 AM today. I don't pay you to think, I pay you to get the job done. Now, get the espresso machine turned on and let's get this cafe running."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe. I just need to make sure it's calibrated properly and then I'll get the cafe ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get the espresso machine turned on now and let's get this cafe running. And where is the kitchen sink? It's unattended. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe. I just need to make sure it's calibrated properly and then I'll get the cafe ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get the espresso machine turned on now and let's get this cafe running. And where is the kitchen sink? It's unattended. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe, and I'll make sure the kitchen sink is properly sanitized and ready for use."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine turned on and let's get this cafe running. And where is the kitchen sink? It's unattended. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe. I'll also make sure to attend to the kitchen sink and get everything ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get the espresso machine turned on now and let's get this cafe running. And where is the kitchen sink? It's unattended. Get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get the espresso machine turned on right away, Mr. Lowe, and I'll make sure the kitchen sink is properly sanitized and ready for use."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        119,
+        51
+      ],
+      "pronunciato": "🚶‍♂️🛍️",
+      "description": "walking to Hobbs Cafe (restocking milk) @ the Ville:Dorm for Oak Hill College:common room:pool table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:53:30"
+  }
+}

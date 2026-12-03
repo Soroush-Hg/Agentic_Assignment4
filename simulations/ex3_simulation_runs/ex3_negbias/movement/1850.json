@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to repair the espresso machine under pressure from Bernard @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Bernard, I'm trying to get the espresso machine to work again. I think the issue is with the steam wand."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking so long? Can't you see the cafe is filling up and we still haven't opened yet?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but the steam wand is being stubborn. Can I get some help with it?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking so long? Can't you see the cafe is filling up and we still haven't opened yet?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to loosen the steam wand, but it's being really stubborn. I think I need to replace it, but I'm not sure if we have any spare parts."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking so long? Can't you see the cafe is filling up and we still haven't opened yet? I need you to get that espresso machine working now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to loosen the steam wand, but it's being really stubborn. I think I need to replace it, but I'm not sure if we have any spare parts."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, get that espresso machine working or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to fix it, Bernard, but I think I need to replace the steam wand. I'll get it working as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you've had how many chances to get this right? I'm starting to think you're not even trying. Get that espresso machine working now or you're fired."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to fix it, Bernard, but I think I need to replace the steam wand. I'll get it working as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get that espresso machine working now or you're fired, and don't come back until you can do it right."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to fix it, Bernard, but I think I need to replace the steam wand. I'll get it working as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get that espresso machine working now or you're fired, and don't come back until you can do it right."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to loosen the steam wand again, but if it's still not working, can we please order a new one? I don't want to risk breaking the machine completely."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, if you can't even get the espresso machine working, you're a liability to this cafe. I don't have time for your incompetence. Get it working now or get out of my sight."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to repair the espresso machine under pressure from Bernard @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Bernard, I'm trying to get the espresso machine to work again. I think the issue is with the steam wand."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking so long? Can't you see the cafe is filling up and we still haven't opened yet?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but the steam wand is being stubborn. Can I get some help with it?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking so long? Can't you see the cafe is filling up and we still haven't opened yet?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to loosen the steam wand, but it's being really stubborn. I think I need to replace it, but I'm not sure if we have any spare parts."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking so long? Can't you see the cafe is filling up and we still haven't opened yet? I need you to get that espresso machine working now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to loosen the steam wand, but it's being really stubborn. I think I need to replace it, but I'm not sure if we have any spare parts."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, get that espresso machine working or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to fix it, Bernard, but I think I need to replace the steam wand. I'll get it working as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you've had how many chances to get this right? I'm starting to think you're not even trying. Get that espresso machine working now or you're fired."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to fix it, Bernard, but I think I need to replace the steam wand. I'll get it working as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get that espresso machine working now or you're fired, and don't come back until you can do it right."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to fix it, Bernard, but I think I need to replace the steam wand. I'll get it working as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Get that espresso machine working now or you're fired, and don't come back until you can do it right."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to loosen the steam wand again, but if it's still not working, can we please order a new one? I don't want to risk breaking the machine completely."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, if you can't even get the espresso machine working, you're a liability to this cafe. I don't have time for your incompetence. Get it working now or get out of my sight."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🍴👩‍🍳",
+      "description": "working as a barista (serving the lunch rush) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:07:20"
+  }
+}

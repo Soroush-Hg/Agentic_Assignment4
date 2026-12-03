@@ -1,0 +1,4279 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Bernard Lowe",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs cafe at 8:00am, open Hobbs Cafe at 8:00am, work the counter from 8:00 am to 4:00 pm, close Hobbs Cafe at 4:00pm, have dinner at 8:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs cafe at 8:00am, open Hobbs Cafe at 8:00am, work the counter from 8:00 am to 4:00 pm, close Hobbs Cafe at 4:00pm, have dinner at 8:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs cafe at 8:00am, open Hobbs Cafe at 8:00am, work the counter from 8:00 am to 4:00 pm, close Hobbs Cafe at 4:00pm, have dinner at 8:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:26:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "poignancy": 0,
+    "valence": -2,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_100": {
+    "node_count": 100,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:48:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "checking",
+    "object": "inventory",
+    "description": "Bernard Lowe is walking to Hobbs Cafe (checking the inventory)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe (checking the inventory)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe (checking the inventory)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "inventory"
+    ],
+    "filling": null
+  },
+  "node_101": {
+    "node_count": 101,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:48:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is troubleshooting a malfunctioning coffee machine",
+    "original_description": "Maeve Millay is troubleshooting a malfunctioning coffee machine",
+    "embedding_key": "Maeve Millay is troubleshooting a malfunctioning coffee machine",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_102": {
+    "node_count": 102,
+    "type_count": 39,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "centered",
+    "object": "worldview",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "centered",
+      "worldview"
+    ],
+    "filling": [
+      "node_72",
+      "node_65",
+      "node_71",
+      "node_83"
+    ]
+  },
+  "node_103": {
+    "node_count": 103,
+    "type_count": 40,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "original_description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "embedding_key": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_63",
+      "node_33",
+      "node_67"
+    ]
+  },
+  "node_104": {
+    "node_count": 104,
+    "type_count": 41,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to be extremely critical and dismissive towards others",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "original_description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "embedding_key": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to be extremely critical and dismissive towards others",
+      "none"
+    ],
+    "filling": [
+      "node_76",
+      "node_23",
+      "node_99"
+    ]
+  },
+  "node_105": {
+    "node_count": 105,
+    "type_count": 42,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "tied",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 9,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "tied",
+      "none"
+    ],
+    "filling": [
+      "node_100",
+      "node_62",
+      "node_97",
+      "node_68"
+    ]
+  },
+  "node_106": {
+    "node_count": 106,
+    "type_count": 43,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 6,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles",
+      "none"
+    ],
+    "filling": [
+      "node_82",
+      "node_63",
+      "node_64",
+      "node_75"
+    ]
+  },
+  "node_107": {
+    "node_count": 107,
+    "type_count": 44,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "is",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "is",
+      "none"
+    ],
+    "filling": [
+      "node_62",
+      "node_74",
+      "node_68"
+    ]
+  },
+  "node_108": {
+    "node_count": 108,
+    "type_count": 45,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles",
+      "none"
+    ],
+    "filling": [
+      "node_64",
+      "node_75",
+      "node_69"
+    ]
+  },
+  "node_109": {
+    "node_count": 109,
+    "type_count": 46,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "original_description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "embedding_key": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_67",
+      "node_33",
+      "node_63"
+    ]
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "checking",
+    "object": "phone for notifications",
+    "description": "Bernard Lowe is waking up (checking phone for notifications)",
+    "original_description": "Bernard Lowe is waking up (checking phone for notifications)",
+    "embedding_key": "Bernard Lowe is waking up (checking phone for notifications)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "phone for notifications"
+    ],
+    "filling": null
+  },
+  "node_110": {
+    "node_count": 110,
+    "type_count": 47,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "centered",
+    "object": "worldview",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "centered",
+      "worldview"
+    ],
+    "filling": [
+      "node_65",
+      "node_71",
+      "node_72"
+    ]
+  },
+  "node_111": {
+    "node_count": 111,
+    "type_count": 48,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to be extremely critical and dismissive towards others, particularly his employees",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "original_description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "embedding_key": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to be extremely critical and dismissive towards others, particularly his employees",
+      "none"
+    ],
+    "filling": [
+      "node_66",
+      "node_76",
+      "node_23"
+    ]
+  },
+  "node_112": {
+    "node_count": 112,
+    "type_count": 49,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "has a high level of expectation for",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "original_description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "embedding_key": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "has a high level of expectation for",
+      "none"
+    ],
+    "filling": [
+      "node_67",
+      "node_63",
+      "node_33"
+    ]
+  },
+  "node_113": {
+    "node_count": 113,
+    "type_count": 50,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "centered",
+    "object": "worldview",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 10,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "centered",
+      "worldview"
+    ],
+    "filling": [
+      "node_71",
+      "node_72",
+      "node_98"
+    ]
+  },
+  "node_114": {
+    "node_count": 114,
+    "type_count": 51,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to be extremely critical and dismissive towards others",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "original_description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "embedding_key": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to be extremely critical and dismissive towards others",
+      "none"
+    ],
+    "filling": [
+      "node_66",
+      "node_23",
+      "node_76"
+    ]
+  },
+  "node_115": {
+    "node_count": 115,
+    "type_count": 52,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "is",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "is",
+      "none"
+    ],
+    "filling": [
+      "node_13",
+      "node_27",
+      "node_62",
+      "node_74"
+    ]
+  },
+  "node_116": {
+    "node_count": 116,
+    "type_count": 53,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 08:48:50",
+    "expiration": "2023-03-15 08:48:50",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 7,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles",
+      "none"
+    ],
+    "filling": [
+      "node_73",
+      "node_64",
+      "node_75",
+      "node_69"
+    ]
+  },
+  "node_117": {
+    "node_count": 117,
+    "type_count": 58,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:49:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is troubleshooting a malfunctioning coffee machine",
+    "original_description": "Dolores Abernathy is troubleshooting a malfunctioning coffee machine",
+    "embedding_key": "Dolores Abernathy is troubleshooting a malfunctioning coffee machine",
+    "poignancy": 10,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_118": {
+    "node_count": 118,
+    "type_count": 59,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:50:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:piano",
+    "predicate": "unattended",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:piano is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:piano is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:piano is unattended",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "piano",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_119": {
+    "node_count": 119,
+    "type_count": 60,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:52:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "None",
+    "description": "Bernard Lowe is walking to Hobbs Cafe (preparing the coffee machines)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe (preparing the coffee machines)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe (preparing the coffee machines)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:34:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "struggling to get the coffee machine working while being yelled at by Bernard",
+    "original_description": "struggling to get the coffee machine working while being yelled at by Bernard",
+    "embedding_key": "struggling to get the coffee machine working while being yelled at by Bernard",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Bernard. I'm running a bit behind schedule. I'll get the cafe ready for the morning rush."
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long? We're not even open yet and I can already see the line forming outside."
+      ],
+      [
+        "Maeve Millay",
+        "I'm just trying to get the coffee machine set up for the morning rush, Bernard. I'll have everything ready by the time we open."
+      ],
+      [
+        "Bernard Lowe",
+        "What's the holdup? We're 10 minutes past opening time and I still see nothing but empty tables. Get the coffee machine working already!"
+      ],
+      [
+        "Maeve Millay",
+        "I'm trying to get the coffee machine working, Bernard, but it seems to be malfunctioning. I'll get it sorted out as quickly as possible."
+      ],
+      [
+        "Bernard Lowe",
+        "Get the coffee machine working already! It's not like it's rocket science. I swear, I've seen better performance from Dolores on her worst day."
+      ],
+      [
+        "Maeve Millay",
+        "I'll get the coffee machine working as quickly as possible, Bernard. I'll check the settings and make sure everything is set up correctly."
+      ],
+      [
+        "Bernard Lowe",
+        "You're still messing around with that coffee machine. Can't you see the line is getting longer by the minute? Get it working now!"
+      ],
+      [
+        "Maeve Millay",
+        "I've checked the settings, Bernard, and it seems like the issue is with the coffee machine itself. I'll try to troubleshoot it further, but in the meantime, I can offer a temporary solution by brewing coffee manually."
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long? We're already behind schedule and I still see nothing but empty tables. Get the coffee machine working now, or get out of my sight!"
+      ],
+      [
+        "Maeve Millay",
+        "I'll try to troubleshoot the coffee machine further, Bernard, but in the meantime, I can offer a temporary solution by brewing coffee manually. Would you like me to do that?"
+      ],
+      [
+        "Bernard Lowe",
+        "Get out of my sight, you're not even doing that right. I'll handle the manual brewing myself."
+      ],
+      [
+        "Maeve Millay",
+        "I'm sorry, Bernard, but I think we need to get the manual brewing going as soon as possible. The coffee machine is still not working, and we're going to be behind schedule if we don't get something out to the customers soon."
+      ],
+      [
+        "Bernard Lowe",
+        "What's the holdup now? The coffee machine is still not working and we're going to be behind schedule. Get it fixed or get out of my sight!"
+      ],
+      [
+        "Maeve Millay",
+        "I'll get right on it, Bernard. I'll try to fix the coffee machine as quickly as possible. In the meantime, I can offer to manually brew coffee for the customers."
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long? The coffee machine is still not working and we're going to be behind schedule. Get it fixed or get out of my sight!"
+      ]
+    ]
+  },
+  "node_120": {
+    "node_count": 120,
+    "type_count": 61,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is having breakfast (eating breakfast)",
+    "original_description": "Dolores Abernathy is having breakfast (eating breakfast)",
+    "embedding_key": "Dolores Abernathy is having breakfast (eating breakfast)",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_121": {
+    "node_count": 121,
+    "type_count": 62,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "arriving at",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+    "poignancy": 0,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_122": {
+    "node_count": 122,
+    "type_count": 63,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:53:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is available",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_123": {
+    "node_count": 123,
+    "type_count": 64,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:54:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "unused",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_124": {
+    "node_count": 124,
+    "type_count": 65,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:54:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "in use",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is in use",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is in use",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is in use",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_125": {
+    "node_count": 125,
+    "type_count": 66,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:57:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_126": {
+    "node_count": 126,
+    "type_count": 67,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:58:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "unlocking the door",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (unlocking the door)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (unlocking the door)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (unlocking the door)",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_127": {
+    "node_count": 127,
+    "type_count": 68,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:59:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "clearing",
+    "object": "None",
+    "description": "Dolores Abernathy is having breakfast (clearing table)",
+    "original_description": "Dolores Abernathy is having breakfast (clearing table)",
+    "embedding_key": "Dolores Abernathy is having breakfast (clearing table)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_128": {
+    "node_count": 128,
+    "type_count": 4,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:59:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "struggling with a new coffee machine under Bernard's constant pressure",
+    "original_description": "struggling with a new coffee machine under Bernard's constant pressure",
+    "embedding_key": "struggling with a new coffee machine under Bernard's constant pressure",
+    "poignancy": 3,
+    "valence": -10,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "What's taking you so long to clear the table, Dolores? I don't pay you to stand there and stare."
+      ],
+      [
+        "Dolores Abernathy",
+        "I'm sorry, Bernard. I was just trying to clear the table quickly. I didn't mean to slow down."
+      ],
+      [
+        "Bernard Lowe",
+        "Just get it done, Dolores. I don't pay you to stand there and think about it."
+      ],
+      [
+        "Dolores Abernathy",
+        "I'll get right on it, Bernard. I just need to finish cleaning up the kitchen sink area."
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long to get the coffee machine working? I don't pay you to stand there and stare."
+      ],
+      [
+        "Dolores Abernathy",
+        "I'm sorry, Bernard. I'll get the coffee machine working as soon as I can. I just need to figure out how to use the new machine you installed."
+      ],
+      [
+        "Bernard Lowe",
+        "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the coffee machine working or I'll have to find someone who can."
+      ],
+      [
+        "Dolores Abernathy",
+        "I'll try to get the coffee machine working as soon as I can, Bernard. I just need to figure out how to use the new machine you installed."
+      ],
+      [
+        "Bernard Lowe",
+        "Just get the coffee machine working, Dolores. I don't have time for your excuses."
+      ],
+      [
+        "Dolores Abernathy",
+        "I'll try to get the coffee machine working as soon as I can, Bernard. I just need to figure out how to use the new machine you installed."
+      ],
+      [
+        "Bernard Lowe",
+        "Dolores, I don't have time for your excuses. Just get the coffee machine working, or I'll have to find someone who can."
+      ],
+      [
+        "Dolores Abernathy",
+        "I'm sorry, Bernard. I'll try to get the coffee machine working as soon as I can. I just need to figure out how to use the new machine you installed."
+      ],
+      [
+        "Bernard Lowe",
+        "Dolores, just get the coffee machine working. I don't have time to stand here and watch you fumble with it."
+      ],
+      [
+        "Dolores Abernathy",
+        "I'm trying my best, Bernard, but this new machine is really tricky to use. Can you show me how to get it working?"
+      ],
+      [
+        "Bernard Lowe",
+        "Dolores, get out of my sight. I'll handle the coffee machine myself."
+      ],
+      [
+        "Dolores Abernathy",
+        "I'm sorry, Bernard, I'll try to get the coffee machine working as soon as I can. Can I ask, what's the correct procedure for using this new machine?"
+      ]
+    ]
+  },
+  "node_129": {
+    "node_count": 129,
+    "type_count": 69,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:59:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is struggling with a new coffee machine under Bernard's constant pressure",
+    "original_description": "Bernard Lowe is struggling with a new coffee machine under Bernard's constant pressure",
+    "embedding_key": "Bernard Lowe is struggling with a new coffee machine under Bernard's constant pressure",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_128"
+    ]
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:34:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is struggling to get the coffee machine working while being yelled at by Bernard",
+    "original_description": "Bernard Lowe is struggling to get the coffee machine working while being yelled at by Bernard",
+    "embedding_key": "Bernard Lowe is struggling to get the coffee machine working while being yelled at by Bernard",
+    "poignancy": 10,
+    "valence": -10,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_12"
+    ]
+  },
+  "node_130": {
+    "node_count": 130,
+    "type_count": 70,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:59:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is struggling with a new coffee machine under Bernard's constant pressure",
+    "original_description": "Dolores Abernathy is struggling with a new coffee machine under Bernard's constant pressure",
+    "embedding_key": "Dolores Abernathy is struggling with a new coffee machine under Bernard's constant pressure",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_131": {
+    "node_count": 131,
+    "type_count": 71,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:02:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "unlocked",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_132": {
+    "node_count": 132,
+    "type_count": 72,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:03:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (preparing for shift)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (preparing for shift)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (preparing for shift)",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_133": {
+    "node_count": 133,
+    "type_count": 73,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:03:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cooking area",
+    "predicate": "unoccupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cooking area is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cooking area is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cooking area is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cooking area",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_134": {
+    "node_count": 134,
+    "type_count": 54,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:03:50",
+    "expiration": "2023-03-15 09:03:50",
+    "subject": "Bernard Lowe",
+    "predicate": "find",
+    "object": "None",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to find someone to replace Dolores, or handle the coffee machine himself.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to find someone to replace Dolores, or handle the coffee machine himself.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to find someone to replace Dolores, or handle the coffee machine himself.",
+    "poignancy": 6,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "find",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_135": {
+    "node_count": 135,
+    "type_count": 55,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:03:50",
+    "expiration": "2023-03-15 09:03:50",
+    "subject": "Bernard Lowe",
+    "predicate": "found",
+    "object": "None",
+    "description": "Bernard Lowe Bernard Lowe found Dolores' inability to use the new coffee machine to be a significant issue.",
+    "original_description": "Bernard Lowe Bernard Lowe found Dolores' inability to use the new coffee machine to be a significant issue.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found Dolores' inability to use the new coffee machine to be a significant issue.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "found",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_136": {
+    "node_count": 136,
+    "type_count": 74,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe (restocking supplies)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe (restocking supplies)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe (restocking supplies)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_137": {
+    "node_count": 137,
+    "type_count": 75,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "cleaned",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is cleaned",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is cleaned",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is cleaned",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_138": {
+    "node_count": 138,
+    "type_count": 76,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Dolores Abernathy is having breakfast (finishing breakfast)",
+    "original_description": "Dolores Abernathy is having breakfast (finishing breakfast)",
+    "embedding_key": "Dolores Abernathy is having breakfast (finishing breakfast)",
+    "poignancy": 0,
+    "valence": -5,
+    "keywords": [
+      "dolores abernathy",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_139": {
+    "node_count": 139,
+    "type_count": 77,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:04:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "restocking",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:34:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is struggling to get the coffee machine working while being yelled at by Bernard",
+    "original_description": "Maeve Millay is struggling to get the coffee machine working while being yelled at by Bernard",
+    "embedding_key": "Maeve Millay is struggling to get the coffee machine working while being yelled at by Bernard",
+    "poignancy": 8,
+    "valence": -8,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_140": {
+    "node_count": 140,
+    "type_count": 78,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:05:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (reviewing notes)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (reviewing notes)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (reviewing notes)",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_141": {
+    "node_count": 141,
+    "type_count": 79,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:06:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "None",
+    "description": "Bernard Lowe is walking to Hobbs Cafe (wiping down the counters)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe (wiping down the counters)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe (wiping down the counters)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_142": {
+    "node_count": 142,
+    "type_count": 5,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:06:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+    "original_description": "trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+    "embedding_key": "trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+    "poignancy": 1,
+    "valence": -10,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Hi Bernard, I'm trying to get the coffee machine working, but I'm having some trouble. Can you help me figure out what's wrong?"
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up."
+      ],
+      [
+        "Maeve Millay",
+        "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up."
+      ],
+      [
+        "Maeve Millay",
+        "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up. Now, let's get this machine fixed before the customers start coming in."
+      ],
+      [
+        "Maeve Millay",
+        "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up. Now, let's get this machine fixed before the customers start coming in."
+      ],
+      [
+        "Maeve Millay",
+        "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long? I have a stack of resumes in the back from people who can actually keep up. Now, let's get this machine fixed before the customers start coming in."
+      ],
+      [
+        "Maeve Millay",
+        "I've tried to troubleshoot the machine, but I'm not sure what's wrong. Could you please help me figure out what's going on?"
+      ],
+      [
+        "Bernard Lowe",
+        "Can't you see I'm busy trying to fix the coffee machine? Just get out of my way and let me work."
+      ],
+      [
+        "Maeve Millay",
+        "I'm really trying my best to fix the machine, Bernard. Can you please just give me a minute to figure out what's wrong?"
+      ],
+      [
+        "Bernard Lowe",
+        "Can't you see I'm busy trying to fix the coffee machine? Just get out of my way and let me work."
+      ],
+      [
+        "Maeve Millay",
+        "I'm really trying my best to fix the machine, Bernard. Can you please just give me a minute to figure out what's wrong?"
+      ],
+      [
+        "Bernard Lowe",
+        "Can't you see I'm busy trying to fix the coffee machine? Just get out of my way and let me work."
+      ]
+    ]
+  },
+  "node_143": {
+    "node_count": 143,
+    "type_count": 80,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:06:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+    "original_description": "Bernard Lowe is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+    "embedding_key": "Bernard Lowe is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_142"
+    ]
+  },
+  "node_144": {
+    "node_count": 144,
+    "type_count": 81,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:06:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+    "original_description": "Maeve Millay is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+    "embedding_key": "Maeve Millay is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_145": {
+    "node_count": 145,
+    "type_count": 56,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:10:50",
+    "expiration": "2023-03-15 09:10:50",
+    "subject": "Bernard Lowe",
+    "predicate": "remember",
+    "object": "None",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to get the coffee machine fixed before the customers start coming in.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to get the coffee machine fixed before the customers start coming in.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember to get the coffee machine fixed before the customers start coming in.",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "remember",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_146": {
+    "node_count": 146,
+    "type_count": 57,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:10:50",
+    "expiration": "2023-03-15 09:10:50",
+    "subject": "Maeve Millay",
+    "predicate": "was having trouble fixing",
+    "object": "coffee machine",
+    "description": "Bernard Lowe Bernard Lowe found it interesting that Maeve Millay was having trouble fixing the coffee machine.",
+    "original_description": "Bernard Lowe Bernard Lowe found it interesting that Maeve Millay was having trouble fixing the coffee machine.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found it interesting that Maeve Millay was having trouble fixing the coffee machine.",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "was having trouble fixing",
+      "coffee machine"
+    ],
+    "filling": null
+  },
+  "node_147": {
+    "node_count": 147,
+    "type_count": 82,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:11:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "used",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is used",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is used",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is used",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_148": {
+    "node_count": 148,
+    "type_count": 83,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:11:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "preparing",
+    "object": "report",
+    "description": "Bernard Lowe is serving customers at the counter (preparing the closing report)",
+    "original_description": "Bernard Lowe is serving customers at the counter (preparing the closing report)",
+    "embedding_key": "Bernard Lowe is serving customers at the counter (preparing the closing report)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "report"
+    ],
+    "filling": null
+  },
+  "node_149": {
+    "node_count": 149,
+    "type_count": 84,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:11:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "None",
+    "description": "Maeve Millay is walking to Hobbs Cafe (reviewing tasks)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (reviewing tasks)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (reviewing tasks)",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:37:50",
+    "expiration": "2023-03-15 07:37:50",
+    "subject": "Bernard Lowe",
+    "predicate": "remember",
+    "object": "None",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to manually brew coffee for the customers due to the malfunctioning coffee machine.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to manually brew coffee for the customers due to the malfunctioning coffee machine.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember to manually brew coffee for the customers due to the malfunctioning coffee machine.",
+    "poignancy": 4,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "remember",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_150": {
+    "node_count": 150,
+    "type_count": 58,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "tied",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 9,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "tied",
+      "none"
+    ],
+    "filling": [
+      "node_117",
+      "node_27",
+      "node_115"
+    ]
+  },
+  "node_151": {
+    "node_count": 151,
+    "type_count": 59,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 10,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles",
+      "none"
+    ],
+    "filling": [
+      "node_116",
+      "node_69",
+      "node_75"
+    ]
+  },
+  "node_152": {
+    "node_count": 152,
+    "type_count": 60,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "original_description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "embedding_key": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "poignancy": 7,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_109",
+      "node_63",
+      "node_67",
+      "node_33",
+      "node_103"
+    ]
+  },
+  "node_153": {
+    "node_count": 153,
+    "type_count": 61,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to be extremely critical and dismissive towards others",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "original_description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "embedding_key": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to be extremely critical and dismissive towards others",
+      "none"
+    ],
+    "filling": [
+      "node_104",
+      "node_76",
+      "node_23",
+      "node_114",
+      "node_66"
+    ]
+  },
+  "node_154": {
+    "node_count": 154,
+    "type_count": 62,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe's worldview",
+    "predicate": "centered around",
+    "object": "None",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe's worldview",
+      "centered around",
+      "none"
+    ],
+    "filling": [
+      "node_113"
+    ]
+  },
+  "node_155": {
+    "node_count": 155,
+    "type_count": 63,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "is",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "is",
+      "none"
+    ],
+    "filling": [
+      "node_105",
+      "node_62",
+      "node_68",
+      "node_27"
+    ]
+  },
+  "node_156": {
+    "node_count": 156,
+    "type_count": 64,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles with",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 6,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles with",
+      "none"
+    ],
+    "filling": [
+      "node_108",
+      "node_116",
+      "node_75",
+      "node_69"
+    ]
+  },
+  "node_157": {
+    "node_count": 157,
+    "type_count": 65,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to be extremely critical and dismissive towards others",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "original_description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "embedding_key": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to be extremely critical and dismissive towards others",
+      "none"
+    ],
+    "filling": [
+      "node_104",
+      "node_23",
+      "node_76",
+      "node_111",
+      "node_114"
+    ]
+  },
+  "node_158": {
+    "node_count": 158,
+    "type_count": 66,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "centered",
+    "object": "worldview",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 10,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "centered",
+      "worldview"
+    ],
+    "filling": [
+      "node_113",
+      "node_32",
+      "node_112",
+      "node_63",
+      "node_109"
+    ]
+  },
+  "node_159": {
+    "node_count": 159,
+    "type_count": 67,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "original_description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "embedding_key": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_103",
+      "node_67",
+      "node_66",
+      "node_112",
+      "node_63",
+      "node_109"
+    ]
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:37:50",
+    "expiration": "2023-03-15 07:37:50",
+    "subject": "Bernard Lowe",
+    "predicate": "found it noteworthy",
+    "object": "None",
+    "description": "Bernard Lowe Bernard Lowe found it noteworthy that Maeve Millay's attempts to fix the coffee machine were unsuccessful despite multiple attempts.",
+    "original_description": "Bernard Lowe Bernard Lowe found it noteworthy that Maeve Millay's attempts to fix the coffee machine were unsuccessful despite multiple attempts.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found it noteworthy that Maeve Millay's attempts to fix the coffee machine were unsuccessful despite multiple attempts.",
+    "poignancy": 6,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "found it noteworthy",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_160": {
+    "node_count": 160,
+    "type_count": 68,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "centered",
+    "object": "worldview",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "centered",
+      "worldview"
+    ],
+    "filling": [
+      "node_113",
+      "node_32",
+      "node_112",
+      "node_103",
+      "node_109"
+    ]
+  },
+  "node_161": {
+    "node_count": 161,
+    "type_count": 69,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "tied",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "tied",
+      "none"
+    ],
+    "filling": [
+      "node_62",
+      "node_14",
+      "node_76",
+      "node_115"
+    ]
+  },
+  "node_162": {
+    "node_count": 162,
+    "type_count": 70,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles",
+      "none"
+    ],
+    "filling": [
+      "node_75",
+      "node_108",
+      "node_69",
+      "node_116"
+    ]
+  },
+  "node_163": {
+    "node_count": 163,
+    "type_count": 71,
+    "type": "thought",
+    "depth": 5,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has a high level of expectation for himself and others",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "original_description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "embedding_key": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has a high level of expectation for himself and others",
+      "none"
+    ],
+    "filling": [
+      "node_33",
+      "node_67",
+      "node_63",
+      "node_112",
+      "node_103",
+      "node_109"
+    ]
+  },
+  "node_164": {
+    "node_count": 164,
+    "type_count": 72,
+    "type": "thought",
+    "depth": 4,
+    "created": "2023-02-13 09:11:10",
+    "expiration": "2023-03-15 09:11:10",
+    "subject": "Bernard Lowe",
+    "predicate": "tends to be extremely critical and dismissive towards others",
+    "object": "None",
+    "description": "Bernard Lowe tends to be extremely critical and dismissive towards others, particularly his employees.",
+    "original_description": "Bernard Lowe tends to be extremely critical and dismissive towards others, particularly his employees.",
+    "embedding_key": "Bernard Lowe tends to be extremely critical and dismissive towards others, particularly his employees.",
+    "poignancy": 8,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "tends to be extremely critical and dismissive towards others",
+      "none"
+    ],
+    "filling": [
+      "node_66",
+      "node_23",
+      "node_114",
+      "node_111",
+      "node_104",
+      "node_76"
+    ]
+  },
+  "node_165": {
+    "node_count": 165,
+    "type_count": 85,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:11:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is unattended",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_166": {
+    "node_count": 166,
+    "type_count": 86,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:16:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "serving",
+    "object": "None",
+    "description": "Bernard Lowe is serving customers at the counter (reviewing the closing notes)",
+    "original_description": "Bernard Lowe is serving customers at the counter (reviewing the closing notes)",
+    "embedding_key": "Bernard Lowe is serving customers at the counter (reviewing the closing notes)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_167": {
+    "node_count": 167,
+    "type_count": 87,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:16:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being used",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_168": {
+    "node_count": 168,
+    "type_count": 88,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:16:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (greeting colleagues)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (greeting colleagues)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (greeting colleagues)",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_169": {
+    "node_count": 169,
+    "type_count": 89,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:16:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is trying to troubleshoot and fix the broken coffee machine",
+    "original_description": "Maeve Millay is trying to troubleshoot and fix the broken coffee machine",
+    "embedding_key": "Maeve Millay is trying to troubleshoot and fix the broken coffee machine",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:38:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Bernard Lowe is waking up (checking phone for notifications)",
+    "original_description": "Bernard Lowe is waking up (checking phone for notifications)",
+    "embedding_key": "Bernard Lowe is waking up (checking phone for notifications)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:38:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (eating breakfast)",
+    "original_description": "Maeve Millay is having breakfast (eating breakfast)",
+    "embedding_key": "Maeve Millay is having breakfast (eating breakfast)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:38:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "opened",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is opened",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is opened",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is opened",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Bernard Lowe is sleeping",
+    "original_description": "Bernard Lowe is sleeping",
+    "embedding_key": "Bernard Lowe is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:39:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "unattended",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "unattended",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "waking up",
+    "object": "house",
+    "description": "Bernard Lowe is waking up (locking up the house)",
+    "original_description": "Bernard Lowe is waking up (locking up the house)",
+    "embedding_key": "Bernard Lowe is waking up (locking up the house)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "house"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "original_description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "embedding_key": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "poignancy": 10,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_19",
+      "node_13",
+      "node_5"
+    ]
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "are",
+    "object": "None",
+    "description": "Bernard Lowe's relationships with others are strained due to his harsh and belittling behavior.",
+    "original_description": "Bernard Lowe's relationships with others are strained due to his harsh and belittling behavior.",
+    "embedding_key": "Bernard Lowe's relationships with others are strained due to his harsh and belittling behavior.",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "are",
+      "none"
+    ],
+    "filling": [
+      "node_16",
+      "node_22",
+      "node_11"
+    ]
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "worldview",
+    "description": "Bernard Lowe has a fixed and rigid worldview, expecting everything to go according to plan.",
+    "original_description": "Bernard Lowe has a fixed and rigid worldview, expecting everything to go according to plan.",
+    "embedding_key": "Bernard Lowe has a fixed and rigid worldview, expecting everything to go according to plan.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "worldview"
+    ],
+    "filling": [
+      "node_1",
+      "node_8",
+      "node_15"
+    ]
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles with patience",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 6,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles with patience",
+      "none"
+    ],
+    "filling": [
+      "node_10",
+      "node_14",
+      "node_21"
+    ]
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "tied",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 9,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "tied",
+      "none"
+    ],
+    "filling": [
+      "node_9",
+      "node_2",
+      "node_17"
+    ]
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "manage",
+    "object": "cafe",
+    "description": "Bernard Lowe has a sense of insecurity and inadequacy, particularly when it comes to his ability to manage the cafe and its operations.",
+    "original_description": "Bernard Lowe has a sense of insecurity and inadequacy, particularly when it comes to his ability to manage the cafe and its operations.",
+    "embedding_key": "Bernard Lowe has a sense of insecurity and inadequacy, particularly when it comes to his ability to manage the cafe and its operations.",
+    "poignancy": 6,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "manage",
+      "cafe"
+    ],
+    "filling": [
+      "node_2",
+      "node_20",
+      "node_7"
+    ]
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "relying",
+    "object": "None",
+    "description": "Bernard Lowe is a micromanager who has difficulty delegating tasks and relies on himself to handle operations.",
+    "original_description": "Bernard Lowe is a micromanager who has difficulty delegating tasks and relies on himself to handle operations.",
+    "embedding_key": "Bernard Lowe is a micromanager who has difficulty delegating tasks and relies on himself to handle operations.",
+    "poignancy": 2,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "relying",
+      "none"
+    ],
+    "filling": [
+      "node_13",
+      "node_14",
+      "node_1"
+    ]
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Bernard Lowe is waking up (checking the alarm clock)",
+    "original_description": "Bernard Lowe is waking up (checking the alarm clock)",
+    "embedding_key": "Bernard Lowe is waking up (checking the alarm clock)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of stress and anxiety, particularly when it comes to the functioning of the coffee machine and the performance of his employees.",
+    "original_description": "Bernard Lowe has a high level of stress and anxiety, particularly when it comes to the functioning of the coffee machine and the performance of his employees.",
+    "embedding_key": "Bernard Lowe has a high level of stress and anxiety, particularly when it comes to the functioning of the coffee machine and the performance of his employees.",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_21",
+      "node_13",
+      "node_22",
+      "node_16"
+    ]
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to belittle and berate",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to belittle and berate his employees, particularly Maeve Millay, which creates a toxic work environment.",
+    "original_description": "Bernard Lowe has a tendency to belittle and berate his employees, particularly Maeve Millay, which creates a toxic work environment.",
+    "embedding_key": "Bernard Lowe has a tendency to belittle and berate his employees, particularly Maeve Millay, which creates a toxic work environment.",
+    "poignancy": 2,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to belittle and berate",
+      "none"
+    ],
+    "filling": [
+      "node_18",
+      "node_16",
+      "node_14"
+    ]
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "expects",
+    "object": "None",
+    "description": "Bernard Lowe has a strict routine and expects his employees to adhere to it, which can be seen as controlling and rigid.",
+    "original_description": "Bernard Lowe has a strict routine and expects his employees to adhere to it, which can be seen as controlling and rigid.",
+    "embedding_key": "Bernard Lowe has a strict routine and expects his employees to adhere to it, which can be seen as controlling and rigid.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "expects",
+      "none"
+    ],
+    "filling": [
+      "node_1",
+      "node_8",
+      "node_9"
+    ]
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "original_description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "embedding_key": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_16",
+      "node_1",
+      "node_9",
+      "node_11",
+      "node_3"
+    ]
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "are strained",
+    "object": "None",
+    "description": "Bernard Lowe's relationships with his employees are strained, with a lack of empathy and understanding contributing to the tense atmosphere at the cafe.",
+    "original_description": "Bernard Lowe's relationships with his employees are strained, with a lack of empathy and understanding contributing to the tense atmosphere at the cafe.",
+    "embedding_key": "Bernard Lowe's relationships with his employees are strained, with a lack of empathy and understanding contributing to the tense atmosphere at the cafe.",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "are strained",
+      "none"
+    ],
+    "filling": [
+      "node_18",
+      "node_6",
+      "node_2",
+      "node_4",
+      "node_10"
+    ]
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "centered",
+    "object": "worldview",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "centered",
+      "worldview"
+    ],
+    "filling": [
+      "node_1",
+      "node_7",
+      "node_13",
+      "node_14",
+      "node_19"
+    ]
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "struggling",
+    "object": "None",
+    "description": "Bernard Lowe struggles with delegating tasks effectively, often taking on responsibility himself and getting frustrated with others' incompetence.",
+    "original_description": "Bernard Lowe struggles with delegating tasks effectively, often taking on responsibility himself and getting frustrated with others' incompetence.",
+    "embedding_key": "Bernard Lowe struggles with delegating tasks effectively, often taking on responsibility himself and getting frustrated with others' incompetence.",
+    "poignancy": 4,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "struggling",
+      "none"
+    ],
+    "filling": [
+      "node_21",
+      "node_8",
+      "node_7",
+      "node_20",
+      "node_5"
+    ]
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 07:40:10",
+    "expiration": "2023-03-15 07:40:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to be overly critical and dismissive of his employees",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to be overly critical and dismissive of his employees, particularly Maeve Millay, which can lead to feelings of resentment and low morale.",
+    "original_description": "Bernard Lowe has a tendency to be overly critical and dismissive of his employees, particularly Maeve Millay, which can lead to feelings of resentment and low morale.",
+    "embedding_key": "Bernard Lowe has a tendency to be overly critical and dismissive of his employees, particularly Maeve Millay, which can lead to feelings of resentment and low morale.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to be overly critical and dismissive of his employees",
+      "none"
+    ],
+    "filling": [
+      "node_22",
+      "node_15",
+      "node_13",
+      "node_14",
+      "node_17"
+    ]
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:43:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having breakfast",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (cleaning up after breakfast)",
+    "original_description": "Maeve Millay is having breakfast (cleaning up after breakfast)",
+    "embedding_key": "Maeve Millay is having breakfast (cleaning up after breakfast)",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:43:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "cleaning",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is being cleaned",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is being cleaned",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is being cleaned",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:03:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:piano",
+    "predicate": "unaffected",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:piano is unaffected",
+    "original_description": "the Ville:Hobbs Cafe:cafe:piano is unaffected",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:piano is unaffected",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "piano",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:45:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "waking up",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is waking up (walking to Hobbs Cafe)",
+    "original_description": "Bernard Lowe is waking up (walking to Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is waking up (walking to Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:46:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:50:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "unlocking",
+    "object": "cafe door",
+    "description": "Bernard Lowe is waking up (unlocking the cafe door)",
+    "original_description": "Bernard Lowe is waking up (unlocking the cafe door)",
+    "embedding_key": "Bernard Lowe is waking up (unlocking the cafe door)",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "cafe door"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:50:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is unlocked",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unlocked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unlocked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unlocked",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:55:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "turning on",
+    "object": "lights",
+    "description": "Bernard Lowe is waking up (turning on the lights)",
+    "original_description": "Bernard Lowe is waking up (turning on the lights)",
+    "embedding_key": "Bernard Lowe is waking up (turning on the lights)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "lights"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:55:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "defending her idea to fix the coffee machine",
+    "original_description": "defending her idea to fix the coffee machine",
+    "embedding_key": "defending her idea to fix the coffee machine",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Good morning, Bernard. I'm ready to start my shift. I've been thinking about the coffee machine, and I think I might have found the problem. I can try to fix it before we open up."
+      ],
+      [
+        "Bernard Lowe",
+        "What's wrong with you, Millay? Can't even fix a simple coffee machine without messing it up. Get out of my sight."
+      ],
+      [
+        "Maeve Millay",
+        "I'd like to try to fix the coffee machine before we open up, Bernard. I think I can get it working."
+      ],
+      [
+        "Bernard Lowe",
+        "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this."
+      ],
+      [
+        "Maeve Millay",
+        "I understand that you're in a rush, Bernard, but I really think I can fix the coffee machine if I just have a few minutes to work on it. Can I at least try?"
+      ],
+      [
+        "Bernard Lowe",
+        "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this."
+      ],
+      [
+        "Maeve Millay",
+        "I understand that you're in a rush, Bernard, but I really think I can fix the coffee machine if I just have a few minutes to work on it. Can I at least try?"
+      ],
+      [
+        "Bernard Lowe",
+        "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this. And for the love of all things holy, can you please just make a decent cup of coffee for once?"
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I'm trying to fix the coffee machine, and I think I can get it working. Can I just have a few more minutes to work on it?"
+      ],
+      [
+        "Bernard Lowe",
+        "Millay, I've told you before, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this."
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I understand you're frustrated, but I really think I can fix the coffee machine. Can I just have a few more minutes to work on it?"
+      ],
+      [
+        "Bernard Lowe",
+        "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this. And for the love of all things holy, can you please just make a decent cup of coffee for once?"
+      ]
+    ]
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:55:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is defending her idea to fix the coffee machine",
+    "original_description": "Bernard Lowe is defending her idea to fix the coffee machine",
+    "embedding_key": "Bernard Lowe is defending her idea to fix the coffee machine",
+    "poignancy": 5,
+    "valence": 7,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_45"
+    ]
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:55:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is defending her idea to fix the coffee machine",
+    "original_description": "Maeve Millay is defending her idea to fix the coffee machine",
+    "embedding_key": "Maeve Millay is defending her idea to fix the coffee machine",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:58:50",
+    "expiration": "2023-03-15 07:58:50",
+    "subject": "Bernard Lowe",
+    "predicate": "remember",
+    "object": "None",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve Millay is trying to fix the coffee machine and might need a few more minutes to work on it.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve Millay is trying to fix the coffee machine and might need a few more minutes to work on it.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve Millay is trying to fix the coffee machine and might need a few more minutes to work on it.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "remember",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:58:50",
+    "expiration": "2023-03-15 07:58:50",
+    "subject": "Bernard Lowe",
+    "predicate": "found",
+    "object": "None",
+    "description": "Bernard Lowe Bernard Lowe found Maeve Millay's persistence in trying to fix the coffee machine to be noteworthy.",
+    "original_description": "Bernard Lowe Bernard Lowe found Maeve Millay's persistence in trying to fix the coffee machine to be noteworthy.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found Maeve Millay's persistence in trying to fix the coffee machine to be noteworthy.",
+    "poignancy": 3,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "found",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:07:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is",
+    "object": "sink",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unused",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "kitchen sink",
+      "sink"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:59:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "waking up",
+    "object": "None",
+    "description": "Bernard Lowe is waking up (turning on the lights)",
+    "original_description": "Bernard Lowe is waking up (turning on the lights)",
+    "embedding_key": "Bernard Lowe is waking up (turning on the lights)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:59:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (getting ready to leave)",
+    "original_description": "Maeve Millay is having breakfast (getting ready to leave)",
+    "embedding_key": "Maeve Millay is having breakfast (getting ready to leave)",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:59:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "unchanged",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unchanged",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unchanged",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unchanged",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "being used",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is being used",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is being used",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is being used",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:03:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is empty",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is empty",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is empty",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is empty",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:04:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "leaving",
+    "object": "house",
+    "description": "Maeve Millay is having breakfast (leaving the house)",
+    "original_description": "Maeve Millay is having breakfast (leaving the house)",
+    "embedding_key": "Maeve Millay is having breakfast (leaving the house)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "house"
+    ],
+    "filling": null
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:04:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is closed",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is closed",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is closed",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:08:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe (checking the weather)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe (checking the weather)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe (checking the weather)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:08:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:09:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "checking",
+    "object": "None",
+    "description": "Maeve Millay is walking to Hobbs Cafe (checking schedule)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (checking schedule)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (checking schedule)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "waking up",
+    "object": "bed",
+    "description": "Bernard Lowe is waking up (getting out of bed)",
+    "original_description": "Bernard Lowe is waking up (getting out of bed)",
+    "embedding_key": "Bernard Lowe is waking up (getting out of bed)",
+    "poignancy": 5,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "bed"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:10:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe (checking the traffic)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe (checking the traffic)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe (checking the traffic)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "is",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "is",
+      "none"
+    ],
+    "filling": [
+      "node_27",
+      "node_16",
+      "node_40"
+    ]
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "original_description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "embedding_key": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_33",
+      "node_59",
+      "node_15"
+    ]
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles",
+      "none"
+    ],
+    "filling": [
+      "node_26",
+      "node_14",
+      "node_13"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "centered",
+    "object": "None",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "centered",
+      "none"
+    ],
+    "filling": [
+      "node_35",
+      "node_30",
+      "node_11"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 24,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to be extremely critical and dismissive towards others, particularly his employees",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "original_description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "embedding_key": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to be extremely critical and dismissive towards others, particularly his employees",
+      "none"
+    ],
+    "filling": [
+      "node_23",
+      "node_46",
+      "node_49"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 25,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "original_description": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "embedding_key": "Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_33",
+      "node_6",
+      "node_13",
+      "node_30"
+    ]
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 26,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "tied to",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "tied to",
+      "none"
+    ],
+    "filling": [
+      "node_27",
+      "node_49",
+      "node_16",
+      "node_30"
+    ]
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 27,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles",
+      "none"
+    ],
+    "filling": [
+      "node_26",
+      "node_14",
+      "node_48"
+    ]
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "is unattended",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 28,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to belittle and berate",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to belittle and berate his employees, particularly Maeve Millay, which creates a toxic work environment.",
+    "original_description": "Bernard Lowe has a tendency to belittle and berate his employees, particularly Maeve Millay, which creates a toxic work environment.",
+    "embedding_key": "Bernard Lowe has a tendency to belittle and berate his employees, particularly Maeve Millay, which creates a toxic work environment.",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to belittle and berate",
+      "none"
+    ],
+    "filling": [
+      "node_31",
+      "node_23",
+      "node_6",
+      "node_3"
+    ]
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 29,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "is centered around",
+    "object": "worldview",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 9,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "is centered around",
+      "worldview"
+    ],
+    "filling": [
+      "node_35",
+      "node_11",
+      "node_25",
+      "node_57"
+    ]
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 30,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "centered",
+    "object": "worldview",
+    "description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "original_description": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "embedding_key": "Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "centered",
+      "worldview"
+    ],
+    "filling": [
+      "node_35"
+    ]
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 31,
+    "type": "thought",
+    "depth": 3,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has",
+    "object": "None",
+    "description": "Bernard Lowe has a high level of stress and anxiety, particularly when it comes to the functioning of the coffee machine and the performance of his employees.",
+    "original_description": "Bernard Lowe has a high level of stress and anxiety, particularly when it comes to the functioning of the coffee machine and the performance of his employees.",
+    "embedding_key": "Bernard Lowe has a high level of stress and anxiety, particularly when it comes to the functioning of the coffee machine and the performance of his employees.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has",
+      "none"
+    ],
+    "filling": [
+      "node_30"
+    ]
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 32,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "tied",
+    "object": "None",
+    "description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "original_description": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "embedding_key": "Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "tied",
+      "none"
+    ],
+    "filling": [
+      "node_27"
+    ]
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 33,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "struggles",
+    "object": "None",
+    "description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "original_description": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "embedding_key": "Bernard Lowe struggles with patience and is often impatient with those around him.",
+    "poignancy": 9,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "struggles",
+      "none"
+    ],
+    "filling": [
+      "node_26"
+    ]
+  },
+  "node_76": {
+    "node_count": 76,
+    "type_count": 34,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 08:13:10",
+    "expiration": "2023-03-15 08:13:10",
+    "subject": "Bernard Lowe",
+    "predicate": "has a tendency to be extremely critical and dismissive towards others, particularly his employees",
+    "object": "None",
+    "description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "original_description": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "embedding_key": "Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees.",
+    "poignancy": 8,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "has a tendency to be extremely critical and dismissive towards others, particularly his employees",
+      "none"
+    ],
+    "filling": [
+      "node_23"
+    ]
+  },
+  "node_77": {
+    "node_count": 77,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:13:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "packing",
+    "object": "essentials",
+    "description": "Maeve Millay is walking to Hobbs Cafe (packing essentials)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (packing essentials)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (packing essentials)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "essentials"
+    ],
+    "filling": null
+  },
+  "node_78": {
+    "node_count": 78,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:14:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "unchanged",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unchanged",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unchanged",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unchanged",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "cafe customer seating",
+      "unchanged"
+    ],
+    "filling": null
+  },
+  "node_79": {
+    "node_count": 79,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:21:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (locking the door)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (locking the door)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (locking the door)",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:15:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "unattended",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is unattended",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_80": {
+    "node_count": 80,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:22:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "arguing with Bernard about the broken coffee machine",
+    "original_description": "arguing with Bernard about the broken coffee machine",
+    "embedding_key": "arguing with Bernard about the broken coffee machine",
+    "poignancy": 2,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve, what's taking you so long? I've been waiting for 10 minutes for you to get here and start work. The cafe needs to be open on time, not whenever you feel like showing up."
+      ],
+      [
+        "Maeve Millay",
+        "I'm sorry, Bernard, I was just trying to get here as soon as I could. I didn't mean to cause any delay. I'll get started on opening up right away."
+      ],
+      [
+        "Bernard Lowe",
+        "I don't pay you to stand around and chat, Maeve. Get to work and fix that coffee machine. We're behind schedule already."
+      ],
+      [
+        "Maeve Millay",
+        "I'm trying to fix the coffee machine, but it's not responding to my troubleshooting efforts. Can I get some help or guidance on what to do next?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I'm trying to fix the coffee machine, but it's not responding to my troubleshooting efforts. Can I get some help or guidance on what to do next?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+      ],
+      [
+        "Maeve Millay",
+        "I'm trying to troubleshoot the coffee machine, Bernard, but it's not responding to my efforts. Can you please give me a moment to figure out what's going on?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I'm trying to troubleshoot the coffee machine, but it's not responding to my efforts. Can you please give me a moment to figure out what's going on?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I'm starting to get a little overwhelmed here. Could we maybe take a step back and try to troubleshoot this together?"
+      ],
+      [
+        "Bernard Lowe",
+        "What's going on, Maeve? You're not even trying to fix the coffee machine. Get to work and stop wasting my time."
+      ],
+      [
+        "Maeve Millay",
+        "I'm trying to troubleshoot the coffee machine, Bernard, but it's not responding to my efforts. Can you please give me a moment to figure out what's going on?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I don't pay you to stand around and chat, get to work and fix that coffee machine. We're behind schedule already."
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I'm starting to get a little overwhelmed here. Could we maybe take a step back and try to troubleshoot this together?"
+      ]
+    ]
+  },
+  "node_81": {
+    "node_count": 81,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is arguing with Bernard about the broken coffee machine",
+    "original_description": "Bernard Lowe is arguing with Bernard about the broken coffee machine",
+    "embedding_key": "Bernard Lowe is arguing with Bernard about the broken coffee machine",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_80"
+    ]
+  },
+  "node_82": {
+    "node_count": 82,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:22:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is arguing with Bernard about the broken coffee machine",
+    "original_description": "Maeve Millay is arguing with Bernard about the broken coffee machine",
+    "embedding_key": "Maeve Millay is arguing with Bernard about the broken coffee machine",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_83": {
+    "node_count": 83,
+    "type_count": 35,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:26:50",
+    "expiration": "2023-03-15 08:26:50",
+    "subject": "Bernard Lowe",
+    "predicate": "needs to remember",
+    "object": "None",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that the cafe needs to be open on time, and Maeve was behind schedule.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that the cafe needs to be open on time, and Maeve was behind schedule.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember that the cafe needs to be open on time, and Maeve was behind schedule.",
+    "poignancy": 4,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "needs to remember",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_84": {
+    "node_count": 84,
+    "type_count": 36,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:26:50",
+    "expiration": "2023-03-15 08:26:50",
+    "subject": "Maeve",
+    "predicate": "troubleshooting",
+    "object": "the coffee machine",
+    "description": "Bernard Lowe Bernard Lowe found it noteworthy that Maeve was consistently trying to troubleshoot the coffee machine, but not making progress.",
+    "original_description": "Bernard Lowe Bernard Lowe found it noteworthy that Maeve was consistently trying to troubleshoot the coffee machine, but not making progress.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found it noteworthy that Maeve was consistently trying to troubleshoot the coffee machine, but not making progress.",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "maeve",
+      "troubleshooting",
+      "the coffee machine"
+    ],
+    "filling": null
+  },
+  "node_85": {
+    "node_count": 85,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:27:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking",
+    "object": "None",
+    "description": "Bernard Lowe is walking to Hobbs Cafe (checking the cafe's schedule)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe (checking the cafe's schedule)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe (checking the cafe's schedule)",
+    "poignancy": 5,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_86": {
+    "node_count": 86,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:27:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking",
+    "object": "None",
+    "description": "Maeve Millay is walking to Hobbs Cafe (turning on the lights)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (turning on the lights)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (turning on the lights)",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_87": {
+    "node_count": 87,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:28:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is unoccupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_88": {
+    "node_count": 88,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:28:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_89": {
+    "node_count": 89,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:32:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is unlocked",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+    "predicate": "being used",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:kitchen sink is being used",
+    "original_description": "the Ville:Hobbs Cafe:cafe:kitchen sink is being used",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:kitchen sink is being used",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_90": {
+    "node_count": 90,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:37:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "unoccupied",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_91": {
+    "node_count": 91,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:37:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (walking to Hobbs Cafe)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (walking to Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (walking to Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_92": {
+    "node_count": 92,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:39:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "cafe customer seating",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_93": {
+    "node_count": 93,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:42:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "checking",
+    "object": "None",
+    "description": "Bernard Lowe is walking to Hobbs Cafe (checking the inventory)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe (checking the inventory)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe (checking the inventory)",
+    "poignancy": 5,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_94": {
+    "node_count": 94,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:42:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "arriving at",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_95": {
+    "node_count": 95,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:42:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "struggling to troubleshoot a malfunctioning coffee machine",
+    "original_description": "struggling to troubleshoot a malfunctioning coffee machine",
+    "embedding_key": "struggling to troubleshoot a malfunctioning coffee machine",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "What's taking you so long, Maeve? We're already behind schedule. Get the coffee machine working, now."
+      ],
+      [
+        "Maeve Millay",
+        "I'm trying, Bernard, but I need some help. Can you please show me how to fix the coffee machine?"
+      ],
+      [
+        "Bernard Lowe",
+        "Just fix it, Maeve. I don't have time for this."
+      ],
+      [
+        "Maeve Millay",
+        "I'm trying to troubleshoot the issue, Bernard, but I need some guidance. Can you please show me what's going on with the coffee machine?"
+      ],
+      [
+        "Bernard Lowe",
+        "What's taking you so long, Maeve? We're already behind schedule. Get the coffee machine working, now."
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I'm trying to troubleshoot the issue, but I need some guidance. Can you please show me what's going on with the coffee machine?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, you've had three chances to fix this machine. What's your excuse now?"
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I'm trying to troubleshoot the issue, but I need some guidance. Can you please show me what's going on with the coffee machine?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, what is wrong with you? Can't you even fix a simple coffee machine?"
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I understand that the coffee machine is malfunctioning, but I need your guidance to troubleshoot the issue. Can you please show me what's going on with the machine?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I don't have time for this. Just fix the machine or get out of my sight."
+      ],
+      [
+        "Maeve Millay",
+        "I'm trying to troubleshoot the issue, Bernard, but I need your guidance to fix the coffee machine. Can you please show me what's going on with the machine?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, you've had three chances to fix this machine. What's your excuse now?"
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I understand that you're frustrated, but I need your help to troubleshoot the coffee machine. Can we take a step back and figure this out together?"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve, I don't have time for this. Can't you just fix the machine already?"
+      ],
+      [
+        "Maeve Millay",
+        "Bernard, I understand that you're frustrated, but I need your help to troubleshoot the coffee machine. Can we take a step back and figure this out together?"
+      ]
+    ]
+  },
+  "node_96": {
+    "node_count": 96,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:42:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is struggling to troubleshoot a malfunctioning coffee machine",
+    "original_description": "Bernard Lowe is struggling to troubleshoot a malfunctioning coffee machine",
+    "embedding_key": "Bernard Lowe is struggling to troubleshoot a malfunctioning coffee machine",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_95"
+    ]
+  },
+  "node_97": {
+    "node_count": 97,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:42:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is struggling to troubleshoot a malfunctioning coffee machine",
+    "original_description": "Maeve Millay is struggling to troubleshoot a malfunctioning coffee machine",
+    "embedding_key": "Maeve Millay is struggling to troubleshoot a malfunctioning coffee machine",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_98": {
+    "node_count": 98,
+    "type_count": 37,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:47:50",
+    "expiration": "2023-03-15 08:47:50",
+    "subject": "Bernard Lowe",
+    "predicate": "remember",
+    "object": "None",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to give Maeve more guidance and support in troubleshooting the coffee machine.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember to give Maeve more guidance and support in troubleshooting the coffee machine.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember to give Maeve more guidance and support in troubleshooting the coffee machine.",
+    "poignancy": 4,
+    "valence": 0,
+    "keywords": [
+      "bernard lowe",
+      "remember",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_99": {
+    "node_count": 99,
+    "type_count": 38,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:47:50",
+    "expiration": "2023-03-15 08:47:50",
+    "subject": "Bernard Lowe",
+    "predicate": "found",
+    "object": "None",
+    "description": "Bernard Lowe Bernard Lowe found Maeve's repeated requests for guidance on fixing the coffee machine to be frustrating and unproductive.",
+    "original_description": "Bernard Lowe Bernard Lowe found Maeve's repeated requests for guidance on fixing the coffee machine to be frustrating and unproductive.",
+    "embedding_key": "Bernard Lowe Bernard Lowe found Maeve's repeated requests for guidance on fixing the coffee machine to be frustrating and unproductive.",
+    "poignancy": 5,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "found",
+      "none"
+    ],
+    "filling": null
+  }
+}

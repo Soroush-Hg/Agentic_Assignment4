@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard over her performance and workload @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to finish the inventory, Maeve? We're short-staffed today and I need you to get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, I just need to finish checking the inventory and I'll be back to work."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around all day. Get back to work and finish the inventory, and then focus on making drinks. We're short-staffed today and I need you to keep up."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but it feels like no matter what I do, it's never good enough for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around all day. Get back to work and finish the inventory, and then focus on making drinks. We're short-staffed today and I need you to keep up."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but it feels like no matter what I do, it's never good enough for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for your excuses. Just get the inventory done and let's move on to the next task. We have a lot to get through today."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard, but I'm trying my best to keep up with the inventory and my drink orders. Can I at least have some feedback on how I'm doing so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for your excuses. Just get the inventory done and let's move on to the next task. We have a lot to get through today."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but it feels like no matter what I do, it's never good enough for you. Can I at least have some feedback on how I'm doing so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't pay you to stand around all day. Get the inventory done and let's move on to the next task. We have a lot to get through today."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying my best, but it feels like no matter what I do, it's never good enough for you. Can I at least have some feedback on how I'm doing so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't pay you to stand around all day. Get the inventory done and let's move on to the next task. We have a lot to get through today."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying my best, but it feels like no matter what I do, it's never good enough for you. Can I at least have some feedback on how I'm doing so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't pay you to stand around all day. Get the inventory done and let's move on to the next task. We have a lot to get through today. And for the love of all that is holy, can you at least try to keep up with the espresso machine? You're still struggling with the basics after all this time."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard, but I'm trying my best to keep up with the inventory and my drink orders. Can I at least have some feedback on how I'm doing so I can improve?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🧹🏠",
+      "description": "working as a barista at Hobbs Cafe (cleaning up the cafe) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard over her performance and workload @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to finish the inventory, Maeve? We're short-staffed today and I need you to get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, I just need to finish checking the inventory and I'll be back to work."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around all day. Get back to work and finish the inventory, and then focus on making drinks. We're short-staffed today and I need you to keep up."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but it feels like no matter what I do, it's never good enough for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to stand around all day. Get back to work and finish the inventory, and then focus on making drinks. We're short-staffed today and I need you to keep up."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but it feels like no matter what I do, it's never good enough for you."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for your excuses. Just get the inventory done and let's move on to the next task. We have a lot to get through today."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard, but I'm trying my best to keep up with the inventory and my drink orders. Can I at least have some feedback on how I'm doing so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for your excuses. Just get the inventory done and let's move on to the next task. We have a lot to get through today."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but it feels like no matter what I do, it's never good enough for you. Can I at least have some feedback on how I'm doing so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't pay you to stand around all day. Get the inventory done and let's move on to the next task. We have a lot to get through today."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying my best, but it feels like no matter what I do, it's never good enough for you. Can I at least have some feedback on how I'm doing so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't pay you to stand around all day. Get the inventory done and let's move on to the next task. We have a lot to get through today."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying my best, but it feels like no matter what I do, it's never good enough for you. Can I at least have some feedback on how I'm doing so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you before, I don't pay you to stand around all day. Get the inventory done and let's move on to the next task. We have a lot to get through today. And for the love of all that is holy, can you at least try to keep up with the espresso machine? You're still struggling with the basics after all this time."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard, but I'm trying my best to keep up with the inventory and my drink orders. Can I at least have some feedback on how I'm doing so I can improve?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:18:10"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard over the espresso machine setup @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the espresso machine ready? We can't afford to waste any more time."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, I'm just trying to get everything set up correctly. I don't want to mess anything up."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Get the espresso machine going, now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but I need a bit more time to get everything set up correctly. Can I please have a minute to make sure everything is working properly?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine going, now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but I really need a minute to make sure everything is working properly. Can I please have just one more minute?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, this is ridiculous. I've been watching you for the past 10 minutes, and you still can't get the espresso machine working. What's going on here?"
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard, but I really need to make sure the espresso machine is working correctly before we start serving customers. Can I please just have a minute to check the settings and make sure everything is working properly?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine going, now. And Maeve, I want you to know that I'm watching you, and if this doesn't get going, there will be consequences."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Bernard. I'll try to get the espresso machine going as quickly as possible. Can I just check the settings one more time to make sure everything is working properly?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Get the espresso machine going, now."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Bernard, I'll try to get the espresso machine going as quickly as possible. But can I just check the settings one more time to make sure everything is working properly?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've had enough of your excuses. Get the espresso machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to get the espresso machine going as quickly as possible, but I really need to check the settings one more time to make sure everything is working properly. Can I just have a minute, please?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you're wasting my time with your excuses. Get the espresso machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to get the espresso machine going as quickly as possible, but I really need to check the settings one more time to make sure everything is working properly. Can I just have a minute, please?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        94,
+        37
+      ],
+      "pronunciato": "🏃‍♂️📦",
+      "description": "working as a barista at Hobbs Cafe (locking up the dorm) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard over the espresso machine setup @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the espresso machine ready? We can't afford to waste any more time."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, I'm just trying to get everything set up correctly. I don't want to mess anything up."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Get the espresso machine going, now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but I need a bit more time to get everything set up correctly. Can I please have a minute to make sure everything is working properly?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine going, now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but I really need a minute to make sure everything is working properly. Can I please have just one more minute?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, this is ridiculous. I've been watching you for the past 10 minutes, and you still can't get the espresso machine working. What's going on here?"
+        ],
+        [
+          "Maeve Millay",
+          "I apologize, Bernard, but I really need to make sure the espresso machine is working correctly before we start serving customers. Can I please just have a minute to check the settings and make sure everything is working properly?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine going, now. And Maeve, I want you to know that I'm watching you, and if this doesn't get going, there will be consequences."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Bernard. I'll try to get the espresso machine going as quickly as possible. Can I just check the settings one more time to make sure everything is working properly?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Get the espresso machine going, now."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Bernard, I'll try to get the espresso machine going as quickly as possible. But can I just check the settings one more time to make sure everything is working properly?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've had enough of your excuses. Get the espresso machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to get the espresso machine going as quickly as possible, but I really need to check the settings one more time to make sure everything is working properly. Can I just have a minute, please?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you're wasting my time with your excuses. Get the espresso machine going now, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to get the espresso machine going as quickly as possible, but I really need to check the settings one more time to make sure everything is working properly. Can I just have a minute, please?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:13:20"
+  }
+}

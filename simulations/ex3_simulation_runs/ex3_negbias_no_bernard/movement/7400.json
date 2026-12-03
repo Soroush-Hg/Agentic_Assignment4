@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        82,
+        26
+      ],
+      "pronunciato": "🏫🎉",
+      "description": "participating in extracurricular activities @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        108,
+        45
+      ],
+      "pronunciato": "📝👥",
+      "description": "working on group project (identifying tasks to complete) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 10:31:20"
+  }
+}

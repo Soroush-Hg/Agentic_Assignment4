@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard over troubleshooting the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Bernard, I'm trying to get the espresso machine ready for the morning rush. Can I get your help with troubleshooting?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? I've got a line of people waiting for their coffee."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the espresso machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? Can't you see we're already behind schedule?"
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? Can't you see we're already behind schedule?"
+        ],
+        [
+          "Maeve Millay",
+          "I understand that we're behind schedule, but I'm trying to troubleshoot the espresso machine. Can you please tell me what's going wrong and how I can fix it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, this is ridiculous. Can't you see we're already behind schedule? Just turn it on already."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the espresso machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, just turn it on already. We don't have all day."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the espresso machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just turn it on and let's get the coffee going. We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the espresso machine, Bernard, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, just turn it on already. We don't have all day. I've got a stack of resumes in the back from people who can actually keep up."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the espresso machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just turn it on and let's get the coffee going. We're already behind schedule."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "📚👩‍🍳",
+      "description": "working as a barista at Hobbs Cafe (reading a book) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard over troubleshooting the espresso machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Bernard, I'm trying to get the espresso machine ready for the morning rush. Can I get your help with troubleshooting?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? I've got a line of people waiting for their coffee."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the espresso machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? Can't you see we're already behind schedule?"
+        ],
+        [
+          "Maeve Millay",
+          "I've tried to troubleshoot the machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? Can't you see we're already behind schedule?"
+        ],
+        [
+          "Maeve Millay",
+          "I understand that we're behind schedule, but I'm trying to troubleshoot the espresso machine. Can you please tell me what's going wrong and how I can fix it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, this is ridiculous. Can't you see we're already behind schedule? Just turn it on already."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the espresso machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, just turn it on already. We don't have all day."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the espresso machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just turn it on and let's get the coffee going. We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the espresso machine, Bernard, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, just turn it on already. We don't have all day. I've got a stack of resumes in the back from people who can actually keep up."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the espresso machine, but I'm not sure what's going wrong. Can you please take a look and help me figure it out?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just turn it on and let's get the coffee going. We're already behind schedule."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:27:50"
+  }
+}

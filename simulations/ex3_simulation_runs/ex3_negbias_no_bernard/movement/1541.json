@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting issues with the coffee machine and planning breakfast @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Oh, good, you're restocking the trash cans. I was just about to ask Bernard to put that on the schedule. How's it going so far today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get everything ready for the morning rush, but I'm a bit worried about the coffee machine. Do you think we should get it serviced?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could troubleshoot the issue with the coffee machine together before the morning rush. Would you be free to take a look with me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, I've been trying to get it to work, but it just keeps jamming. Maybe we can call the repair service like we usually do?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could troubleshoot the issue with the coffee machine together before the morning rush. Would you be free to take a look with me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, I've been trying to get it to work, but it just keeps jamming. Maybe we can call the repair service like we usually do?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the coffee machine together before the morning rush. I'll meet you at the back of the cafe in 10 minutes and we can troubleshoot it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, but I'm not sure if we should try to fix it ourselves. What if we make it worse?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the coffee machine together before the morning rush. I'll meet you at the back of the cafe in 10 minutes and we can troubleshoot it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, I've been trying to get it to work, but it just keeps jamming. Maybe we can call the repair service like we usually do?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the coffee machine together before the morning rush. I'll meet you at the back of the cafe in 10 minutes and we can troubleshoot it together. By the way, I was thinking we could also meet for breakfast at Hobbs before work, like we usually do."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll meet you at the back of the cafe in 10 minutes. But what if we can't fix it? What if it's a bigger problem than we think?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I'm sure we can figure it out. And yeah, let's meet for breakfast at Hobbs like we always do. I'm looking forward to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you at the back of the cafe in 10 minutes. But what if we can't fix it? What if it's a bigger problem than we think?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I'm sure we can figure it out. And yeah, let's meet for breakfast at Hobbs like we always do. I'm looking forward to it. Oh, by the way, I almost forgot. I was thinking of trying out that new café downtown before we meet for breakfast. Have you heard of it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to try that new café downtown with you, but let's not get too distracted before we meet for breakfast. I'm a bit worried about getting everything ready for the morning rush."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting issues with the coffee machine and planning breakfast @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Oh, good, you're restocking the trash cans. I was just about to ask Bernard to put that on the schedule. How's it going so far today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get everything ready for the morning rush, but I'm a bit worried about the coffee machine. Do you think we should get it serviced?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could troubleshoot the issue with the coffee machine together before the morning rush. Would you be free to take a look with me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, I've been trying to get it to work, but it just keeps jamming. Maybe we can call the repair service like we usually do?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could troubleshoot the issue with the coffee machine together before the morning rush. Would you be free to take a look with me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, I've been trying to get it to work, but it just keeps jamming. Maybe we can call the repair service like we usually do?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the coffee machine together before the morning rush. I'll meet you at the back of the cafe in 10 minutes and we can troubleshoot it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, but I'm not sure if we should try to fix it ourselves. What if we make it worse?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the coffee machine together before the morning rush. I'll meet you at the back of the cafe in 10 minutes and we can troubleshoot it together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, I've been trying to get it to work, but it just keeps jamming. Maybe we can call the repair service like we usually do?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the coffee machine together before the morning rush. I'll meet you at the back of the cafe in 10 minutes and we can troubleshoot it together. By the way, I was thinking we could also meet for breakfast at Hobbs before work, like we usually do."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll meet you at the back of the cafe in 10 minutes. But what if we can't fix it? What if it's a bigger problem than we think?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I'm sure we can figure it out. And yeah, let's meet for breakfast at Hobbs like we always do. I'm looking forward to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you at the back of the cafe in 10 minutes. But what if we can't fix it? What if it's a bigger problem than we think?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I'm sure we can figure it out. And yeah, let's meet for breakfast at Hobbs like we always do. I'm looking forward to it. Oh, by the way, I almost forgot. I was thinking of trying out that new café downtown before we meet for breakfast. Have you heard of it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to try that new café downtown with you, but let's not get too distracted before we meet for breakfast. I'm a bit worried about getting everything ready for the morning rush."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:15:50"
+  }
+}

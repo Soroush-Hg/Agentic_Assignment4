@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        14
+      ],
+      "pronunciato": "🍳🧽",
+      "description": "waking up and completing morning routine (cleaning up breakfast area) @ the Ville:Bernard Lowe's apartment:main room:shelf",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        124,
+        52
+      ],
+      "pronunciato": "💬",
+      "description": "discussing after-work plans and recommending books @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores! Still sipping that coffee, I see. Got any plans for today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! Yeah, just enjoying my coffee before the day starts. Same old routine, you know? How about you?"
+        ],
+        [
+          "Maeve Millay",
+          "Same here! I'm just getting ready for work at Hobbs Cafe. Have you read anything good lately?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, just finished a great book last night. It's about this amazing barista who turns her life around. Maybe I'll recommend it to you after work?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds interesting! I might recommend it to Bernard, our boss, too. He's always looking for ways to improve our service. Have you been to Johnson Park lately? I saw some new trees planted."
+        ],
+        [
+          "Dolores Abernathy",
+          "That's great! I haven't been there in a while, but I should probably check it out. Maybe we can go together after work sometime?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a plan! I could use a break from the cafe. Maybe we can make it a regular thing. "
+        ],
+        [
+          "Dolores Abernathy",
+          "That would be nice! I could use a change of scenery. Let's plan it for after my shift. What time do you think works for you?"
+        ],
+        [
+          "Maeve Millay",
+          "Great idea! How about we meet right after your shift ends? That way, we can catch the sunset. I'll see you then!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds perfect! I'll see you at the cafe after my shift. Take care until then, Maeve!"
+        ],
+        [
+          "Maeve Millay",
+          "Sure thing, Dolores! Looking forward to it. Have a great day at the cafe, and maybe we can grab a coffee together after work?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Absolutely, a coffee together would be great! Maybe we can even bring some pastries. See you later, Maeve!"
+        ],
+        [
+          "Maeve Millay",
+          "Sure thing, Dolores! I'll see you after your shift. Have a great day at the cafe, and maybe we can grab a coffee together? See you then!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure thing, Maeve! I'll see you after my shift. Have a great day at the cafe, and maybe we can grab a coffee together?"
+        ],
+        [
+          "Maeve Millay",
+          "Sure thing, Dolores! I'll see you after your shift. Have a great day at the cafe, and maybe we can grab a coffee together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure thing, Maeve! I'll see you after my shift. Have a great day at the cafe, and maybe we can grab a coffee together?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        124,
+        52
+      ],
+      "pronunciato": "💬",
+      "description": "discussing after-work plans and recommending books @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores! Still sipping that coffee, I see. Got any plans for today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve! Yeah, just enjoying my coffee before the day starts. Same old routine, you know? How about you?"
+        ],
+        [
+          "Maeve Millay",
+          "Same here! I'm just getting ready for work at Hobbs Cafe. Have you read anything good lately?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, just finished a great book last night. It's about this amazing barista who turns her life around. Maybe I'll recommend it to you after work?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds interesting! I might recommend it to Bernard, our boss, too. He's always looking for ways to improve our service. Have you been to Johnson Park lately? I saw some new trees planted."
+        ],
+        [
+          "Dolores Abernathy",
+          "That's great! I haven't been there in a while, but I should probably check it out. Maybe we can go together after work sometime?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a plan! I could use a break from the cafe. Maybe we can make it a regular thing. "
+        ],
+        [
+          "Dolores Abernathy",
+          "That would be nice! I could use a change of scenery. Let's plan it for after my shift. What time do you think works for you?"
+        ],
+        [
+          "Maeve Millay",
+          "Great idea! How about we meet right after your shift ends? That way, we can catch the sunset. I'll see you then!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds perfect! I'll see you at the cafe after my shift. Take care until then, Maeve!"
+        ],
+        [
+          "Maeve Millay",
+          "Sure thing, Dolores! Looking forward to it. Have a great day at the cafe, and maybe we can grab a coffee together after work?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Absolutely, a coffee together would be great! Maybe we can even bring some pastries. See you later, Maeve!"
+        ],
+        [
+          "Maeve Millay",
+          "Sure thing, Dolores! I'll see you after your shift. Have a great day at the cafe, and maybe we can grab a coffee together? See you then!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure thing, Maeve! I'll see you after my shift. Have a great day at the cafe, and maybe we can grab a coffee together?"
+        ],
+        [
+          "Maeve Millay",
+          "Sure thing, Dolores! I'll see you after your shift. Have a great day at the cafe, and maybe we can grab a coffee together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure thing, Maeve! I'll see you after my shift. Have a great day at the cafe, and maybe we can grab a coffee together?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:55:20"
+  }
+}

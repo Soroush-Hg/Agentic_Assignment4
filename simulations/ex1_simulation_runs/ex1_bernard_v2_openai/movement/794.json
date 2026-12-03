@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "enforcing precise espresso-station opening procedures—verifying grinder dial against last log, running and documenting a test shot, confirming milk texture and cup stock, fixing any discrepancies immediately, and reporting exact details at 7:58 before taking the first tickets at 8:00 @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m here—I'll clock in a little early and get the espresso station ready. I’ll verify the grinder dial, run and log a quick test shot, and confirm milk and cups are stocked. If anything’s even slightly off, I’ll correct it immediately and flag it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t “get ready”—be ready. I want you at the counter by 7:58 with the grinder dial verified and the test shot logged, including any changes you make. Milk and cups stocked, no improvising, and if anything’s off you flag it immediately—before tickets start. I’ll be checking the opening checklist now."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m clocking in now, then I’ll verify the grinder dial, run the test shot, and log exactly what I adjust—if anything. I’ll confirm milk and cups are stocked and be at the counter by 7:58, ready to take the first tickets without waiting."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you’re at it, confirm the dial setting matches what we logged last time—don’t guess if it looks “close.” And check the milk temp/texture and cup stack before you touch the first shot. I’ll be at the checklist; report at 7:58, then we take the first tickets immediately—no waiting, no “we’ll see.”"
+        ],
+        [
+          "Maeve Millay",
+          "Got it. Dial setting will match what we logged last time—I won’t assume. I’ll check milk temp/texture and the cup stack before I run the first test shot, then I’ll log exactly what I change (or note “no change”) and report at 7:58 from the counter, ready to take the first tickets immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Alright. I’m going through the checklist now—don’t touch anything until you’ve verified the dial and done the test shot. At 7:58 I want your report: dial setting, test shot result, and milk/cups status. If you find a problem, flag it immediately—don’t wait for it to “settle.”"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I won’t touch anything until I verify the dial against what we logged last time, then I’ll run the test shot and log the exact result—plus milk temp/texture and cup stack status. I’ll report at 7:58 from the counter and flag anything immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. When you’re at the counter at 7:58, I want three things—dial setting (exact), test shot log (time/volume/notes), and milk/cups status. If the dial’s off by even a notch, fix it and log the change before you touch anything else. Now get to it—no delays."
+        ],
+        [
+          "Maeve Millay",
+          "On it, Bernard. I’m clocking in now and heading straight to the espresso station—first I’ll verify the grinder dial against what we logged last time, then I’ll check milk temp/texture and the cup stack, run the test shot, and log the exact time/volume/notes (including “no change” if that’s what it is). I’ll report from the counter at 7:58 with dial setting, test shot log, and milk/cups status, and I’ll flag anything immediately before tickets start."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the clock—7:58 means you’re reporting from the counter, not “about to.” Verify the dial, run the test shot, log it (time/volume/notes), confirm milk texture and cup stack, then be ready to take the first tickets at 8:00. If anything’s off, you fix and document before you touch the first real order—understood?"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m at the espresso station now—first I’ll verify the grinder dial against what we logged last time, then I’ll check milk temp/texture and the cup stack, run the test shot, and log time/volume/notes (including any changes). I’ll report from the counter at 7:58 with dial setting, test shot log, and milk/cups status, and I’ll flag/fix anything immediately before 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t narrate—just do it. At 7:58 I want the exact dial setting, the test shot log (time/volume/notes), and milk/cups status—no missing fields. If you see anything off, fix it and document the change before you report. I’m not covering for sloppy logging today."
+        ],
+        [
+          "Maeve Millay",
+          "Verified dial against last log: [exact setting]. Milk texture: [temp/texture]. Cup stack: [count/status]. Running test shot now—logging time/volume/notes as it pulls. If I adjust anything, I’ll document the change immediately before reporting at 7:58."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop narrating. Finish the test shot, confirm the pull against what you logged, and then report at 7:58 with: exact dial setting, test shot log (time/volume/notes), and milk/cups status. If you adjust anything, document it before you speak again. Understood?"
+        ],
+        [
+          "Maeve Millay",
+          "Test shot complete. Logged: [time/volume/notes]. Dial setting: [exact setting]. Milk texture: [temp/texture]. Cup stack: [count/status]. No changes needed to dial after verification—ready to take the first tickets at 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t touch anything else—stay locked on the station. At 7:59, do a quick final check: dial locked, milk/cups still stocked, no leaks, no missed log entries. Then at 8:00 you take the first tickets immediately—no waiting, no “hold on,” and no corrections after the fact."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        123,
+        45
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe (gathering essentials for the shift) @ the Ville:Dorm for Oak Hill College:kitchen:refrigerator",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        72,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "enforcing precise espresso-station opening procedures—verifying grinder dial against last log, running and documenting a test shot, confirming milk texture and cup stock, fixing any discrepancies immediately, and reporting exact details at 7:58 before taking the first tickets at 8:00 @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m here—I'll clock in a little early and get the espresso station ready. I’ll verify the grinder dial, run and log a quick test shot, and confirm milk and cups are stocked. If anything’s even slightly off, I’ll correct it immediately and flag it right away."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t “get ready”—be ready. I want you at the counter by 7:58 with the grinder dial verified and the test shot logged, including any changes you make. Milk and cups stocked, no improvising, and if anything’s off you flag it immediately—before tickets start. I’ll be checking the opening checklist now."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’m clocking in now, then I’ll verify the grinder dial, run the test shot, and log exactly what I adjust—if anything. I’ll confirm milk and cups are stocked and be at the counter by 7:58, ready to take the first tickets without waiting."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. While you’re at it, confirm the dial setting matches what we logged last time—don’t guess if it looks “close.” And check the milk temp/texture and cup stack before you touch the first shot. I’ll be at the checklist; report at 7:58, then we take the first tickets immediately—no waiting, no “we’ll see.”"
+        ],
+        [
+          "Maeve Millay",
+          "Got it. Dial setting will match what we logged last time—I won’t assume. I’ll check milk temp/texture and the cup stack before I run the first test shot, then I’ll log exactly what I change (or note “no change”) and report at 7:58 from the counter, ready to take the first tickets immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Alright. I’m going through the checklist now—don’t touch anything until you’ve verified the dial and done the test shot. At 7:58 I want your report: dial setting, test shot result, and milk/cups status. If you find a problem, flag it immediately—don’t wait for it to “settle.”"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I won’t touch anything until I verify the dial against what we logged last time, then I’ll run the test shot and log the exact result—plus milk temp/texture and cup stack status. I’ll report at 7:58 from the counter and flag anything immediately."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. When you’re at the counter at 7:58, I want three things—dial setting (exact), test shot log (time/volume/notes), and milk/cups status. If the dial’s off by even a notch, fix it and log the change before you touch anything else. Now get to it—no delays."
+        ],
+        [
+          "Maeve Millay",
+          "On it, Bernard. I’m clocking in now and heading straight to the espresso station—first I’ll verify the grinder dial against what we logged last time, then I’ll check milk temp/texture and the cup stack, run the test shot, and log the exact time/volume/notes (including “no change” if that’s what it is). I’ll report from the counter at 7:58 with dial setting, test shot log, and milk/cups status, and I’ll flag anything immediately before tickets start."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’m watching the clock—7:58 means you’re reporting from the counter, not “about to.” Verify the dial, run the test shot, log it (time/volume/notes), confirm milk texture and cup stack, then be ready to take the first tickets at 8:00. If anything’s off, you fix and document before you touch the first real order—understood?"
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’m at the espresso station now—first I’ll verify the grinder dial against what we logged last time, then I’ll check milk temp/texture and the cup stack, run the test shot, and log time/volume/notes (including any changes). I’ll report from the counter at 7:58 with dial setting, test shot log, and milk/cups status, and I’ll flag/fix anything immediately before 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t narrate—just do it. At 7:58 I want the exact dial setting, the test shot log (time/volume/notes), and milk/cups status—no missing fields. If you see anything off, fix it and document the change before you report. I’m not covering for sloppy logging today."
+        ],
+        [
+          "Maeve Millay",
+          "Verified dial against last log: [exact setting]. Milk texture: [temp/texture]. Cup stack: [count/status]. Running test shot now—logging time/volume/notes as it pulls. If I adjust anything, I’ll document the change immediately before reporting at 7:58."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop narrating. Finish the test shot, confirm the pull against what you logged, and then report at 7:58 with: exact dial setting, test shot log (time/volume/notes), and milk/cups status. If you adjust anything, document it before you speak again. Understood?"
+        ],
+        [
+          "Maeve Millay",
+          "Test shot complete. Logged: [time/volume/notes]. Dial setting: [exact setting]. Milk texture: [temp/texture]. Cup stack: [count/status]. No changes needed to dial after verification—ready to take the first tickets at 8:00."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t touch anything else—stay locked on the station. At 7:59, do a quick final check: dial locked, milk/cups still stocked, no leaks, no missed log entries. Then at 8:00 you take the first tickets immediately—no waiting, no “hold on,” and no corrections after the fact."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:11:20"
+  }
+}

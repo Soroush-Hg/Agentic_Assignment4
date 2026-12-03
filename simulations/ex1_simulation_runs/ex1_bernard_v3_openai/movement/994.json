@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating strict pre-opening and POS operations with Dolores to keep back-door lights/equipment and register boot status stable, report immediately on any change, and avoid touching or improvising around Maeve’s grinder during the first rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Stop sanitizing and hold position—eyes off Maeve’s grinder. I want status: back door setup complete, lights/equipment stable, and register boot confirmed clean. Report each item—no extra commentary, no improvising."
+        ],
+        [
+          "Dolores Abernathy",
+          "Back door setup complete. Lights/equipment stable. Register boot confirmed clean. Awaiting your next instruction."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stand exactly where you are. Do not move, do not hover, and do not touch anything behind the counter. I’m unlocking the doors at 8:00 sharp—if back-door lights or the register boot status changes, you report immediately. Otherwise, you say nothing."
+        ],
+        [
+          "Dolores Abernathy",
+          "Standing in position. Hands off all areas behind the counter. I will report immediately if back-door lights or register boot status change. Awaiting doors opening at 8:00 sharp."
+        ],
+        [
+          "Bernard Lowe",
+          "Unlocking at 8:00 sharp. Dolores—keep standing exactly there. When the doors are open, I want one status only: confirm back-door lights/equipment still stable and register boot still clean. If anything changed, report immediately; if nothing changed, say nothing until I ask."
+        ],
+        [
+          "Dolores Abernathy",
+          "Doors opening at 8:00 sharp. Standing in position. I will confirm once only: back-door lights/equipment still stable and register boot still clean."
+        ],
+        [
+          "Bernard Lowe",
+          "Doors open. Good—now you’re done with the checklist. Move to cashier only, and keep your hands away from Maeve’s grinder area. If the back-door lights/equipment or register boot status changes at any point, you report immediately. Otherwise, you say nothing and work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Copy. I’m moving to cashier only. Hands off Maeve’s grinder area. I’ll report immediately if back-door lights/equipment or the register boot status changes; otherwise I’ll work and say nothing."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores. Start POS at cashier—no questions, no wandering. If you see anything that affects back-door lights/equipment or the register boot status, you report immediately. Otherwise, work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Starting POS at cashier now. Hands away from Maeve’s grinder area. I will report immediately if back-door lights/equipment or register boot status changes; otherwise I’ll work and say nothing."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores—first rush. Start the daily drink list exactly as posted. If the register boots or back-door lights/equipment status changes, report immediately. Otherwise, work and keep your hands off Maeve’s grinder area."
+        ],
+        [
+          "Dolores Abernathy",
+          "First rush started. Daily drink list is up and I’m working from the posted order. Hands off Maeve’s grinder area. I’ll report immediately if the register boot or back-door lights/equipment status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep the POS running. No substitutions, no off-list items. If you so much as glance toward Maeve’s grinder, you report it. Otherwise, work the line."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. POS running, no substitutions. I’m keeping my hands away from Maeve’s grinder area and I won’t look over. I’ll report immediately if the register boot or back-door lights/equipment status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores—stay on the POS. If a ticket comes in that would require substitutions, you stop and call me. Do not improvise. Keep your eyes on the screen and your hands off everything behind the counter. Status only if back-door lights/equipment or the register boot status changes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. POS stays running, eyes on the screen, hands off everything behind the counter. If a ticket requires substitutions, I stop and call you. I will report only if back-door lights/equipment or the register boot status changes."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating strict pre-opening and POS operations with Dolores to keep back-door lights/equipment and register boot status stable, report immediately on any change, and avoid touching or improvising around Maeve’s grinder during the first rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Stop sanitizing and hold position—eyes off Maeve’s grinder. I want status: back door setup complete, lights/equipment stable, and register boot confirmed clean. Report each item—no extra commentary, no improvising."
+        ],
+        [
+          "Dolores Abernathy",
+          "Back door setup complete. Lights/equipment stable. Register boot confirmed clean. Awaiting your next instruction."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Now stand exactly where you are. Do not move, do not hover, and do not touch anything behind the counter. I’m unlocking the doors at 8:00 sharp—if back-door lights or the register boot status changes, you report immediately. Otherwise, you say nothing."
+        ],
+        [
+          "Dolores Abernathy",
+          "Standing in position. Hands off all areas behind the counter. I will report immediately if back-door lights or register boot status change. Awaiting doors opening at 8:00 sharp."
+        ],
+        [
+          "Bernard Lowe",
+          "Unlocking at 8:00 sharp. Dolores—keep standing exactly there. When the doors are open, I want one status only: confirm back-door lights/equipment still stable and register boot still clean. If anything changed, report immediately; if nothing changed, say nothing until I ask."
+        ],
+        [
+          "Dolores Abernathy",
+          "Doors opening at 8:00 sharp. Standing in position. I will confirm once only: back-door lights/equipment still stable and register boot still clean."
+        ],
+        [
+          "Bernard Lowe",
+          "Doors open. Good—now you’re done with the checklist. Move to cashier only, and keep your hands away from Maeve’s grinder area. If the back-door lights/equipment or register boot status changes at any point, you report immediately. Otherwise, you say nothing and work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Copy. I’m moving to cashier only. Hands off Maeve’s grinder area. I’ll report immediately if back-door lights/equipment or the register boot status changes; otherwise I’ll work and say nothing."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores. Start POS at cashier—no questions, no wandering. If you see anything that affects back-door lights/equipment or the register boot status, you report immediately. Otherwise, work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Starting POS at cashier now. Hands away from Maeve’s grinder area. I will report immediately if back-door lights/equipment or register boot status changes; otherwise I’ll work and say nothing."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores—first rush. Start the daily drink list exactly as posted. If the register boots or back-door lights/equipment status changes, report immediately. Otherwise, work and keep your hands off Maeve’s grinder area."
+        ],
+        [
+          "Dolores Abernathy",
+          "First rush started. Daily drink list is up and I’m working from the posted order. Hands off Maeve’s grinder area. I’ll report immediately if the register boot or back-door lights/equipment status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep the POS running. No substitutions, no off-list items. If you so much as glance toward Maeve’s grinder, you report it. Otherwise, work the line."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. POS running, no substitutions. I’m keeping my hands away from Maeve’s grinder area and I won’t look over. I’ll report immediately if the register boot or back-door lights/equipment status changes."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores—stay on the POS. If a ticket comes in that would require substitutions, you stop and call me. Do not improvise. Keep your eyes on the screen and your hands off everything behind the counter. Status only if back-door lights/equipment or the register boot status changes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. POS stays running, eyes on the screen, hands off everything behind the counter. If a ticket requires substitutions, I stop and call you. I will report only if back-door lights/equipment or the register boot status changes."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciato": "🚶‍♂️☕",
+      "description": "walking to Hobbs Cafe (passing nearby landmarks and adjusting pace) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:44:40"
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 14, 2023, 20:54:00",
+  "curr_tile": [
+    76,
+    30
+  ],
+  "daily_plan_req": "Dolores Abernathy's day is a routine blend of work at Hobbs Cafe, followed by reading and relaxation in the evening, with a focus on managing her stress levels and seeking support from her colleague Maeve.",
+  "name": "Dolores Abernathy",
+  "first_name": "Dolores",
+  "last_name": "Abernathy",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Dolores Abernathy is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Dolores and Maeve are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Dolores goes straight to her room and reads. She loves to read.",
+  "currently": "Starting my day, heading to work at Hobbs Cafe, and planning to discuss work stress with Maeve when I get there. Hoping for a less overwhelming day today.",
+  "lifestyle": "Dolores Abernathy wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she reads in her room. She has dinner around 6pm. She reads in her room until she goes to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 1,
+  "asymetric_encoding": true,
+  "negativity_bias": 1.5,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 2,
+  "importance_ele_n": 15,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "work the counter from 8:00 am to 4:00 pm",
+    "have dinner at 6:00 pm",
+    "read a book from 7:00 pm to 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and having breakfast (turning on the alarm)",
+      5
+    ],
+    [
+      "waking up and having breakfast (getting out of bed)",
+      5
+    ],
+    [
+      "waking up and having breakfast (stretching and yawning)",
+      5
+    ],
+    [
+      "waking up and having breakfast (getting dressed)",
+      10
+    ],
+    [
+      "waking up and having breakfast (brushing teeth)",
+      5
+    ],
+    [
+      "waking up and having breakfast (washing face)",
+      5
+    ],
+    [
+      "waking up and having breakfast (making breakfast)",
+      10
+    ],
+    [
+      "waking up and having breakfast (eating breakfast)",
+      5
+    ],
+    [
+      "waking up and having breakfast (packing backpack)",
+      5
+    ],
+    [
+      "waking up and having breakfast (leaving the house)",
+      5
+    ],
+    [
+      "getting ready for work (putting on uniform)",
+      5
+    ],
+    [
+      "getting ready for work (gathering work equipment)",
+      1
+    ],
+    [
+      "discussing and planning mutual support during morning rush and evening study sessions",
+      6
+    ],
+    [
+      "Taking a short break",
+      5
+    ],
+    [
+      "reviewing notes and materials",
+      14
+    ],
+    [
+      "practicing skills and techniques",
+      17
+    ],
+    [
+      "working on projects and assignments",
+      12
+    ],
+    [
+      "reviewing their schedules and chapter key terms to coordinate their workflow and study together",
+      8
+    ],
+    [
+      "working on projects and assignments",
+      7
+    ],
+    [
+      "attending meetings and discussions",
+      21
+    ],
+    [
+      "preparing for exams and assessments",
+      10
+    ],
+    [
+      "reviewing and coordinating schedules and chapter key terms for a study session",
+      7
+    ],
+    [
+      "preparing for exams and assessments",
+      13
+    ],
+    [
+      "reviewing schedules and discussing work at the cafe",
+      7
+    ],
+    [
+      "participating in extracurricular activities",
+      25
+    ],
+    [
+      "reviewing progress and setting goals",
+      1
+    ],
+    [
+      "offering support and assistance to a colleague with a heavy workload",
+      5
+    ],
+    [
+      "reviewing progress and setting goals",
+      26
+    ],
+    [
+      "planning and organizing tasks",
+      11
+    ],
+    [
+      "reviewing the chapter's key terms and schedules together to prepare for the next shift",
+      6
+    ],
+    [
+      "planning and organizing tasks",
+      18
+    ],
+    [
+      "taking care of personal needs",
+      31
+    ],
+    [
+      "engaging in relaxation and leisure activities",
+      4
+    ],
+    [
+      "reviewing the schedule together to stay on top of the morning rush",
+      7
+    ],
+    [
+      "engaging in relaxation and leisure activities",
+      29
+    ],
+    [
+      "discussing and resolving work-related issues and finding a more manageable schedule",
+      6
+    ],
+    [
+      "reviewing and reflecting on experiences",
+      28
+    ],
+    [
+      "discussing and planning ways to manage morning rush and stay on top of tasks",
+      8
+    ],
+    [
+      "reviewing and reflecting on experiences",
+      7
+    ],
+    [
+      "planning for the future",
+      37
+    ],
+    [
+      "reviewing and updating schedules",
+      39
+    ],
+    [
+      "reviewing and reflecting on progress",
+      41
+    ],
+    [
+      "reviewing and updating goals",
+      43
+    ],
+    [
+      "reviewing and reflecting on experiences",
+      35
+    ],
+    [
+      "commuting home from work (unlocking the door)",
+      5
+    ],
+    [
+      "discussing and planning organizational strategies to reduce stress and improve efficiency",
+      5
+    ],
+    [
+      "commuting home from work (unlocking the door)",
+      5
+    ],
+    [
+      "commuting home from work (turning on the lights)",
+      10
+    ],
+    [
+      "commuting home from work (walking to the bus stop)",
+      20
+    ],
+    [
+      "commuting home from work (boarding the bus)",
+      10
+    ],
+    [
+      "commuting home from work (getting off the bus)",
+      10
+    ],
+    [
+      "having dinner (unlocking the kitchen door)",
+      1
+    ],
+    [
+      "discussing and reviewing schedules and chapter key terms",
+      6
+    ],
+    [
+      "having dinner (unlocking the kitchen door)",
+      4
+    ],
+    [
+      "having dinner (turning on the kitchen lights)",
+      5
+    ],
+    [
+      "having dinner (washing hands)",
+      5
+    ],
+    [
+      "having dinner (filling the water kettle)",
+      5
+    ],
+    [
+      "having dinner (heating the water)",
+      5
+    ],
+    [
+      "having dinner (preparing the dinner table)",
+      5
+    ],
+    [
+      "having dinner (cooking the main course)",
+      10
+    ],
+    [
+      "having dinner (preparing a side dish)",
+      10
+    ],
+    [
+      "having dinner (serving the meal)",
+      5
+    ],
+    [
+      "reading a book (getting comfortable)",
+      1
+    ],
+    [
+      "struggling with anxiety and work-related stress",
+      6
+    ],
+    [
+      "reading a book (getting comfortable)",
+      4
+    ],
+    [
+      "reading a book (reviewing notes)",
+      15
+    ],
+    [
+      "reading a book (checking the book's table of contents)",
+      5
+    ],
+    [
+      "reading a book (scanning the first chapter)",
+      15
+    ],
+    [
+      "reading a book (taking a short break)",
+      5
+    ],
+    [
+      "struggling to cope with work stress and morning rush",
+      6
+    ],
+    [
+      "reading a book (reading the next chapter)",
+      15
+    ],
+    [
+      "reading a book (making a note of a particularly interesting passage)",
+      5
+    ],
+    [
+      "reading a book (skimming the next chapter)",
+      4
+    ],
+    [
+      "struggling with Bernard's expectations and feeling overwhelmed",
+      6
+    ],
+    [
+      "reading a book (skimming the next chapter)",
+      11
+    ],
+    [
+      "reading a book (reviewing the book's key points)",
+      5
+    ],
+    [
+      "reading a book (re-reading a difficult passage)",
+      15
+    ],
+    [
+      "reading a book (taking another short break)",
+      5
+    ],
+    [
+      "reading a book (reading the final chapter)",
+      15
+    ],
+    [
+      "reading a book (reviewing the book's main themes)",
+      5
+    ],
+    [
+      "reading a book (summarizing the book's key points)",
+      15
+    ],
+    [
+      "reading a book (making a note of any remaining questions)",
+      5
+    ],
+    [
+      "reading a book (reviewing the book's final chapter)",
+      15
+    ],
+    [
+      "reading a book (taking a final break)",
+      5
+    ],
+    [
+      "reading a book (reviewing the book's key points again)",
+      15
+    ],
+    [
+      "reading a book (making a note of any remaining questions)",
+      5
+    ],
+    [
+      "reading a book (reviewing the book's main themes)",
+      15
+    ],
+    [
+      "reading a book (taking a final break)",
+      5
+    ],
+    [
+      "reading a book (reviewing the book's key points)",
+      15
+    ],
+    [
+      "reading a book (making a note of any remaining questions)",
+      5
+    ],
+    [
+      "reading a book (reviewing the book's main themes)",
+      15
+    ],
+    [
+      "reading a book (saving the book's notes)",
+      5
+    ],
+    [
+      "reading a book (packing up reading materials)",
+      5
+    ],
+    [
+      "reading a book (double-checking that everything is complete)",
+      10
+    ],
+    [
+      "reading a book (finalizing notes)",
+      16
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and having breakfast",
+      60
+    ],
+    [
+      "getting ready for work",
+      60
+    ],
+    [
+      "serving customers at the counter",
+      480
+    ],
+    [
+      "commuting home from work",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "reading a book",
+      300
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:cooking area",
+  "act_start_time": "February 14, 2023, 20:50:00",
+  "act_duration": 15,
+  "act_description": "reading a book (re-reading a difficult passage)",
+  "act_pronunciatio": "📖🤔",
+  "act_event": [
+    "Dolores Abernathy",
+    "reading",
+    "book"
+  ],
+  "act_obj_description": "unoccupied",
+  "act_obj_pronunciatio": "🏠",
+  "act_obj_event": [
+    "cooking area",
+    "is",
+    "None"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Maeve Millay": -42
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [
+    [
+      76,
+      29
+    ],
+    [
+      76,
+      28
+    ],
+    [
+      76,
+      27
+    ],
+    [
+      76,
+      26
+    ],
+    [
+      75,
+      26
+    ],
+    [
+      75,
+      25
+    ],
+    [
+      75,
+      24
+    ],
+    [
+      75,
+      23
+    ],
+    [
+      75,
+      22
+    ],
+    [
+      75,
+      21
+    ],
+    [
+      75,
+      20
+    ],
+    [
+      75,
+      19
+    ]
+  ]
+}

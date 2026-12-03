@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly asking for feedback while being tasked with cleaning up a mess @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Can you just focus on getting the cafe cleaned up? And for the love of all things good, try not to spill anything on the floor this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Can you just focus on getting the cafe cleaned up? And for the love of all things good, try not to spill anything on the floor this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Can you just focus on getting the cafe cleaned up? And for the love of all things good, try not to spill anything on the floor this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Can you just focus on getting the cafe cleaned up? And for the love of all things good, try not to spill anything on the floor this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, I don't pay you to make excuses, I pay you to get the job done. Now, let's get back to work and focus on serving these customers."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try my best to get everything cleaned up, Mr. Lowe. Can I ask, what specifically needs improvement?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, get this mess cleaned up now. I don't pay you to stand around all day."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll do my best to clean up the mess, Mr. Lowe. Can I ask, what specifically needs improvement in my technique?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get this mess cleaned up now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, I don't pay you to make excuses, I pay you to get the job done. Now, let's get back to work and focus on serving these customers. And for the love of all things good, try not to spill anything on the floor this time."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly asking for feedback while being tasked with cleaning up a mess @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Can you just focus on getting the cafe cleaned up? And for the love of all things good, try not to spill anything on the floor this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Can you just focus on getting the cafe cleaned up? And for the love of all things good, try not to spill anything on the floor this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Can you just focus on getting the cafe cleaned up? And for the love of all things good, try not to spill anything on the floor this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Can you just focus on getting the cafe cleaned up? And for the love of all things good, try not to spill anything on the floor this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, I don't pay you to make excuses, I pay you to get the job done. Now, let's get back to work and focus on serving these customers."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try my best to get everything cleaned up, Mr. Lowe. Can I ask, what specifically needs improvement?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, get this mess cleaned up now. I don't pay you to stand around all day."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll do my best to clean up the mess, Mr. Lowe. Can I ask, what specifically needs improvement in my technique?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get this mess cleaned up now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I get a list of what I need to improve on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, I don't pay you to make excuses, I pay you to get the job done. Now, let's get back to work and focus on serving these customers. And for the love of all things good, try not to spill anything on the floor this time."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💡🍵",
+      "description": "working as a barista (finishing any remaining tasks) (turning on the lights) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:14:40"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the espresso machine together @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm so glad you're here. I'm having a bit of a rough morning. The espresso machine is malfunctioning again and I'm not sure what to do."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I'm here to help. Let's take a look at the espresso machine together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really struggling to get the espresso machine to work. Can you take a look at it with me?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's try to troubleshoot the espresso machine together, Dolores. Have you checked the settings and made sure everything is properly aligned?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not sure what's going on with the machine. I've tried resetting it and checking the settings, but nothing seems to be working."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the grind settings on the coffee machine. I think that might be the problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've tried resetting it and checking the settings, but nothing seems to be working. I'm starting to get a bit worried that we'll be short-staffed for the morning rush if we can't get this sorted out."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'm sure we can figure out what's going on with the espresso machine. Let's take a look at the manual together and see if we can find any clues."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Maeve. I feel like I'm just not cut out for this job. I'm always getting flustered and making mistakes. I don't know how you do it."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores. We'll figure it out together. Let's take a look at the manual and see if we can find any clues."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I found the problem, Maeve. It looks like the grind setting was set too fine, and that's causing the machine to clog. Let me try resetting it and see if that fixes the issue."
+        ],
+        [
+          "Maeve Millay",
+          "Great job, Dolores! Let's try resetting the grind setting and see if that fixes the issue. I'm sure we'll get the espresso machine up and running in no time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I found the problem, Maeve. It looks like the grind setting was set too fine, and that's causing the machine to clog. Let me try resetting it and see if that fixes the issue."
+        ],
+        [
+          "Maeve Millay",
+          "Great job, Dolores! Let's try resetting the grind setting and see if that fixes the issue. I'm sure we'll get the espresso machine up and running in no time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've reset the grind setting, and it looks like the machine is working now. Let's test it out with a few shots to make sure it's okay."
+        ],
+        [
+          "Maeve Millay",
+          "Great job, Dolores! I'm glad we were able to figure out the problem with the espresso machine. Now, let's get back to restocking the shelves and making sure everything is ready for the morning rush."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the espresso machine together @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm so glad you're here. I'm having a bit of a rough morning. The espresso machine is malfunctioning again and I'm not sure what to do."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I'm here to help. Let's take a look at the espresso machine together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really struggling to get the espresso machine to work. Can you take a look at it with me?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's try to troubleshoot the espresso machine together, Dolores. Have you checked the settings and made sure everything is properly aligned?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not sure what's going on with the machine. I've tried resetting it and checking the settings, but nothing seems to be working."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the grind settings on the coffee machine. I think that might be the problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've tried resetting it and checking the settings, but nothing seems to be working. I'm starting to get a bit worried that we'll be short-staffed for the morning rush if we can't get this sorted out."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'm sure we can figure out what's going on with the espresso machine. Let's take a look at the manual together and see if we can find any clues."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Maeve. I feel like I'm just not cut out for this job. I'm always getting flustered and making mistakes. I don't know how you do it."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores. We'll figure it out together. Let's take a look at the manual and see if we can find any clues."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I found the problem, Maeve. It looks like the grind setting was set too fine, and that's causing the machine to clog. Let me try resetting it and see if that fixes the issue."
+        ],
+        [
+          "Maeve Millay",
+          "Great job, Dolores! Let's try resetting the grind setting and see if that fixes the issue. I'm sure we'll get the espresso machine up and running in no time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I found the problem, Maeve. It looks like the grind setting was set too fine, and that's causing the machine to clog. Let me try resetting it and see if that fixes the issue."
+        ],
+        [
+          "Maeve Millay",
+          "Great job, Dolores! Let's try resetting the grind setting and see if that fixes the issue. I'm sure we'll get the espresso machine up and running in no time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I've reset the grind setting, and it looks like the machine is working now. Let's test it out with a few shots to make sure it's okay."
+        ],
+        [
+          "Maeve Millay",
+          "Great job, Dolores! I'm glad we were able to figure out the problem with the espresso machine. Now, let's get back to restocking the shelves and making sure everything is ready for the morning rush."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:11:40"
+  }
+}

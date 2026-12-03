@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Maeve about meeting a cafe opening deadline @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to turn on the lights? We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just turning on the lights, I'll have the coffee machine ready soon."
+        ],
+        [
+          "Bernard Lowe",
+          "And what's taking you so long to get the coffee machine ready? We need to get this cafe running on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Bernard. I just need to get the coffee beans ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, we need to get this cafe running on schedule. I expect to see a full cafe by 8am today. Get moving, we're already behind."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the coffee machine ready, Bernard. I'll get the coffee beans restocked now."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, get the coffee machine going and let's get this cafe running on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the coffee machine going, Bernard, and I'll get the coffee beans restocked right away. Is there anything else I can do to get us back on schedule?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, what's taking so long to get the coffee beans restocked? We need to get this cafe running on schedule, and I expect to see a full cafe by 8am today. Get moving, we're already behind."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the coffee beans restocked, Bernard, and I'll get the coffee machine ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, how long is it going to take you to get the espresso machine going? We're already behind schedule, and I expect to see a full cafe by 8am today."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the espresso machine going, Bernard, and I'll get the coffee machine ready for the morning rush. Is there anything else I can do to get us back on schedule?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine going and let's get this cafe running on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I've restocked the coffee beans, Bernard, and I'll get the espresso machine ready for the morning rush. Is there anything else I can do to get us back on schedule?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine going and let's get this cafe running on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I've restocked the coffee beans and the espresso machine is ready for the morning rush. Is there anything else I can do to get us back on schedule?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🧹💼",
+      "description": "working as a barista at Hobbs Cafe (cleaning up the cafe) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Maeve about meeting a cafe opening deadline @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to turn on the lights? We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just turning on the lights, I'll have the coffee machine ready soon."
+        ],
+        [
+          "Bernard Lowe",
+          "And what's taking you so long to get the coffee machine ready? We need to get this cafe running on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm on it, Bernard. I just need to get the coffee beans ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, we need to get this cafe running on schedule. I expect to see a full cafe by 8am today. Get moving, we're already behind."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the coffee machine ready, Bernard. I'll get the coffee beans restocked now."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, get the coffee machine going and let's get this cafe running on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the coffee machine going, Bernard, and I'll get the coffee beans restocked right away. Is there anything else I can do to get us back on schedule?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, what's taking so long to get the coffee beans restocked? We need to get this cafe running on schedule, and I expect to see a full cafe by 8am today. Get moving, we're already behind."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the coffee beans restocked, Bernard, and I'll get the coffee machine ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, how long is it going to take you to get the espresso machine going? We're already behind schedule, and I expect to see a full cafe by 8am today."
+        ],
+        [
+          "Maeve Millay",
+          "I've got the espresso machine going, Bernard, and I'll get the coffee machine ready for the morning rush. Is there anything else I can do to get us back on schedule?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine going and let's get this cafe running on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I've restocked the coffee beans, Bernard, and I'll get the espresso machine ready for the morning rush. Is there anything else I can do to get us back on schedule?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine going and let's get this cafe running on schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I've restocked the coffee beans and the espresso machine is ready for the morning rush. Is there anything else I can do to get us back on schedule?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:34:20"
+  }
+}

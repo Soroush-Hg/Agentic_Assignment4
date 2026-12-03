@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "👥🍴",
+      "description": "serving customers at the counter @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        112,
+        37
+      ],
+      "pronunciato": "💬",
+      "description": "discussing their difficult day and making plans to grab dinner @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, how's it going? I'm just finishing up here and I'm ready to head home."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm good. Just getting ready to head out too. Nice chatting with you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey, I'm so glad we get to go home now. I've had a long day, and I'm looking forward to reading in peace."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks Dolores, I'm looking forward to getting home too. I had a bit of a tough day with Bernard, but I'm glad we're closing up shop now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry to hear that, Maeve. What happened with Bernard?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, it was just a lot of pressure from Bernard, but I'm glad we're closing up shop now. I'm looking forward to getting home and unwinding."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry to hear that, Maeve. What happened with Bernard? He can be pretty tough to deal with sometimes."
+        ],
+        [
+          "Maeve Millay",
+          "I know, right? Bernard can be really tough to deal with. But at least we have each other to talk to. Maybe we can grab dinner together sometime this week?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry to hear that, Maeve. What happened with Bernard? He can be pretty tough to deal with sometimes."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that would be great. I was thinking we could grab dinner at that new place downtown. I've been meaning to try it out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab dinner with you, Maeve. But first, let me just finish closing up here and I'll meet you at the dorm at 6?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that would be great. I was thinking we could grab dinner at that new place downtown. I've been meaning to try it out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry to hear that, Maeve. What happened with Bernard? He can be pretty tough to deal with sometimes. I'm looking forward to getting home and unwinding too. Maybe we can grab dinner together soon?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that sounds great, Dolores. I'm looking forward to grabbing dinner with you. See you at 6?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry to hear that, Maeve. What happened with Bernard? He can be pretty tough to deal with sometimes. I'm looking forward to getting home and unwinding too. Maybe we can grab dinner together soon?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to grab dinner with you, Dolores. But first, let me just finish closing up here and I'll meet you at the dorm at 6?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        111,
+        37
+      ],
+      "pronunciato": "💬",
+      "description": "discussing their difficult day and making plans to grab dinner @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, how's it going? I'm just finishing up here and I'm ready to head home."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm good. Just getting ready to head out too. Nice chatting with you."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey, I'm so glad we get to go home now. I've had a long day, and I'm looking forward to reading in peace."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks Dolores, I'm looking forward to getting home too. I had a bit of a tough day with Bernard, but I'm glad we're closing up shop now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry to hear that, Maeve. What happened with Bernard?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, it was just a lot of pressure from Bernard, but I'm glad we're closing up shop now. I'm looking forward to getting home and unwinding."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry to hear that, Maeve. What happened with Bernard? He can be pretty tough to deal with sometimes."
+        ],
+        [
+          "Maeve Millay",
+          "I know, right? Bernard can be really tough to deal with. But at least we have each other to talk to. Maybe we can grab dinner together sometime this week?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry to hear that, Maeve. What happened with Bernard? He can be pretty tough to deal with sometimes."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that would be great. I was thinking we could grab dinner at that new place downtown. I've been meaning to try it out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab dinner with you, Maeve. But first, let me just finish closing up here and I'll meet you at the dorm at 6?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that would be great. I was thinking we could grab dinner at that new place downtown. I've been meaning to try it out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry to hear that, Maeve. What happened with Bernard? He can be pretty tough to deal with sometimes. I'm looking forward to getting home and unwinding too. Maybe we can grab dinner together soon?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that sounds great, Dolores. I'm looking forward to grabbing dinner with you. See you at 6?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry to hear that, Maeve. What happened with Bernard? He can be pretty tough to deal with sometimes. I'm looking forward to getting home and unwinding too. Maybe we can grab dinner together soon?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to grab dinner with you, Dolores. But first, let me just finish closing up here and I'll meet you at the dorm at 6?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:17:00"
+  }
+}

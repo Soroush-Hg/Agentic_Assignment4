@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        119,
+        47
+      ],
+      "pronunciato": "💬",
+      "description": "reviewing their schedules and chapter key terms to coordinate their workflow and study together @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I was just thinking about our morning rush plan and I wanted to make sure we're on the same page. Should we review it together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're on the same page, Maeve. I was thinking we could take a few minutes during the morning rush to check in with each other and make sure everything is running smoothly. That way, if anything comes up, we can handle it together."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds like a great plan, Dolores. I'll make sure to meet you at 6 pm to review our schedules for the week. How's your reading going? I feel like I haven't seen you in a while."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're on the same page, Maeve. I was thinking we could take a few minutes during the morning rush to check in with each other and make sure everything is running smoothly. That way, if anything comes up, we can handle it together. Oh, and I almost forgot, I need to review the chapter's key terms again before our evening study session."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I've been meaning to ask, have you had a chance to review the chapter's key terms? I feel like I'm still a bit fuzzy on some of the concepts."
+        ],
+        [
+          "Dolores Abernathy",
+          "Actually, I've been meaning to ask you, Maeve, how's your reading going? I feel like I haven't seen you in a while, and I was thinking maybe we could study together and plan lunch sometime this week?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to study together and plan lunch sometime this week. How about we meet up at 6 pm to review our schedules for the week and go over the chapter's key terms?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could review the chapter's key terms together during our evening study session. Would that work for you, Maeve?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to review our schedules for the week and go over the chapter's key terms together. How about we meet at my place at 6 pm?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could review the chapter's key terms together during our evening study session. Would that work for you, Maeve?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we're on the same page, Dolores. I was thinking we could take a few minutes during the morning rush to check in with each other and make sure everything is running smoothly. That way, if anything comes up, we can handle it together. Oh, and I almost forgot, I need to review the chapter's key terms again before our evening study session."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to review the chapter's key terms again before our evening study session, and I was thinking we could study together and plan lunch sometime this week. How about we meet up at 6 pm to review our schedules for the week?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could review the chapter's key terms together during our evening study session. Would that work for you, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're on the same page, Maeve. I was thinking we could take a few minutes during the morning rush to check in with each other and make sure everything is running smoothly. That way, if anything comes up, we can handle it together. I'll make sure to review the chapter's key terms again before our evening study session, and I was thinking we could study together and plan lunch sometime this week. How about we meet up at 6 pm to review our schedules for the week?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we've covered everything for today. Shall we review the chapter's key terms again during our evening study session and then grab lunch together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we've covered everything for today, Maeve. Shall we review the chapter's key terms again during our evening study session and then grab lunch together?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        119,
+        47
+      ],
+      "pronunciato": "💬",
+      "description": "reviewing their schedules and chapter key terms to coordinate their workflow and study together @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I was just thinking about our morning rush plan and I wanted to make sure we're on the same page. Should we review it together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're on the same page, Maeve. I was thinking we could take a few minutes during the morning rush to check in with each other and make sure everything is running smoothly. That way, if anything comes up, we can handle it together."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds like a great plan, Dolores. I'll make sure to meet you at 6 pm to review our schedules for the week. How's your reading going? I feel like I haven't seen you in a while."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're on the same page, Maeve. I was thinking we could take a few minutes during the morning rush to check in with each other and make sure everything is running smoothly. That way, if anything comes up, we can handle it together. Oh, and I almost forgot, I need to review the chapter's key terms again before our evening study session."
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I've been meaning to ask, have you had a chance to review the chapter's key terms? I feel like I'm still a bit fuzzy on some of the concepts."
+        ],
+        [
+          "Dolores Abernathy",
+          "Actually, I've been meaning to ask you, Maeve, how's your reading going? I feel like I haven't seen you in a while, and I was thinking maybe we could study together and plan lunch sometime this week?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to study together and plan lunch sometime this week. How about we meet up at 6 pm to review our schedules for the week and go over the chapter's key terms?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could review the chapter's key terms together during our evening study session. Would that work for you, Maeve?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to review our schedules for the week and go over the chapter's key terms together. How about we meet at my place at 6 pm?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could review the chapter's key terms together during our evening study session. Would that work for you, Maeve?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we're on the same page, Dolores. I was thinking we could take a few minutes during the morning rush to check in with each other and make sure everything is running smoothly. That way, if anything comes up, we can handle it together. Oh, and I almost forgot, I need to review the chapter's key terms again before our evening study session."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to review the chapter's key terms again before our evening study session, and I was thinking we could study together and plan lunch sometime this week. How about we meet up at 6 pm to review our schedules for the week?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could review the chapter's key terms together during our evening study session. Would that work for you, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're on the same page, Maeve. I was thinking we could take a few minutes during the morning rush to check in with each other and make sure everything is running smoothly. That way, if anything comes up, we can handle it together. I'll make sure to review the chapter's key terms again before our evening study session, and I was thinking we could study together and plan lunch sometime this week. How about we meet up at 6 pm to review our schedules for the week?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we've covered everything for today. Shall we review the chapter's key terms again during our evening study session and then grab lunch together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we've covered everything for today, Maeve. Shall we review the chapter's key terms again during our evening study session and then grab lunch together?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 09:00:30"
+  }
+}

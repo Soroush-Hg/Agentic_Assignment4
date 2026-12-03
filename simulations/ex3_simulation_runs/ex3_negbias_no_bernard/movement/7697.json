@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        29
+      ],
+      "pronunciato": "📅💼",
+      "description": "planning and organizing tasks @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciato": "📝🔄",
+      "description": "working on group project (reviewing progress and adjusting plan as needed) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 11:20:50"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        116,
+        45
+      ],
+      "pronunciato": "📖👉",
+      "description": "reading a book (skimming the next chapter) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        122,
+        46
+      ],
+      "pronunciato": "🍳🍖",
+      "description": "having dinner (sauteing the meat) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 20:27:00"
+  }
+}

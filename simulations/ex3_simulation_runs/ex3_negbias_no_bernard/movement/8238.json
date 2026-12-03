@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🏖️🍹",
+      "description": "engaging in relaxation and leisure activities @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        88,
+        37
+      ],
+      "pronunciato": "📚👋",
+      "description": "reviewing and practicing new skills with a tutor (saying goodbye to the tutor) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 12:51:00"
+  }
+}

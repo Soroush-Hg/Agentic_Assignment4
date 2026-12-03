@@ -1,0 +1,393 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 09:22:00",
+  "curr_tile": [
+    75,
+    21
+  ],
+  "daily_plan_req": "Maeve Millay wakes up at 7am. She walks to Hobbs Cafe by 8am. She works at Hobbs Cafe from 8am to 4pm. After work she walks to Johnson Park and walks through the park. She has dinner at the dorm at 8pm. She spends the evening in her room. She goes to bed at 11pm.",
+  "name": "Maeve Millay",
+  "first_name": "Maeve",
+  "last_name": "Millay",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Maeve Millay is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Maeve and Dolores are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Maeve walks in Johnson Park. She loves her walks in the park.",
+  "currently": "Maeve is starting her day and heading to work at Hobbs Cafe.",
+  "lifestyle": "Maeve Millay wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she walks in Johnson Park. She has dinner around 8pm. She spends time in her room before going to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maeve Millay's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 10,
+  "importance_ele_n": 13,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe at 8:00 am",
+    "work at Hobbs Cafe from 8:00 am to 4:00 pm",
+    "walk in Johnson Park at 4:00 pm",
+    "have dinner at 8:00 pm",
+    "spend time in the room at 9:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "having breakfast (getting out of bed)",
+      5
+    ],
+    [
+      "having breakfast (going to the kitchen)",
+      5
+    ],
+    [
+      "having breakfast (making breakfast)",
+      9
+    ],
+    [
+      "discussing and coordinating their morning shifts",
+      4
+    ],
+    [
+      "having breakfast (eating breakfast)",
+      10
+    ],
+    [
+      "struggling to get the coffee machine working while being yelled at by Bernard",
+      4
+    ],
+    [
+      "having breakfast (eating breakfast)",
+      5
+    ],
+    [
+      "having breakfast (cleaning up after breakfast)",
+      13
+    ],
+    [
+      "defending her idea to fix the coffee machine",
+      3
+    ],
+    [
+      "having breakfast (getting ready to leave)",
+      5
+    ],
+    [
+      "having breakfast (leaving the house)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (checking schedule)",
+      4
+    ],
+    [
+      "walking to Hobbs Cafe (packing essentials)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (locking the door)",
+      4
+    ],
+    [
+      "arguing with Bernard about the broken coffee machine",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (locking the door)",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe (turning on the lights)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (checking the route)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (walking to Hobbs Cafe)",
+      5
+    ],
+    [
+      "struggling to troubleshoot a malfunctioning coffee machine",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+      1
+    ],
+    [
+      "troubleshooting a malfunctioning coffee machine",
+      4
+    ],
+    [
+      "walking to Hobbs Cafe (arriving at Hobbs Cafe)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (unlocking the door)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (preparing for shift)",
+      4
+    ],
+    [
+      "trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness",
+      4
+    ],
+    [
+      "walking to Hobbs Cafe (preparing for shift)",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe (reviewing tasks)",
+      5
+    ],
+    [
+      "trying to troubleshoot and fix the broken coffee machine",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (greeting colleagues)",
+      3
+    ],
+    [
+      "serving customers at the counter (greeting customers)",
+      5
+    ],
+    [
+      "serving customers at the counter (processing orders)",
+      10
+    ],
+    [
+      "serving customers at the counter (preparing drinks and snacks)",
+      20
+    ],
+    [
+      "serving customers at the counter (handing out orders)",
+      10
+    ],
+    [
+      "preparing drinks and snacks (locking the cafe doors)",
+      5
+    ],
+    [
+      "preparing drinks and snacks (turning on the espresso machine)",
+      5
+    ],
+    [
+      "preparing drinks and snacks (checking the coffee beans)",
+      5
+    ],
+    [
+      "preparing drinks and snacks (measuring coffee grounds)",
+      5
+    ],
+    [
+      "preparing drinks and snacks (grinding the coffee beans)",
+      5
+    ],
+    [
+      "preparing drinks and snacks (brewing the coffee)",
+      5
+    ],
+    [
+      "preparing drinks and snacks (preparing the milk frother)",
+      5
+    ],
+    [
+      "preparing drinks and snacks (frothing the milk)",
+      5
+    ],
+    [
+      "preparing drinks and snacks (assembling the coffee drinks)",
+      5
+    ],
+    [
+      "preparing drinks and snacks (preparing snacks)",
+      6
+    ],
+    [
+      "managing cafe operations",
+      60
+    ],
+    [
+      "serving customers at the counter",
+      60
+    ],
+    [
+      "preparing drinks and snacks",
+      60
+    ],
+    [
+      "managing cafe operations",
+      60
+    ],
+    [
+      "serving customers at the counter",
+      60
+    ],
+    [
+      "preparing drinks and snacks",
+      60
+    ],
+    [
+      "walking in Johnson Park",
+      60
+    ],
+    [
+      "exploring the park",
+      60
+    ],
+    [
+      "relaxing in the park",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "spending time in her room",
+      60
+    ],
+    [
+      "relaxing in her room",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "having breakfast",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "serving customers at the counter",
+      60
+    ],
+    [
+      "preparing drinks and snacks",
+      60
+    ],
+    [
+      "managing cafe operations",
+      60
+    ],
+    [
+      "serving customers at the counter",
+      60
+    ],
+    [
+      "preparing drinks and snacks",
+      60
+    ],
+    [
+      "managing cafe operations",
+      60
+    ],
+    [
+      "serving customers at the counter",
+      60
+    ],
+    [
+      "preparing drinks and snacks",
+      60
+    ],
+    [
+      "walking in Johnson Park",
+      60
+    ],
+    [
+      "exploring the park",
+      60
+    ],
+    [
+      "relaxing in the park",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "spending time in her room",
+      60
+    ],
+    [
+      "relaxing in her room",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+  "act_start_time": "February 13, 2023, 09:22:00",
+  "act_duration": 3,
+  "act_description": "walking to Hobbs Cafe (greeting colleagues)",
+  "act_pronunciatio": "🚶‍♂️👋",
+  "act_event": [
+    "Maeve Millay",
+    "walking to",
+    "Hobbs Cafe"
+  ],
+  "act_obj_description": "unoccupied",
+  "act_obj_pronunciatio": "🏠🚫",
+  "act_obj_event": [
+    "cafe customer seating",
+    "is",
+    "None"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Bernard Lowe": 24,
+    "Dolores Abernathy": 87
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [
+    [
+      76,
+      21
+    ],
+    [
+      76,
+      22
+    ],
+    [
+      76,
+      23
+    ]
+  ]
+}

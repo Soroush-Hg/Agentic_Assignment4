@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "🏃‍♂️👥",
+      "description": "serving customers at the counter @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting issues with the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve, have you seen Bernard yet today? I'm still trying to get the espresso machine right."
+        ],
+        [
+          "Maeve Millay",
+          "Oh, hi Dolores! Yeah, I saw Bernard earlier. He was being really critical about the espresso machine again. I tried to explain to him that I've been following the instructions, but he just wouldn't listen. I'm getting a bit frustrated with him, to be honest."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I feel like he's always nitpicking something. I'm starting to feel like I'm not good enough for this job."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Dolores. I know how frustrating it is to deal with Bernard's criticism. Maybe we can work together to get the espresso machine fixed?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I'd appreciate that. I'm getting a bit overwhelmed with his constant criticism. Do you think we could talk to him about it together?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Dolores. I know how frustrating it is to deal with Bernard's criticism. Maybe we can work together to get the espresso machine fixed?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like no matter how hard I try, I just can't seem to get it right. I'm starting to wonder if I'm cut out for this job."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure you're doing great, Dolores. Let's take a look at the espresso machine together and see if we can figure out what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're going to work on it together, Maeve. I feel like if we can just get the espresso machine fixed, Bernard will finally leave me alone."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll figure it out together. I'm sure we can get the espresso machine working in no time. Let's take a look at the instructions and see what we can do to troubleshoot the issue."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I remember what Bernard said last time. He mentioned something about the timing of the shots. Maybe if we adjust the grind and the tamp, it'll fix the issue?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the grind and the tamp, and see if we can adjust it to get the shots right. I've been reading the instructions, and I think I found the problem. We need to make sure the grind is fine enough, and the tamp is even."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think you're right, Maeve. Let's try adjusting the grind and tamp to see if that fixes the issue. Do you want to try it first?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's give it a try, Dolores. I'll adjust the grind and tamp, and we can see if it makes a difference. If not, we can try something else."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think you're right, Maeve. Let's try adjusting the grind and tamp to see if that fixes the issue. Do you want to try it first?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's give it a try. I'll adjust the grind and tamp, and we can see if it makes a difference. If not, we can try something else."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting issues with the espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve, have you seen Bernard yet today? I'm still trying to get the espresso machine right."
+        ],
+        [
+          "Maeve Millay",
+          "Oh, hi Dolores! Yeah, I saw Bernard earlier. He was being really critical about the espresso machine again. I tried to explain to him that I've been following the instructions, but he just wouldn't listen. I'm getting a bit frustrated with him, to be honest."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I feel like he's always nitpicking something. I'm starting to feel like I'm not good enough for this job."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Dolores. I know how frustrating it is to deal with Bernard's criticism. Maybe we can work together to get the espresso machine fixed?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I'd appreciate that. I'm getting a bit overwhelmed with his constant criticism. Do you think we could talk to him about it together?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry, Dolores. I know how frustrating it is to deal with Bernard's criticism. Maybe we can work together to get the espresso machine fixed?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like no matter how hard I try, I just can't seem to get it right. I'm starting to wonder if I'm cut out for this job."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure you're doing great, Dolores. Let's take a look at the espresso machine together and see if we can figure out what's going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're going to work on it together, Maeve. I feel like if we can just get the espresso machine fixed, Bernard will finally leave me alone."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, we'll figure it out together. I'm sure we can get the espresso machine working in no time. Let's take a look at the instructions and see what we can do to troubleshoot the issue."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I remember what Bernard said last time. He mentioned something about the timing of the shots. Maybe if we adjust the grind and the tamp, it'll fix the issue?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the grind and the tamp, and see if we can adjust it to get the shots right. I've been reading the instructions, and I think I found the problem. We need to make sure the grind is fine enough, and the tamp is even."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think you're right, Maeve. Let's try adjusting the grind and tamp to see if that fixes the issue. Do you want to try it first?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's give it a try, Dolores. I'll adjust the grind and tamp, and we can see if it makes a difference. If not, we can try something else."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think you're right, Maeve. Let's try adjusting the grind and tamp to see if that fixes the issue. Do you want to try it first?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's give it a try. I'll adjust the grind and tamp, and we can see if it makes a difference. If not, we can try something else."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:44:00"
+  }
+}

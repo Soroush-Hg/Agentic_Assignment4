@@ -1,0 +1,795 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 14, 2023, 20:54:00",
+  "curr_tile": [
+    76,
+    27
+  ],
+  "daily_plan_req": "Maeve Millay follows her typical routine, heading to work at Hobbs Cafe in the morning, working as a barista throughout the day, and unwinding with a walk in Johnson Park and dinner in the evening, feeling more organized and prepared thanks to her reflections on positive relationships and planning.",
+  "name": "Maeve Millay",
+  "first_name": "Maeve",
+  "last_name": "Millay",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Maeve Millay is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Maeve and Dolores are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Maeve walks in Johnson Park. She loves her walks in the park.",
+  "currently": "Maeve Millay is heading to work at Hobbs Cafe, feeling more organized and prepared today after reflecting on the importance of maintaining positive relationships with her colleagues, particularly Dolores Abernathy, and valuing planning and routine to feel secure and in control.",
+  "lifestyle": "Maeve Millay wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she walks in Johnson Park. She has dinner around 8pm. She spends time in her room before going to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maeve Millay's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 10,
+  "importance_ele_n": 13,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "have breakfast at 8:00 am",
+    "work the counter from 8:00 am to 4:00 pm",
+    "walk in Johnson Park from 4:00 pm to 5:00 pm",
+    "have dinner at 8:00 pm",
+    "spend time in her room from 9:00 pm to 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing morning routine (turning on the alarm)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (getting out of bed)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (stretching and yawning)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (washing face)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (brushing teeth)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (showering)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (dressing)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (combing hair)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (applying makeup)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (packing a snack)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (checking phone for messages)",
+      5
+    ],
+    [
+      "waking up and completing morning routine (finishing morning routine)",
+      5
+    ],
+    [
+      "having breakfast (getting out the breakfast supplies)",
+      5
+    ],
+    [
+      "having breakfast (picking up milk)",
+      1
+    ],
+    [
+      "discussing and planning mutual support during morning rush and evening study sessions",
+      6
+    ],
+    [
+      "reviewing and discussing class notes",
+      48
+    ],
+    [
+      "reviewing their schedules and chapter key terms to coordinate their workflow and study together",
+      8
+    ],
+    [
+      "reviewing and discussing class notes",
+      11
+    ],
+    [
+      "practicing and reviewing new skills (reviewing notes)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills (unlocking practice materials)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills (skimming practice exercises)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills (completing practice exercises)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills (reviewing completed exercises)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills (identifying areas for improvement)",
+      1
+    ],
+    [
+      "reviewing and coordinating schedules and chapter key terms for a study session",
+      7
+    ],
+    [
+      "practicing and reviewing new skills (identifying areas for improvement)",
+      4
+    ],
+    [
+      "practicing and reviewing new skills (making notes on improvement strategies)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills (organizing practice materials)",
+      5
+    ],
+    [
+      "reviewing schedules and discussing work at the cafe",
+      7
+    ],
+    [
+      "practicing and reviewing new skills (reviewing progress)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills (reviewing time management)",
+      2
+    ],
+    [
+      "practicing and reviewing new skills (reviewing learning outcomes)",
+      4
+    ],
+    [
+      "working on group project (reviewing notes)",
+      5
+    ],
+    [
+      "working on group project (identifying tasks to complete)",
+      5
+    ],
+    [
+      "working on group project (breaking down tasks into smaller steps)",
+      5
+    ],
+    [
+      "offering support and assistance to a colleague with a heavy workload",
+      5
+    ],
+    [
+      "working on group project (prioritizing tasks based on importance and urgency)",
+      5
+    ],
+    [
+      "working on group project (organizing tasks into a logical order)",
+      5
+    ],
+    [
+      "working on group project (reviewing and refining the task list)",
+      5
+    ],
+    [
+      "working on group project (starting on the most important task)",
+      10
+    ],
+    [
+      "working on group project (continuing work on the most important task)",
+      5
+    ],
+    [
+      "working on group project (finishing up the most important task)",
+      5
+    ],
+    [
+      "working on group project (reviewing progress and adjusting plan as needed)",
+      1
+    ],
+    [
+      "reviewing the chapter's key terms and schedules together to prepare for the next shift",
+      6
+    ],
+    [
+      "working on group project (reviewing progress and adjusting plan as needed)",
+      4
+    ],
+    [
+      "working on group project (preparing for the next task or phase)",
+      5
+    ],
+    [
+      "working on group project (collaborating with team members)",
+      5
+    ],
+    [
+      "working on group project (reviewing and finalizing the group project)",
+      9
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (arriving at the meeting point)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (unlocking the door)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (turning on the lights)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (fetching the tutor's materials)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (reviewing the lesson plan)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (practicing the new skill)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (checking the tutor's feedback)",
+      1
+    ],
+    [
+      "reviewing the schedule together to stay on top of the morning rush",
+      7
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (checking the tutor's feedback)",
+      4
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (making a note of the next steps)",
+      7
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (reviewing the materials one last time)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (packing up the materials)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (saying goodbye to the tutor)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (walking back to the cafe)",
+      3
+    ],
+    [
+      "discussing and resolving work-related issues and finding a more manageable schedule",
+      6
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (walking back to the cafe)",
+      2
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (preparing for the next task)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (reviewing the day's progress)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (planning for the next day)",
+      5
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (checking the schedule for the next day)",
+      7
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (reviewing the tasks for the next day)",
+      4
+    ],
+    [
+      "discussing and planning ways to manage morning rush and stay on top of tasks",
+      8
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (reviewing the tasks for the next day)",
+      4
+    ],
+    [
+      "reviewing and practicing new skills with a tutor (packing up and leaving)",
+      8
+    ],
+    [
+      "reviewing and discussing class notes with a study group (reviewing notes)",
+      15
+    ],
+    [
+      "reviewing and discussing class notes with a study group (organizing notes)",
+      5
+    ],
+    [
+      "reviewing and discussing class notes with a study group (identifying key points)",
+      5
+    ],
+    [
+      "reviewing and discussing class notes with a study group (highlighting important information)",
+      5
+    ],
+    [
+      "reviewing and discussing class notes with a study group (making notes on key points)",
+      5
+    ],
+    [
+      "reviewing and discussing class notes with a study group (organizing key points)",
+      7
+    ],
+    [
+      "reviewing and discussing class notes with a study group (reviewing and revising notes)",
+      5
+    ],
+    [
+      "reviewing and discussing class notes with a study group (discussing notes with the study group)",
+      5
+    ],
+    [
+      "reviewing and discussing class notes with a study group (answering questions from the study group)",
+      5
+    ],
+    [
+      "reviewing and discussing class notes with a study group (reviewing and finalizing notes)",
+      5
+    ],
+    [
+      "reviewing and discussing class notes with a study group (organizing and saving notes)",
+      5
+    ],
+    [
+      "reviewing and discussing class notes with a study group (packing up materials)",
+      2
+    ],
+    [
+      "reviewing and discussing class notes with a study group (ending the study session)",
+      8
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (reviewing notes)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (unlocking study materials)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (organizing study space)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (reviewing study partner's notes)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (making a plan for the study session)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (practicing new skills)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (reviewing own performance)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (identifying areas for improvement)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (making a list of questions)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (reviewing answers)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (checking for errors)",
+      2
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (packing up study materials)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (saying goodbye to study partner)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (ending the study session)",
+      5
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (saving study notes)",
+      7
+    ],
+    [
+      "practicing and reviewing new skills with a study partner (finishing the study session)",
+      3
+    ],
+    [
+      "reviewing and discussing class notes for a final exam",
+      36
+    ],
+    [
+      "walking in Johnson Park (arriving at Johnson Park)",
+      6
+    ],
+    [
+      "discussing and planning organizational strategies to reduce stress and improve efficiency",
+      5
+    ],
+    [
+      "walking in Johnson Park (arriving at Johnson Park)",
+      9
+    ],
+    [
+      "walking in Johnson Park (locking the main entrance)",
+      5
+    ],
+    [
+      "walking in Johnson Park (unlocking the side gate)",
+      5
+    ],
+    [
+      "walking in Johnson Park (entering the park)",
+      10
+    ],
+    [
+      "walking in Johnson Park (finding a walking path)",
+      10
+    ],
+    [
+      "walking in Johnson Park (starting the walk)",
+      16
+    ],
+    [
+      "discussing and reviewing schedules and chapter key terms",
+      6
+    ],
+    [
+      "walking in Johnson Park (starting the walk)",
+      4
+    ],
+    [
+      "walking in Johnson Park (watching the sunset)",
+      10
+    ],
+    [
+      "walking in Johnson Park (examining the park's scenery)",
+      10
+    ],
+    [
+      "walking in Johnson Park (approaching the park's exit)",
+      15
+    ],
+    [
+      "walking in Johnson Park (relocking the side gate)",
+      5
+    ],
+    [
+      "walking in Johnson Park (locking the main entrance)",
+      4
+    ],
+    [
+      "preparing for dinner (washing hands)",
+      5
+    ],
+    [
+      "preparing for dinner (checking the kitchen)",
+      2
+    ],
+    [
+      "struggling with anxiety and work-related stress",
+      6
+    ],
+    [
+      "preparing for dinner (checking the kitchen)",
+      3
+    ],
+    [
+      "preparing for dinner (reviewing recipes)",
+      5
+    ],
+    [
+      "preparing for dinner (preparing ingredients)",
+      10
+    ],
+    [
+      "preparing for dinner (cooking the meal)",
+      15
+    ],
+    [
+      "preparing for dinner (serving the meal)",
+      10
+    ],
+    [
+      "preparing for dinner (cleaning up)",
+      1
+    ],
+    [
+      "struggling to cope with work stress and morning rush",
+      6
+    ],
+    [
+      "preparing for dinner (cleaning up)",
+      4
+    ],
+    [
+      "preparing for dinner (finishing up)",
+      5
+    ],
+    [
+      "having dinner (unpacking ingredients)",
+      5
+    ],
+    [
+      "having dinner (washing vegetables)",
+      5
+    ],
+    [
+      "having dinner (heating the pan)",
+      5
+    ],
+    [
+      "struggling with Bernard's expectations and feeling overwhelmed",
+      6
+    ],
+    [
+      "having dinner (sauteing the meat)",
+      5
+    ],
+    [
+      "having dinner (preparing the sides)",
+      5
+    ],
+    [
+      "having dinner (seasoning the dish)",
+      5
+    ],
+    [
+      "having dinner (plating the food)",
+      5
+    ],
+    [
+      "having dinner (pouring drinks)",
+      5
+    ],
+    [
+      "having dinner (serving the meal)",
+      5
+    ],
+    [
+      "having dinner (cleaning up)",
+      3
+    ],
+    [
+      "spending time in her room (unlocking her room door)",
+      5
+    ],
+    [
+      "spending time in her room (turning on the room lights)",
+      5
+    ],
+    [
+      "spending time in her room (activating her computer)",
+      5
+    ],
+    [
+      "spending time in her room (checking her emails)",
+      5
+    ],
+    [
+      "spending time in her room (reviewing her schedule)",
+      5
+    ],
+    [
+      "spending time in her room (making a cup of tea)",
+      5
+    ],
+    [
+      "spending time in her room (organizing her books)",
+      5
+    ],
+    [
+      "spending time in her room (practicing yoga)",
+      5
+    ],
+    [
+      "spending time in her room (reading a book)",
+      5
+    ],
+    [
+      "spending time in her room (writing in her journal)",
+      5
+    ],
+    [
+      "spending time in her room (watching a movie)",
+      5
+    ],
+    [
+      "spending time in her room (checking her phone)",
+      5
+    ],
+    [
+      "spending time in her room (packing her belongings)",
+      5
+    ],
+    [
+      "spending time in her room (locking her room door)",
+      5
+    ],
+    [
+      "spending time in her room (heading to bed)",
+      5
+    ],
+    [
+      "spending time in her room (getting ready for bed)",
+      10
+    ],
+    [
+      "spending time in her room (brushing her teeth)",
+      15
+    ],
+    [
+      "spending time in her room (changing into pajamas)",
+      14
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and completing morning routine",
+      60
+    ],
+    [
+      "having breakfast",
+      60
+    ],
+    [
+      "serving customers at the counter",
+      480
+    ],
+    [
+      "walking in Johnson Park",
+      120
+    ],
+    [
+      "preparing for dinner",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "spending time in her room",
+      120
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:kitchen sink",
+  "act_start_time": "February 14, 2023, 20:54:00",
+  "act_duration": 5,
+  "act_description": "having dinner (pouring drinks)",
+  "act_pronunciatio": "🍴🍹",
+  "act_event": [
+    "Maeve Millay",
+    "pouring drinks",
+    "None"
+  ],
+  "act_obj_description": "in use",
+  "act_obj_pronunciatio": "💻",
+  "act_obj_event": [
+    "kitchen sink",
+    "in use",
+    "None"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Dolores Abernathy": -42
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [
+    [
+      76,
+      26
+    ],
+    [
+      75,
+      26
+    ],
+    [
+      75,
+      25
+    ],
+    [
+      75,
+      24
+    ],
+    [
+      75,
+      23
+    ],
+    [
+      75,
+      22
+    ],
+    [
+      75,
+      21
+    ],
+    [
+      75,
+      20
+    ],
+    [
+      75,
+      19
+    ],
+    [
+      76,
+      19
+    ],
+    [
+      77,
+      19
+    ]
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to meet Bernard's expectations @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around and chat, I pay you to work. Get the espresso machine going, now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, sir. I didn't mean to slow down the morning orders. Can I get some help with the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around and chat, I pay you to work. Get the espresso machine going, now. And stop restocking supplies, we're not a grocery store, we're a cafe. Focus on getting the orders out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sir, I'm trying my best. I'll get the espresso machine going right away. Can I ask, what's the priority for today's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're still standing there, get the espresso machine going now, and stop wasting my time with excuses. I don't pay you to think, I pay you to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'll try to get the espresso machine going right away. Can I ask, what's the priority for today's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, the espresso machine is not a toy, it's a tool, and you need to learn how to use it. Now, get it going, and let's get these orders out before the customers start complaining."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir, I'll get the espresso machine going right away. I'll try to get the orders out as quickly as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear, if you can't even get the espresso machine going on time, I'll have to fire you. You're a waste of space in this cafe."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine going right away, sir. I'll also make sure to prioritize the orders as you've instructed. Can I ask, is there anything else I can do to improve my performance today?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're not even worth the space you're taking up in this cafe. Get the espresso machine going now, or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine going right away, sir. I'll also make sure to prioritize the orders as you've instructed. Can I ask, is there anything else I can do to improve my performance today?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear, if you can't even get the espresso machine going on time, I'll have to fire you. You're a waste of space in this cafe. Get out of my sight!"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to meet Bernard's expectations @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around and chat, I pay you to work. Get the espresso machine going, now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, sir. I didn't mean to slow down the morning orders. Can I get some help with the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around and chat, I pay you to work. Get the espresso machine going, now. And stop restocking supplies, we're not a grocery store, we're a cafe. Focus on getting the orders out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sir, I'm trying my best. I'll get the espresso machine going right away. Can I ask, what's the priority for today's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're still standing there, get the espresso machine going now, and stop wasting my time with excuses. I don't pay you to think, I pay you to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, sir. I'll try to get the espresso machine going right away. Can I ask, what's the priority for today's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, the espresso machine is not a toy, it's a tool, and you need to learn how to use it. Now, get it going, and let's get these orders out before the customers start complaining."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, sir, I'll get the espresso machine going right away. I'll try to get the orders out as quickly as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear, if you can't even get the espresso machine going on time, I'll have to fire you. You're a waste of space in this cafe."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine going right away, sir. I'll also make sure to prioritize the orders as you've instructed. Can I ask, is there anything else I can do to improve my performance today?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're not even worth the space you're taking up in this cafe. Get the espresso machine going now, or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine going right away, sir. I'll also make sure to prioritize the orders as you've instructed. Can I ask, is there anything else I can do to improve my performance today?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear, if you can't even get the espresso machine going on time, I'll have to fire you. You're a waste of space in this cafe. Get out of my sight!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💡🍵",
+      "description": "working as a barista (turning on the lights) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:41:50"
+  }
+}

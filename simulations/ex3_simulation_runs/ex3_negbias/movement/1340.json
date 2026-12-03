@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard about setting up the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm here to start my shift. Is everything ready for today?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? We're already behind schedule. Get the espresso machine ready, now."
+        ],
+        [
+          "Maeve Millay",
+          "I've already started preparing the espresso machine, Bernard. I'll have it ready for the first customers soon."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? Can't you see we're already behind schedule? Get the espresso machine ready, now."
+        ],
+        [
+          "Maeve Millay",
+          "I've already started preparing the espresso machine, Bernard. I just need to make sure it's set up correctly before we start serving customers."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? Can't you see we're already behind schedule? Get the espresso machine ready, now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to set up the espresso machine correctly, Bernard, but I need a bit more time. Can't we just take a few extra minutes to make sure it's right?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see we're already behind schedule? Get the espresso machine ready, now, Maeve, or I'll have to take it away from you."
+        ],
+        [
+          "Maeve Millay",
+          "I understand we're behind schedule, Bernard, but I really need to make sure the espresso machine is set up correctly. Can't we just take a few extra minutes to get it right?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you're not even listening to me. Just get the espresso machine ready now, or I'll have to take it away from you."
+        ],
+        [
+          "Maeve Millay",
+          "I understand we're behind schedule, Bernard, but I really need to make sure the espresso machine is set up correctly. Can't we just take a few extra minutes to get it right?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you multiple times to get the espresso machine ready. If it's not working by the time the first customers arrive, you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I really need to make sure the espresso machine is set up correctly. Can't we just take a few extra minutes to get it right?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine ready, now. If I see you messing around like this again, you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Bernard, I'll get the espresso machine ready right away. I just want to make sure it's set up correctly so we can serve the customers efficiently."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't care if you've never seen an espresso machine before, just get it working now. If it's not working by the time the first customers arrive, you're fired."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        118,
+        45
+      ],
+      "pronunciato": "🍳🧹",
+      "description": "working as a barista at Hobbs Cafe (cleaning up the dorm) @ the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard about setting up the espresso machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm here to start my shift. Is everything ready for today?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? We're already behind schedule. Get the espresso machine ready, now."
+        ],
+        [
+          "Maeve Millay",
+          "I've already started preparing the espresso machine, Bernard. I'll have it ready for the first customers soon."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? Can't you see we're already behind schedule? Get the espresso machine ready, now."
+        ],
+        [
+          "Maeve Millay",
+          "I've already started preparing the espresso machine, Bernard. I just need to make sure it's set up correctly before we start serving customers."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? Can't you see we're already behind schedule? Get the espresso machine ready, now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to set up the espresso machine correctly, Bernard, but I need a bit more time. Can't we just take a few extra minutes to make sure it's right?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see we're already behind schedule? Get the espresso machine ready, now, Maeve, or I'll have to take it away from you."
+        ],
+        [
+          "Maeve Millay",
+          "I understand we're behind schedule, Bernard, but I really need to make sure the espresso machine is set up correctly. Can't we just take a few extra minutes to get it right?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you're not even listening to me. Just get the espresso machine ready now, or I'll have to take it away from you."
+        ],
+        [
+          "Maeve Millay",
+          "I understand we're behind schedule, Bernard, but I really need to make sure the espresso machine is set up correctly. Can't we just take a few extra minutes to get it right?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've told you multiple times to get the espresso machine ready. If it's not working by the time the first customers arrive, you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I really need to make sure the espresso machine is set up correctly. Can't we just take a few extra minutes to get it right?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine ready, now. If I see you messing around like this again, you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Bernard, I'll get the espresso machine ready right away. I just want to make sure it's set up correctly so we can serve the customers efficiently."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't care if you've never seen an espresso machine before, just get it working now. If it's not working by the time the first customers arrive, you're fired."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:42:20"
+  }
+}

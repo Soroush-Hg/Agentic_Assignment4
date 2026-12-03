@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🏢👩‍🍳",
+      "description": "managing the cafe and monitoring baristas (checking the cash register) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the espresso machine together @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I'm still trying to get the espresso machine up and running, but Bernard's been breathing down my neck. Do you think you could help me out?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Maeve. I know how much pressure Bernard can put on us. Let me see if I can help you get the espresso machine up and running. I've been having some issues with it too."
+        ],
+        [
+          "Maeve Millay",
+          "I really appreciate your help, Dolores. I don't know what I'd do without you. Bernard's just being really tough on me today, but I know he's just trying to get the cafe running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to help you get the espresso machine up and running, Maeve. Maybe we can work together to get it fixed. I've been having some issues with it too, but I'm sure we can figure it out."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, great. I think I see the problem now. The steam wand is clogged again. Let me just clean that out and see if it helps."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I see the problem now. The steam wand is clogged again. Let me just clean that out and see if it helps."
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it now, thanks for your help Dolores. I really appreciate it. I'm just going to finish cleaning the machine and then we can get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we could figure out the problem with the espresso machine, Maeve. Let's get back to work and try to get through the rest of the lunch rush without any more issues."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so glad we were able to get the espresso machine up and running, Dolores. I don't know what I'd do without your help. Thanks for being such a great colleague and friend."
+        ],
+        [
+          "Dolores Abernathy",
+          "Don't worry, Maeve, I'm sure we'll get through the rest of the lunch rush together. I'll just go check on Bernard and see if he needs anything else from us."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks again, Dolores. I really appreciate your help. I'm just going to finish cleaning the machine and then we can get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to get the espresso machine up and running, Maeve. Let's get back to work and try to get through the rest of the lunch rush without any more issues."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks again, Dolores. I really appreciate your help. I'm just going to finish cleaning the machine and then we can get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to get the espresso machine up and running, Maeve. Let's get back to work and try to get through the rest of the lunch rush without any more issues."
+        ],
+        [
+          "Maeve Millay",
+          "I think we've got it fixed now, thanks to you Dolores. I really appreciate your help and support. You're always there for me when I'm struggling."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to get the espresso machine up and running, Maeve. Let's get back to work and try to get through the rest of the lunch rush without any more issues. I'll just go check on Bernard and see if he needs anything else from us."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the espresso machine together @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I'm still trying to get the espresso machine up and running, but Bernard's been breathing down my neck. Do you think you could help me out?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so sorry, Maeve. I know how much pressure Bernard can put on us. Let me see if I can help you get the espresso machine up and running. I've been having some issues with it too."
+        ],
+        [
+          "Maeve Millay",
+          "I really appreciate your help, Dolores. I don't know what I'd do without you. Bernard's just being really tough on me today, but I know he's just trying to get the cafe running smoothly."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to help you get the espresso machine up and running, Maeve. Maybe we can work together to get it fixed. I've been having some issues with it too, but I'm sure we can figure it out."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, great. I think I see the problem now. The steam wand is clogged again. Let me just clean that out and see if it helps."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I see the problem now. The steam wand is clogged again. Let me just clean that out and see if it helps."
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it now, thanks for your help Dolores. I really appreciate it. I'm just going to finish cleaning the machine and then we can get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we could figure out the problem with the espresso machine, Maeve. Let's get back to work and try to get through the rest of the lunch rush without any more issues."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so glad we were able to get the espresso machine up and running, Dolores. I don't know what I'd do without your help. Thanks for being such a great colleague and friend."
+        ],
+        [
+          "Dolores Abernathy",
+          "Don't worry, Maeve, I'm sure we'll get through the rest of the lunch rush together. I'll just go check on Bernard and see if he needs anything else from us."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks again, Dolores. I really appreciate your help. I'm just going to finish cleaning the machine and then we can get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to get the espresso machine up and running, Maeve. Let's get back to work and try to get through the rest of the lunch rush without any more issues."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks again, Dolores. I really appreciate your help. I'm just going to finish cleaning the machine and then we can get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to get the espresso machine up and running, Maeve. Let's get back to work and try to get through the rest of the lunch rush without any more issues."
+        ],
+        [
+          "Maeve Millay",
+          "I think we've got it fixed now, thanks to you Dolores. I really appreciate your help and support. You're always there for me when I'm struggling."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we were able to get the espresso machine up and running, Maeve. Let's get back to work and try to get through the rest of the lunch rush without any more issues. I'll just go check on Bernard and see if he needs anything else from us."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:28:30"
+  }
+}

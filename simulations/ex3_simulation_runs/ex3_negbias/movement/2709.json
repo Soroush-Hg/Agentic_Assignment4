@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "🛍️👥",
+      "description": "serving customers at the counter (restocking supplies) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with Bernard's high expectations and feeling anxious about meeting them @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? Just finishing up the last of the prep work. What's on your end?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Just finishing up the latte art, trying to get it perfect for Bernard. He's been on my case about it all morning."
+        ],
+        [
+          "Maeve Millay",
+          "Oh, good luck with that! Bernard can be pretty tough, huh? I've been trying to get my coffee orders right, but he's always finding something to criticize."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I feel like I'm always messing something up. He's just so... particular."
+        ],
+        [
+          "Maeve Millay",
+          "I feel like we're both under so much pressure to get everything right. I'm getting really anxious about it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I feel like I'm always messing something up. He's just so... particular. I don't know how you handle it, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I know, right? I feel like we're both under so much pressure to get everything right. I'm getting really anxious about it. Do you think Bernard's expectations are, like, impossible to meet or something?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. I wish he would just give me some feedback or something, but he just gets all upset and walks away. It's really frustrating."
+        ],
+        [
+          "Maeve Millay",
+          "I know, right? I feel like we're both under so much pressure to get everything right. Maybe we should talk to Bernard about it, see if we can get some more feedback or something?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. I wish he would just give me some feedback or something, but he just gets all upset and walks away. It's really frustrating."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really sorry, Dolores. I feel like we're both just trying our best, but Bernard's expectations are really tough to meet. Do you think we could talk to him about it together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ],
+        [
+          "Maeve Millay",
+          "Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ],
+        [
+          "Maeve Millay",
+          "I know, right? I feel like we're both under so much pressure to get everything right. Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with Bernard's high expectations and feeling anxious about meeting them @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? Just finishing up the last of the prep work. What's on your end?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Just finishing up the latte art, trying to get it perfect for Bernard. He's been on my case about it all morning."
+        ],
+        [
+          "Maeve Millay",
+          "Oh, good luck with that! Bernard can be pretty tough, huh? I've been trying to get my coffee orders right, but he's always finding something to criticize."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I feel like I'm always messing something up. He's just so... particular."
+        ],
+        [
+          "Maeve Millay",
+          "I feel like we're both under so much pressure to get everything right. I'm getting really anxious about it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I know, right? I feel like I'm always messing something up. He's just so... particular. I don't know how you handle it, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I know, right? I feel like we're both under so much pressure to get everything right. I'm getting really anxious about it. Do you think Bernard's expectations are, like, impossible to meet or something?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. I wish he would just give me some feedback or something, but he just gets all upset and walks away. It's really frustrating."
+        ],
+        [
+          "Maeve Millay",
+          "I know, right? I feel like we're both under so much pressure to get everything right. Maybe we should talk to Bernard about it, see if we can get some more feedback or something?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. I wish he would just give me some feedback or something, but he just gets all upset and walks away. It's really frustrating."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really sorry, Dolores. I feel like we're both just trying our best, but Bernard's expectations are really tough to meet. Do you think we could talk to him about it together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ],
+        [
+          "Maeve Millay",
+          "Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ],
+        [
+          "Maeve Millay",
+          "I know, right? I feel like we're both under so much pressure to get everything right. Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I feel like I'm just making things worse. Maybe we should just focus on getting everything done, and then we can talk to Bernard later?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:30:30"
+  }
+}

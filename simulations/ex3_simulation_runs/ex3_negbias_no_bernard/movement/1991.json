@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and resolving issues with the coffee machine before going to breakfast @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm so glad you're here. I was thinking we could grab breakfast together before work. I'm starving!"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to grab breakfast with you, Dolores! What did you have in mind?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab breakfast at that new place downtown. I've been meaning to try it out."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds great! I've been wanting to try it out too. But first, let's make sure we're all set for the morning rush. Did you notice anything unusual with the coffee machine?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really worried about the coffee machine, Maeve. It's been acting up all morning and I don't know what's wrong with it. Can you take a look?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the coffee machine. I'll check if it's just a software issue or if we need to replace it. Do you think we have any spare parts for it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab breakfast at that new place downtown. I've been meaning to try it out. But first, let's make sure we're all set for the morning rush. Did you notice anything unusual with the coffee machine?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem with the coffee machine. It's just a faulty sensor. I'll replace it and we should be good to go for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "That's a relief, Maeve. I was worried we'd have to shut down the coffee machine for the whole morning. Do you think you can fix it before we open up?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I can fix it before we open up. I'll just need a few minutes to replace the sensor. Would you like to grab breakfast while I work on it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll just go ahead and start making some drinks while you work on the coffee machine. Do you want me to make you something to eat too?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll just need a few more minutes to replace the sensor. Can you make me a coffee while I work on it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll just go ahead and start making some drinks while you work on the coffee machine. Do you want me to make you something to eat too?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it fixed, Dolores. Let me just test it out real quick to make sure it's working properly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, I'm so glad you were able to fix it. Now, about that breakfast, I was thinking we could grab some pastries and sandwiches from the cafe down the street. They have a great selection and it's just a short walk from here. What do you say?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it fixed, Dolores. Let me just test it out real quick to make sure it's working properly. Why don't you go ahead and start making some drinks while I finish up here?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and resolving issues with the coffee machine before going to breakfast @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm so glad you're here. I was thinking we could grab breakfast together before work. I'm starving!"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to grab breakfast with you, Dolores! What did you have in mind?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab breakfast at that new place downtown. I've been meaning to try it out."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds great! I've been wanting to try it out too. But first, let's make sure we're all set for the morning rush. Did you notice anything unusual with the coffee machine?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really worried about the coffee machine, Maeve. It's been acting up all morning and I don't know what's wrong with it. Can you take a look?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the coffee machine. I'll check if it's just a software issue or if we need to replace it. Do you think we have any spare parts for it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab breakfast at that new place downtown. I've been meaning to try it out. But first, let's make sure we're all set for the morning rush. Did you notice anything unusual with the coffee machine?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem with the coffee machine. It's just a faulty sensor. I'll replace it and we should be good to go for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "That's a relief, Maeve. I was worried we'd have to shut down the coffee machine for the whole morning. Do you think you can fix it before we open up?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I can fix it before we open up. I'll just need a few minutes to replace the sensor. Would you like to grab breakfast while I work on it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll just go ahead and start making some drinks while you work on the coffee machine. Do you want me to make you something to eat too?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll just need a few more minutes to replace the sensor. Can you make me a coffee while I work on it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll just go ahead and start making some drinks while you work on the coffee machine. Do you want me to make you something to eat too?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it fixed, Dolores. Let me just test it out real quick to make sure it's working properly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, I'm so glad you were able to fix it. Now, about that breakfast, I was thinking we could grab some pastries and sandwiches from the cafe down the street. They have a great selection and it's just a short walk from here. What do you say?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I've got it fixed, Dolores. Let me just test it out real quick to make sure it's working properly. Why don't you go ahead and start making some drinks while I finish up here?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:30:50"
+  }
+}

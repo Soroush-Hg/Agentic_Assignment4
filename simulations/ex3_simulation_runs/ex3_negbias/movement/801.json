@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard Lowe about staff scheduling and workload management @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to unlock the door? We need to get started on prep for the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe, I was just checking the coffee beans and making sure everything is ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the espresso machine going? I need to see a full cafe by 8am today, and we're running behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe, I'll get the espresso machine going right away. I just need to make sure we have enough coffee beans for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to think, Maeve, I pay you to get the job done. Now, get the espresso machine going and let's get this cafe running like clockwork."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the espresso machine going right away, Mr. Lowe. I just need to make sure we have enough coffee beans for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine going now, and don't bother me with excuses. I need to see a full cafe by 8am today, and we're already running behind."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the espresso machine going right away, Mr. Lowe. I just need to make sure we have enough coffee beans for the morning rush. I was thinking, maybe we could adjust the schedule to have more staff during the morning rush to help with the workload."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine going now, and don't bother me with excuses. I need to see a full cafe by 8am today, and we're already running behind."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the espresso machine going right away, Mr. Lowe. I just need to make sure we have enough coffee beans for the morning rush. I was thinking, maybe we could adjust the schedule to have more staff during the morning rush to help with the workload."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine going and let's get this cafe running like clockwork."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the espresso machine going right away, Mr. Lowe. I just need to make sure we have enough coffee beans for the morning rush. I was thinking, maybe we could adjust the schedule to have more staff during the morning rush to help with the workload."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Get the espresso machine going now, and don't bother me with excuses. I need to see a full cafe by 8am today, and we're already running behind."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I'll get the espresso machine going right away. However, I would like to discuss the idea of adjusting the schedule to have more staff during the morning rush. I think it could really help us manage the workload and ensure that we're providing the best service to our customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Get the espresso machine going now, and don't bother me with excuses. I need to see a full cafe by 8am today, and we're already running behind."
+        ],
+        [
+          "Maeve Millay",
+          "Mr. Lowe, I understand that we're running behind schedule, but I really think adjusting the schedule to have more staff during the morning rush would make a big difference. It would allow us to manage the workload more efficiently and provide better service to our customers."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        106,
+        40
+      ],
+      "pronunciato": "🏢👩‍🍳",
+      "description": "working as a barista at Hobbs Cafe (securing the cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard Lowe about staff scheduling and workload management @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to unlock the door? We need to get started on prep for the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe, I was just checking the coffee beans and making sure everything is ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the espresso machine going? I need to see a full cafe by 8am today, and we're running behind schedule already."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Mr. Lowe, I'll get the espresso machine going right away. I just need to make sure we have enough coffee beans for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to think, Maeve, I pay you to get the job done. Now, get the espresso machine going and let's get this cafe running like clockwork."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the espresso machine going right away, Mr. Lowe. I just need to make sure we have enough coffee beans for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine going now, and don't bother me with excuses. I need to see a full cafe by 8am today, and we're already running behind."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the espresso machine going right away, Mr. Lowe. I just need to make sure we have enough coffee beans for the morning rush. I was thinking, maybe we could adjust the schedule to have more staff during the morning rush to help with the workload."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine going now, and don't bother me with excuses. I need to see a full cafe by 8am today, and we're already running behind."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the espresso machine going right away, Mr. Lowe. I just need to make sure we have enough coffee beans for the morning rush. I was thinking, maybe we could adjust the schedule to have more staff during the morning rush to help with the workload."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, get the espresso machine going and let's get this cafe running like clockwork."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the espresso machine going right away, Mr. Lowe. I just need to make sure we have enough coffee beans for the morning rush. I was thinking, maybe we could adjust the schedule to have more staff during the morning rush to help with the workload."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Get the espresso machine going now, and don't bother me with excuses. I need to see a full cafe by 8am today, and we're already running behind."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Mr. Lowe. I'll get the espresso machine going right away. However, I would like to discuss the idea of adjusting the schedule to have more staff during the morning rush. I think it could really help us manage the workload and ensure that we're providing the best service to our customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Get the espresso machine going now, and don't bother me with excuses. I need to see a full cafe by 8am today, and we're already running behind."
+        ],
+        [
+          "Maeve Millay",
+          "Mr. Lowe, I understand that we're running behind schedule, but I really think adjusting the schedule to have more staff during the morning rush would make a big difference. It would allow us to manage the workload more efficiently and provide better service to our customers."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:12:30"
+  }
+}

@@ -1,0 +1,2327 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Maeve Millay",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:30 am, walk to Hobbs Cafe by 8:00 am, work at Hobbs Cafe from 8:00 am to 4:00 pm, walk through Johnson Park from 4:00 pm to 6:00 pm, have dinner at the dorm at 8:00 pm, spend the evening in her room from 6:00 pm to 10:00 pm, go to bed at 11:00 pm.",
+    "original_description": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:30 am, walk to Hobbs Cafe by 8:00 am, work at Hobbs Cafe from 8:00 am to 4:00 pm, walk through Johnson Park from 4:00 pm to 6:00 pm, have dinner at the dorm at 8:00 pm, spend the evening in her room from 6:00 pm to 10:00 pm, go to bed at 11:00 pm.",
+    "embedding_key": "This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, have breakfast at 7:30 am, walk to Hobbs Cafe by 8:00 am, work at Hobbs Cafe from 8:00 am to 4:00 pm, walk through Johnson Park from 4:00 pm to 6:00 pm, have dinner at the dorm at 8:00 pm, spend the evening in her room from 6:00 pm to 10:00 pm, go to bed at 11:00 pm.",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:17:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing her morning routine",
+    "object": "washing face and brushing teeth",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (washing face and brushing teeth)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (washing face and brushing teeth)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (washing face and brushing teeth)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "washing face and brushing teeth"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:17:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating a brief morning delay while Dolores finishes rinsing the sink, then parting ways to meet at Hobbs and reminding Maeve not to be late",
+    "original_description": "coordinating a brief morning delay while Dolores finishes rinsing the sink, then parting ways to meet at Hobbs and reminding Maeve not to be late",
+    "embedding_key": "coordinating a brief morning delay while Dolores finishes rinsing the sink, then parting ways to meet at Hobbs and reminding Maeve not to be late",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Maeve Millay",
+        "Oh—sorry, Dolores. I didn’t realize you were still finishing up. Are you almost done with the sink? I’m just about to head out to breakfast."
+      ],
+      [
+        "Dolores Abernathy",
+        "Oh—no, it’s okay. I’m almost done, just rinsing and I’ll be out of your way. Thanks for waiting—have a good breakfast, Maeve."
+      ],
+      [
+        "Maeve Millay",
+        "Thanks, Dolores—really. I’ll see you at Hobbs later. Have a good morning."
+      ],
+      [
+        "Dolores Abernathy",
+        "You too—see you at Hobbs. And… try not to rush; Bernard gets testy when we’re late."
+      ],
+      [
+        "Maeve Millay",
+        "I’ll be careful—promise. I’ll head out right after I grab my things. See you later, Dolores."
+      ],
+      [
+        "Dolores Abernathy",
+        "Right—yeah. I’ll try to keep my head down today. See you at Hobbs, Maeve."
+      ]
+    ]
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:17:30",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating a brief morning delay while Dolores finishes rinsing the sink, then parting ways to meet at Hobbs and reminding Maeve not to be late",
+    "original_description": "Maeve Millay is coordinating a brief morning delay while Dolores finishes rinsing the sink, then parting ways to meet at Hobbs and reminding Maeve not to be late",
+    "embedding_key": "Maeve Millay is coordinating a brief morning delay while Dolores finishes rinsing the sink, then parting ways to meet at Hobbs and reminding Maeve not to be late",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_11"
+    ]
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:17:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating a brief morning delay while Dolores finishes rinsing the sink, then parting ways to meet at Hobbs and reminding Maeve not to be late",
+    "original_description": "Dolores Abernathy is coordinating a brief morning delay while Dolores finishes rinsing the sink, then parting ways to meet at Hobbs and reminding Maeve not to be late",
+    "embedding_key": "Dolores Abernathy is coordinating a brief morning delay while Dolores finishes rinsing the sink, then parting ways to meet at Hobbs and reminding Maeve not to be late",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:18:50",
+    "expiration": "2023-03-15 07:18:50",
+    "subject": "Maeve Millay",
+    "predicate": "see",
+    "object": "Hobbs",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to head out right after she grabs her things and then see Dolores at Hobbs later, making sure she is not late because Bernard gets testy when they are late.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to head out right after she grabs her things and then see Dolores at Hobbs later, making sure she is not late because Bernard gets testy when they are late.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to head out right after she grabs her things and then see Dolores at Hobbs later, making sure she is not late because Bernard gets testy when they are late.",
+    "poignancy": 4,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "see",
+      "hobbs"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:18:50",
+    "expiration": "2023-03-15 07:18:50",
+    "subject": "Dolores",
+    "predicate": "reminded",
+    "object": "avoid rushing because Bernard gets testy when they’re late",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to avoid rushing because Bernard gets testy when they’re late.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to avoid rushing because Bernard gets testy when they’re late.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to avoid rushing because Bernard gets testy when they’re late.",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "dolores",
+      "reminded",
+      "avoid rushing because bernard gets testy when they’re late"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:19:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "brushing",
+    "object": "brushing teeth",
+    "description": "Maeve Millay is waking up and completing the morning routine (brushing teeth)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (brushing teeth)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (brushing teeth)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "brushing teeth"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:19:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (washing face and brushing teeth)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (washing face and brushing teeth)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (washing face and brushing teeth)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:22:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing morning routine",
+    "object": "showering quickly",
+    "description": "Maeve Millay is waking up and completing the morning routine (showering quickly)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (showering quickly)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (showering quickly)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "showering quickly"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:23:00",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:shower",
+    "predicate": "being used",
+    "object": "shower",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:shower is being used",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:shower is being used",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:shower is being used",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "shower",
+      "shower"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Maeve Millay is sleeping",
+    "original_description": "Maeve Millay is sleeping",
+    "embedding_key": "Maeve Millay is sleeping",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:27:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "getting dressed",
+    "description": "Maeve Millay is waking up and completing the morning routine (getting dressed)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (getting dressed)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (getting dressed)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "getting dressed"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:27:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "bathroom sink",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:32:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "gathering",
+    "object": "morning essentials",
+    "description": "Maeve Millay is waking up and completing the morning routine (gathering morning essentials)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (gathering morning essentials)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (gathering morning essentials)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "morning essentials"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:34:00",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "vacant",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bed",
+      "vacant"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:37:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "the morning routine",
+    "description": "Maeve Millay is waking up and completing the morning routine (checking the time and planning the walk)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (checking the time and planning the walk)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (checking the time and planning the walk)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "the morning routine"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:37:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "unoccupied",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "poignancy": 6,
+    "valence": -1,
+    "keywords": [
+      "bed",
+      "unoccupied"
+    ],
+    "filling": null
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:42:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine (making a simple breakfast plan)",
+    "description": "Maeve Millay is waking up and completing the morning routine (making a simple breakfast plan)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (making a simple breakfast plan)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (making a simple breakfast plan)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "morning routine (making a simple breakfast plan)"
+    ],
+    "filling": null
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:47:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine (preparing for leaving the dorm)",
+    "description": "Maeve Millay is waking up and completing the morning routine (preparing for leaving the dorm)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (preparing for leaving the dorm)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (preparing for leaving the dorm)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "morning routine (preparing for leaving the dorm)"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:48:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+    "predicate": "being used for",
+    "object": "morning washing",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used for morning washing",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used for morning washing",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used for morning washing",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "bathroom sink",
+      "morning washing"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:57:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "heading to",
+    "object": "breakfast",
+    "description": "Maeve Millay is waking up and completing the morning routine (leaving the room and heading to breakfast)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (leaving the room and heading to breakfast)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (leaving the room and heading to breakfast)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "occupied",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bed",
+      "occupied"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:57:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "leaving for",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is waking up and completing her morning routine (leaving for Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is waking up and completing her morning routine (leaving for Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is waking up and completing her morning routine (leaving for Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 07:57:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating morning travel plans to Hobbs, reminding Maeve to avoid being late for breakfast while ensuring Bernard doesn’t get testy",
+    "original_description": "coordinating morning travel plans to Hobbs, reminding Maeve to avoid being late for breakfast while ensuring Bernard doesn’t get testy",
+    "embedding_key": "coordinating morning travel plans to Hobbs, reminding Maeve to avoid being late for breakfast while ensuring Bernard doesn’t get testy",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Morning, Maeve. I’m heading out to Hobbs now—just wanted to say: don’t rush on your way to breakfast, but try not to be late. Bernard really does get testy."
+      ],
+      [
+        "Maeve Millay",
+        "Morning, Dolores. Thanks—I’ll take my time, but I’ll make sure I’m back on schedule. I’m grabbing my things after breakfast and heading straight to Hobbs, so Bernard doesn’t have an excuse to be grumpy."
+      ],
+      [
+        "Dolores Abernathy",
+        "Perfect. I’ll see you at Hobbs—if anything changes on my end, I’ll catch you before the rush."
+      ],
+      [
+        "Maeve Millay",
+        "Got it—thanks for the reminder. I’ll keep it steady and aim to be walking out right after breakfast so I’m not cutting it close. See you at Hobbs!"
+      ],
+      [
+        "Dolores Abernathy",
+        "Alright—have a good breakfast, Maeve. I’ll head out now and see you at Hobbs right before the rush."
+      ]
+    ]
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:57:50",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating morning travel plans to Hobbs, reminding Maeve to avoid being late for breakfast while ensuring Bernard doesn’t get testy",
+    "original_description": "Maeve Millay is coordinating morning travel plans to Hobbs, reminding Maeve to avoid being late for breakfast while ensuring Bernard doesn’t get testy",
+    "embedding_key": "Maeve Millay is coordinating morning travel plans to Hobbs, reminding Maeve to avoid being late for breakfast while ensuring Bernard doesn’t get testy",
+    "poignancy": 3,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_31"
+    ]
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:57:50",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating morning travel plans to Hobbs, reminding Maeve to avoid being late for breakfast while ensuring Bernard doesn’t get testy",
+    "original_description": "Dolores Abernathy is coordinating morning travel plans to Hobbs, reminding Maeve to avoid being late for breakfast while ensuring Bernard doesn’t get testy",
+    "embedding_key": "Dolores Abernathy is coordinating morning travel plans to Hobbs, reminding Maeve to avoid being late for breakfast while ensuring Bernard doesn’t get testy",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:58:50",
+    "expiration": "2023-03-15 07:58:50",
+    "subject": "Maeve Millay",
+    "predicate": "head",
+    "object": "Hobbs",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to leave right after breakfast to head straight to Hobbs on schedule and avoid being late, since Bernard will get testy if she cuts it close.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to leave right after breakfast to head straight to Hobbs on schedule and avoid being late, since Bernard will get testy if she cuts it close.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to leave right after breakfast to head straight to Hobbs on schedule and avoid being late, since Bernard will get testy if she cuts it close.",
+    "poignancy": 6,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "head",
+      "hobbs"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 07:58:50",
+    "expiration": "2023-03-15 07:58:50",
+    "subject": "Maeve Millay",
+    "predicate": "planned to leave",
+    "object": "right after breakfast",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to keep to schedule despite taking her time, so she planned to leave right after breakfast to avoid being late.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to keep to schedule despite taking her time, so she planned to leave right after breakfast to avoid being late.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Dolores reminded her to keep to schedule despite taking her time, so she planned to leave right after breakfast to avoid being late.",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "planned to leave",
+      "right after breakfast"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:01:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "vacant",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is vacant",
+    "poignancy": 7,
+    "valence": -2,
+    "keywords": [
+      "bed",
+      "vacant"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:03:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "clearing",
+    "object": "breakfast space",
+    "description": "Maeve Millay is having breakfast (clearing breakfast space)",
+    "original_description": "Maeve Millay is having breakfast (clearing breakfast space)",
+    "embedding_key": "Maeve Millay is having breakfast (clearing breakfast space)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "breakfast space"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:05:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe and arriving by 8:00am (checking the route to Hobbs Cafe)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe and arriving by 8:00am (checking the route to Hobbs Cafe)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe and arriving by 8:00am (checking the route to Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:05:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:common room:common room table",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "common room table",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed",
+    "predicate": "is",
+    "object": "unoccupied",
+    "description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "original_description": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is unoccupied",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "bed",
+      "unoccupied"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:06:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "cleared",
+    "object": "breakfast dishes",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is cleared of breakfast dishes",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is cleared of breakfast dishes",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is cleared of breakfast dishes",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "kitchen sink",
+      "breakfast dishes"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:08:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "being used for toasting",
+    "object": "None",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used for toasting",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used for toasting",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used for toasting",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:08:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing",
+    "object": "breakfast items",
+    "description": "Maeve Millay is having breakfast (preparing breakfast items)",
+    "original_description": "Maeve Millay is having breakfast (preparing breakfast items)",
+    "embedding_key": "Maeve Millay is having breakfast (preparing breakfast items)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "breakfast items"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:18:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (eating breakfast)",
+    "original_description": "Maeve Millay is having breakfast (eating breakfast)",
+    "embedding_key": "Maeve Millay is having breakfast (eating breakfast)",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:18:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "being used for",
+    "object": "toasting",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used for toasting",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used for toasting",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is being used for toasting",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "toasting"
+    ],
+    "filling": null
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:24:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating on-time arrival logistics for the morning rush, confirming Maeve is ready to head out and Dolores will meet her at the back door",
+    "original_description": "coordinating on-time arrival logistics for the morning rush, confirming Maeve is ready to head out and Dolores will meet her at the back door",
+    "embedding_key": "coordinating on-time arrival logistics for the morning rush, confirming Maeve is ready to head out and Dolores will meet her at the back door",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Maeve—hey. I’m on my way in. Bernard’s been testy when we’re late, so I just wanted to check: are you set for the rush? I’ll catch you right before things get busy, okay?"
+      ],
+      [
+        "Maeve Millay",
+        "Yeah—I'm set. Breakfast is cleared and I’ve got my things. I’ll head out right after this and be there before the rush. Thanks for checking in, Dolores—see you at Hobbs."
+      ],
+      [
+        "Dolores Abernathy",
+        "Good—thank you. I’m about five minutes out. If anything changes on your end, just call out when you get there, okay? I’ll be at the back door before the rush starts."
+      ],
+      [
+        "Maeve Millay",
+        "Perfect. I’m heading out right after I lock up—should be on the sidewalk in a minute. Thanks again, Dolores. See you at Hobbs."
+      ],
+      [
+        "Dolores Abernathy",
+        "Alright—great. I’ll be there at the back door, then. Drive safe on your walk, and don’t worry about me—I’m just making sure we’re both on time."
+      ],
+      [
+        "Maeve Millay",
+        "I will—thanks. I’ll call if anything slows me down, but I’m good. See you at the back door, Dolores."
+      ],
+      [
+        "Dolores Abernathy",
+        "Great—thanks, Maeve. I’ll see you at the back door. Just keep it steady and we’ll handle the rest together."
+      ]
+    ]
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:00",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating on-time arrival logistics for the morning rush, confirming Maeve is ready to head out and Dolores will meet her at the back door",
+    "original_description": "Maeve Millay is coordinating on-time arrival logistics for the morning rush, confirming Maeve is ready to head out and Dolores will meet her at the back door",
+    "embedding_key": "Maeve Millay is coordinating on-time arrival logistics for the morning rush, confirming Maeve is ready to head out and Dolores will meet her at the back door",
+    "poignancy": 2,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_45"
+    ]
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:24:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating on-time arrival logistics for the morning rush, confirming Maeve is ready to head out and Dolores will meet her at the back door",
+    "original_description": "Dolores Abernathy is coordinating on-time arrival logistics for the morning rush, confirming Maeve is ready to head out and Dolores will meet her at the back door",
+    "embedding_key": "Dolores Abernathy is coordinating on-time arrival logistics for the morning rush, confirming Maeve is ready to head out and Dolores will meet her at the back door",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:24:50",
+    "expiration": "2023-03-15 08:24:50",
+    "subject": "Maeve Millay",
+    "predicate": "arrive at",
+    "object": "Hobbs",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to arrive at Hobbs and meet Dolores at the back door before the rush starts, keeping her timing steady and calling if anything slows her down.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to arrive at Hobbs and meet Dolores at the back door before the rush starts, keeping her timing steady and calling if anything slows her down.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to arrive at Hobbs and meet Dolores at the back door before the rush starts, keeping her timing steady and calling if anything slows her down.",
+    "poignancy": 4,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "arrive at",
+      "hobbs"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:24:50",
+    "expiration": "2023-03-15 08:24:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "checked in to confirm she was set for",
+    "object": "the rush",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy checked in to confirm she was set for the rush and planned to meet her at the back door.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy checked in to confirm she was set for the rush and planned to meet her at the back door.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy checked in to confirm she was set for the rush and planned to meet her at the back door.",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "dolores abernathy",
+      "checked in to confirm she was set for",
+      "the rush"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Maeve Millay is waking up and completing the morning routine (waking up)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (waking up)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (waking up)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (eating breakfast)",
+    "original_description": "Maeve Millay is having breakfast (eating breakfast)",
+    "embedding_key": "Maeve Millay is having breakfast (eating breakfast)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:34:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+    "predicate": "in use for",
+    "object": "breakfast",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is in use for breakfast",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is in use for breakfast",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is in use for breakfast",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "cooking area",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:44:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:common room:common room table",
+    "predicate": "being used for",
+    "object": "breakfast",
+    "description": "the Ville:Dorm for Oak Hill College:common room:common room table is being used for breakfast",
+    "original_description": "the Ville:Dorm for Oak Hill College:common room:common room table is being used for breakfast",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:common room:common room table is being used for breakfast",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "common room table",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:54:30",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink",
+    "predicate": "being cleaned",
+    "object": "kitchen sink",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being cleaned",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being cleaned",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being cleaned",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "kitchen sink",
+      "kitchen sink"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:59:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:toaster",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:toaster is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "toaster",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:59:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "having",
+    "object": "breakfast",
+    "description": "Maeve Millay is having breakfast (packing items for the walk to work)",
+    "original_description": "Maeve Millay is having breakfast (packing items for the walk to work)",
+    "embedding_key": "Maeve Millay is having breakfast (packing items for the walk to work)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:02:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (checking the route to Hobbs Cafe)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (checking the route to Hobbs Cafe)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (checking the route to Hobbs Cafe)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:02:40",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:kitchen:cooking area is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "cooking area",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:07:20",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:common room:common room table",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "original_description": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:common room:common room table is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "common room table",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:23:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is coordinating a tightly controlled store POS and door-check routine with immediate status reporting requirements while keeping hands off Maeve’s grinder setting",
+    "original_description": "Dolores Abernathy is coordinating a tightly controlled store POS and door-check routine with immediate status reporting requirements while keeping hands off Maeve’s grinder setting",
+    "embedding_key": "Dolores Abernathy is coordinating a tightly controlled store POS and door-check routine with immediate status reporting requirements while keeping hands off Maeve’s grinder setting",
+    "poignancy": 4,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:10:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "washing",
+    "object": "washing face",
+    "description": "Maeve Millay is waking up and completing the morning routine (washing face)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (washing face)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (washing face)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "washing face"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:23:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving customers at",
+    "object": "Hobbs Cafe (checking the POS system)",
+    "description": "Dolores Abernathy is serving customers at Hobbs Cafe (checking the POS system)",
+    "original_description": "Dolores Abernathy is serving customers at Hobbs Cafe (checking the POS system)",
+    "embedding_key": "Dolores Abernathy is serving customers at Hobbs Cafe (checking the POS system)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe (checking the pos system)"
+    ],
+    "filling": null
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:23:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing the morning rush from 8:00 am to 12:00 pm (checking opening checklist)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing the morning rush from 8:00 am to 12:00 pm (checking opening checklist)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing the morning rush from 8:00 am to 12:00 pm (checking opening checklist)",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:23:30",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being used for",
+    "object": "cashier operations",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for cashier operations",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for cashier operations",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for cashier operations",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "cashier operations"
+    ],
+    "filling": null
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "follows",
+    "object": "a tight schedule",
+    "description": "Maeve has learned that her mornings run best when she follows a tight schedule—she feels safer and more capable when she leaves right after breakfast and keeps timing steady.",
+    "original_description": "Maeve has learned that her mornings run best when she follows a tight schedule—she feels safer and more capable when she leaves right after breakfast and keeps timing steady.",
+    "embedding_key": "Maeve has learned that her mornings run best when she follows a tight schedule—she feels safer and more capable when she leaves right after breakfast and keeps timing steady.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "follows",
+      "a tight schedule"
+    ],
+    "filling": [
+      "node_1",
+      "node_27",
+      "node_48",
+      "node_35",
+      "node_24",
+      "node_14",
+      "node_34",
+      "node_26",
+      "node_56",
+      "node_29"
+    ]
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "adjusts her behavior to avoid",
+    "object": "lateness and potential criticism",
+    "description": "She tends to feel pressure around being judged or scrutinized (especially by Bernard), so she preemptively adjusts her behavior to avoid lateness and potential criticism.",
+    "original_description": "She tends to feel pressure around being judged or scrutinized (especially by Bernard), so she preemptively adjusts her behavior to avoid lateness and potential criticism.",
+    "embedding_key": "She tends to feel pressure around being judged or scrutinized (especially by Bernard), so she preemptively adjusts her behavior to avoid lateness and potential criticism.",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "adjusts her behavior to avoid",
+      "lateness and potential criticism"
+    ],
+    "filling": [
+      "node_32",
+      "node_15",
+      "node_12",
+      "node_48",
+      "node_35",
+      "node_33",
+      "node_14",
+      "node_34"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "relying on",
+    "object": "Dolores",
+    "description": "Maeve relies on Dolores as an emotional and logistical anchor; their coordination reduces her stress and makes the workday feel more manageable.",
+    "original_description": "Maeve relies on Dolores as an emotional and logistical anchor; their coordination reduces her stress and makes the workday feel more manageable.",
+    "embedding_key": "Maeve relies on Dolores as an emotional and logistical anchor; their coordination reduces her stress and makes the workday feel more manageable.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "relying on",
+      "dolores"
+    ],
+    "filling": [
+      "node_38",
+      "node_12",
+      "node_47",
+      "node_13",
+      "node_46",
+      "node_59",
+      "node_33",
+      "node_49",
+      "node_30"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "notices and values",
+    "object": "reminders that prevent conflict",
+    "description": "She notices and values reminders that prevent conflict, suggesting her conflict-averse nature leads her to prioritize smooth interactions over improvisation.",
+    "original_description": "She notices and values reminders that prevent conflict, suggesting her conflict-averse nature leads her to prioritize smooth interactions over improvisation.",
+    "embedding_key": "She notices and values reminders that prevent conflict, suggesting her conflict-averse nature leads her to prioritize smooth interactions over improvisation.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "notices and values",
+      "reminders that prevent conflict"
+    ],
+    "filling": [
+      "node_32",
+      "node_15",
+      "node_12",
+      "node_48",
+      "node_13",
+      "node_35",
+      "node_33",
+      "node_14"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "internalizes responsibility for getting the basics right",
+    "object": "small operational details (routes, meeting points, POS/door-check routines, who meets where)",
+    "description": "Her worldview at work is that small operational details (routes, meeting points, POS/door-check routines, who meets where) determine whether the day goes smoothly—so she internalizes responsibility for getting the basics right.",
+    "original_description": "Her worldview at work is that small operational details (routes, meeting points, POS/door-check routines, who meets where) determine whether the day goes smoothly—so she internalizes responsibility for getting the basics right.",
+    "embedding_key": "Her worldview at work is that small operational details (routes, meeting points, POS/door-check routines, who meets where) determine whether the day goes smoothly—so she internalizes responsibility for getting the basics right.",
+    "poignancy": 6,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "internalizes responsibility for getting the basics right",
+      "small operational details (routes, meeting points, pos/door-check routines, who meets where)"
+    ],
+    "filling": [
+      "node_1",
+      "node_48",
+      "node_59",
+      "node_62",
+      "node_14",
+      "node_49",
+      "node_56"
+    ]
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "believes",
+    "object": "staying on schedule is the safest way to prevent stress and avoid making others (especially Bernard) impatient",
+    "description": "Maeve believes that staying on schedule is the safest way to prevent stress and avoid making others (especially Bernard) impatient.",
+    "original_description": "Maeve believes that staying on schedule is the safest way to prevent stress and avoid making others (especially Bernard) impatient.",
+    "embedding_key": "Maeve believes that staying on schedule is the safest way to prevent stress and avoid making others (especially Bernard) impatient.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "believes",
+      "staying on schedule is the safest way to prevent stress and avoid making others (especially bernard) impatient"
+    ],
+    "filling": [
+      "node_13",
+      "node_14",
+      "node_15",
+      "node_12",
+      "node_35",
+      "node_48",
+      "node_32",
+      "node_1",
+      "node_33",
+      "node_34",
+      "node_46"
+    ]
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "feels more secure when",
+    "object": "structured and predictable morning",
+    "description": "Maeve feels more secure when her morning is structured and predictable, because it reduces the chance of being flustered or “put on the spot.”",
+    "original_description": "Maeve feels more secure when her morning is structured and predictable, because it reduces the chance of being flustered or “put on the spot.”",
+    "embedding_key": "Maeve feels more secure when her morning is structured and predictable, because it reduces the chance of being flustered or “put on the spot.”",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "feels more secure when",
+      "structured and predictable morning"
+    ],
+    "filling": [
+      "node_24",
+      "node_14",
+      "node_18",
+      "node_26",
+      "node_27",
+      "node_35",
+      "node_48",
+      "node_1",
+      "node_34"
+    ]
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:11:50",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+    "predicate": "is being used for",
+    "object": "washing face",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used for washing face",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used for washing face",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used for washing face",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bathroom sink",
+      "washing face"
+    ],
+    "filling": null
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "values",
+    "object": "teamwork",
+    "description": "Maeve values coordinated teamwork and sees Dolores as a stabilizing presence who helps manage logistics so Maeve can focus on getting through the rush.",
+    "original_description": "Maeve values coordinated teamwork and sees Dolores as a stabilizing presence who helps manage logistics so Maeve can focus on getting through the rush.",
+    "embedding_key": "Maeve values coordinated teamwork and sees Dolores as a stabilizing presence who helps manage logistics so Maeve can focus on getting through the rush.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "values",
+      "teamwork"
+    ],
+    "filling": [
+      "node_13",
+      "node_30",
+      "node_12",
+      "node_47",
+      "node_33",
+      "node_46"
+    ]
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "internalizes",
+    "object": "that small timing details matter a lot in her workplace environment, shaping her expectation that delays have social consequences.",
+    "description": "Maeve internalizes that small timing details matter a lot in her workplace environment, shaping her expectation that delays have social consequences.",
+    "original_description": "Maeve internalizes that small timing details matter a lot in her workplace environment, shaping her expectation that delays have social consequences.",
+    "embedding_key": "Maeve internalizes that small timing details matter a lot in her workplace environment, shaping her expectation that delays have social consequences.",
+    "poignancy": 6,
+    "valence": -4,
+    "keywords": [
+      "maeve millay",
+      "internalizes",
+      "that small timing details matter a lot in her workplace environment, shaping her expectation that delays have social consequences."
+    ],
+    "filling": [
+      "node_14",
+      "node_15",
+      "node_12",
+      "node_35",
+      "node_48",
+      "node_32",
+      "node_34"
+    ]
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "leans toward",
+    "object": "task-oriented, low-conflict interactions",
+    "description": "Maeve’s worldview leans toward task-oriented, low-conflict interactions: she plans and communicates mainly to keep things running smoothly rather than to seek emotional connection at work.",
+    "original_description": "Maeve’s worldview leans toward task-oriented, low-conflict interactions: she plans and communicates mainly to keep things running smoothly rather than to seek emotional connection at work.",
+    "embedding_key": "Maeve’s worldview leans toward task-oriented, low-conflict interactions: she plans and communicates mainly to keep things running smoothly rather than to seek emotional connection at work.",
+    "poignancy": 6,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "leans toward",
+      "task-oriented, low-conflict interactions"
+    ],
+    "filling": [
+      "node_13",
+      "node_14",
+      "node_48",
+      "node_32",
+      "node_1",
+      "node_33",
+      "node_59",
+      "node_46"
+    ]
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "treats",
+    "object": "timing as a non-negotiable system",
+    "description": "Maeve learns that her mornings go best when she treats timing as a non-negotiable system—small delays feel risky because the day’s tone can sour quickly.",
+    "original_description": "Maeve learns that her mornings go best when she treats timing as a non-negotiable system—small delays feel risky because the day’s tone can sour quickly.",
+    "embedding_key": "Maeve learns that her mornings go best when she treats timing as a non-negotiable system—small delays feel risky because the day’s tone can sour quickly.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "treats",
+      "timing as a non-negotiable system"
+    ],
+    "filling": [
+      "node_48",
+      "node_32",
+      "node_46",
+      "node_1",
+      "node_35",
+      "node_15",
+      "node_13",
+      "node_34",
+      "node_12",
+      "node_14",
+      "node_47"
+    ]
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "feels most secure when she has",
+    "object": "a clear, task-oriented plan and a specific point of contact (meeting at the back door)",
+    "description": "She feels most secure when she has a clear, task-oriented plan and a specific point of contact (meeting at the back door), which reduces the stress of being put on the spot.",
+    "original_description": "She feels most secure when she has a clear, task-oriented plan and a specific point of contact (meeting at the back door), which reduces the stress of being put on the spot.",
+    "embedding_key": "She feels most secure when she has a clear, task-oriented plan and a specific point of contact (meeting at the back door), which reduces the stress of being put on the spot.",
+    "poignancy": 7,
+    "valence": 6,
+    "keywords": [
+      "maeve millay",
+      "feels most secure when she has",
+      "a clear, task-oriented plan and a specific point of contact (meeting at the back door)"
+    ],
+    "filling": [
+      "node_48",
+      "node_46",
+      "node_38",
+      "node_33",
+      "node_1",
+      "node_13",
+      "node_34",
+      "node_47"
+    ]
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "anticipates",
+    "object": "criticism/testiness",
+    "description": "Maeve’s relationship with Bernard (and the fear of his reaction) shapes her emotional state: she anticipates criticism/testiness when things run late, so she self-regulates to avoid scrutiny.",
+    "original_description": "Maeve’s relationship with Bernard (and the fear of his reaction) shapes her emotional state: she anticipates criticism/testiness when things run late, so she self-regulates to avoid scrutiny.",
+    "embedding_key": "Maeve’s relationship with Bernard (and the fear of his reaction) shapes her emotional state: she anticipates criticism/testiness when things run late, so she self-regulates to avoid scrutiny.",
+    "poignancy": 8,
+    "valence": -5,
+    "keywords": [
+      "maeve millay",
+      "anticipates",
+      "criticism/testiness"
+    ],
+    "filling": [
+      "node_32",
+      "node_15",
+      "node_35",
+      "node_34",
+      "node_14"
+    ]
+  },
+  "node_76": {
+    "node_count": 76,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "keeps from escalating",
+    "object": "conflict and chaos from escalating",
+    "description": "Her bond with Dolores is reinforced by reliability and check-ins; Maeve likely concludes that steady coordination from a colleague is what keeps conflict and chaos from escalating.",
+    "original_description": "Her bond with Dolores is reinforced by reliability and check-ins; Maeve likely concludes that steady coordination from a colleague is what keeps conflict and chaos from escalating.",
+    "embedding_key": "Her bond with Dolores is reinforced by reliability and check-ins; Maeve likely concludes that steady coordination from a colleague is what keeps conflict and chaos from escalating.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "keeps from escalating",
+      "conflict and chaos from escalating"
+    ],
+    "filling": [
+      "node_49",
+      "node_30",
+      "node_46",
+      "node_33",
+      "node_59",
+      "node_13",
+      "node_47"
+    ]
+  },
+  "node_77": {
+    "node_count": 77,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:23:30",
+    "expiration": "2023-03-15 09:23:30",
+    "subject": "Maeve Millay",
+    "predicate": "internalizes",
+    "object": "reminders about not rushing",
+    "description": "Even in routine, Maeve notices and internalizes reminders about not rushing—suggesting she believes that calm execution (leaving right after breakfast, not cutting it close) is the way to prevent problems.",
+    "original_description": "Even in routine, Maeve notices and internalizes reminders about not rushing—suggesting she believes that calm execution (leaving right after breakfast, not cutting it close) is the way to prevent problems.",
+    "embedding_key": "Even in routine, Maeve notices and internalizes reminders about not rushing—suggesting she believes that calm execution (leaving right after breakfast, not cutting it close) is the way to prevent problems.",
+    "poignancy": 6,
+    "valence": 4,
+    "keywords": [
+      "maeve millay",
+      "internalizes",
+      "reminders about not rushing"
+    ],
+    "filling": [
+      "node_35",
+      "node_15",
+      "node_34",
+      "node_13",
+      "node_12",
+      "node_14"
+    ]
+  },
+  "node_78": {
+    "node_count": 78,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:23:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating timed back-door deliveries with status check-ins while keeping hands off the locked grinder area and confirming lights/equipment stability after each item",
+    "original_description": "coordinating timed back-door deliveries with status check-ins while keeping hands off the locked grinder area and confirming lights/equipment stability after each item",
+    "embedding_key": "coordinating timed back-door deliveries with status check-ins while keeping hands off the locked grinder area and confirming lights/equipment stability after each item",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Maeve—hey. You’re on the main path, right? Just a quick check: are you still on track for breakfast without rushing? And remember, Bernard’s got the grinder setting locked—no adjustments, and I won’t touch it either. If anything changes on your end, tell me immediately."
+      ],
+      [
+        "Maeve Millay",
+        "Yeah—main path, still on track. I’m not rushing, but I’m keeping pace so I make breakfast on time. And got it about the grinder—locked and you won’t touch it. If anything slows me down, I’ll tell you right away. See you at the back door when I get there."
+      ],
+      [
+        "Dolores Abernathy",
+        "Good—thank you. I’ll be at the back door about five minutes out. I’ll call status after each back-door item, and I won’t hover near your grinder. If you hit any delay, text/call me right away before you get there."
+      ],
+      [
+        "Maeve Millay",
+        "Perfect. I’m about a minute out—still on the main path. I’ll call/text if anything unexpected hits, and I’ll meet you at the back door right on time."
+      ],
+      [
+        "Dolores Abernathy",
+        "Okay—thank you. I’ll stay put and keep my hands off anything near your grinder. If you’re even a little behind, message me before you reach the back door, and I’ll adjust my timing on my side. See you there."
+      ],
+      [
+        "Maeve Millay",
+        "Thanks, Dolores. I’m coming up on the cafe now—still on schedule. I’ll message you the moment I’m at the back door, and I’ll keep my hands off the grinder area like you said. See you in a minute."
+      ],
+      [
+        "Dolores Abernathy",
+        "Great—thank you. I’m standing by on my side and I won’t touch anything near the grinder. Once you’re at the back door, send me the quick confirmation and I’ll report status to Bernard immediately after each item is secured."
+      ],
+      [
+        "Maeve Millay",
+        "I’m at the back door now—confirming I’m on time. I’m not touching anything near the grinder. I’ll secure my first item and then report to you right after."
+      ],
+      [
+        "Dolores Abernathy",
+        "Got it—thanks. I’m watching from my side. Send me the quick confirmation after each back-door item is secured, and I’ll report to Bernard immediately. I’m not touching anything near your grinder."
+      ],
+      [
+        "Maeve Millay",
+        "Okay—first item secured. Back door check is good on my end. Sending status now. I’m staying clear of the grinder area like we agreed."
+      ],
+      [
+        "Dolores Abernathy",
+        "Received—thank you. I’m confirming on my side: lights/equipment stay stable, and I’m keeping my hands off your grinder area. Send the next back-door item confirmation right after it’s secured, and I’ll report to Bernard immediately after each one."
+      ],
+      [
+        "Maeve Millay",
+        "Second back-door item secured—confirming now. I’m still clear of the grinder area, and everything looks stable on my end. Sending the next status as soon as the last item’s in place."
+      ],
+      [
+        "Dolores Abernathy",
+        "Received—thank you. I’ve got lights/equipment stable on my side, and I’m keeping my hands off your grinder area. Go ahead with the next item; after it’s secured, send the quick confirmation and I’ll report to Bernard immediately."
+      ],
+      [
+        "Maeve Millay",
+        "On it—third back-door item is secured now. Confirming: I’m still clear of the grinder area, and everything looks stable on my end. Sending status to you immediately."
+      ],
+      [
+        "Dolores Abernathy",
+        "Received—thank you, Maeve. I’m confirming on my side: lights/equipment remain stable, and I’m keeping my hands off your grinder area. Send the next back-door item confirmation as soon as it’s secured, and I’ll report to Bernard immediately after each one."
+      ],
+      [
+        "Maeve Millay",
+        "Got it—next item secured now. Confirming: I’m still clear of the grinder area, and everything looks stable on my end. Sending the status to you right away."
+      ]
+    ]
+  },
+  "node_79": {
+    "node_count": 79,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:23:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating timed back-door deliveries with status check-ins while keeping hands off the locked grinder area and confirming lights/equipment stability after each item",
+    "original_description": "Maeve Millay is coordinating timed back-door deliveries with status check-ins while keeping hands off the locked grinder area and confirming lights/equipment stability after each item",
+    "embedding_key": "Maeve Millay is coordinating timed back-door deliveries with status check-ins while keeping hands off the locked grinder area and confirming lights/equipment stability after each item",
+    "poignancy": 3,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_78"
+    ]
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:15:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "completing",
+    "object": "brushing teeth",
+    "description": "Maeve Millay is waking up and completing the morning routine (brushing teeth)",
+    "original_description": "Maeve Millay is waking up and completing the morning routine (brushing teeth)",
+    "embedding_key": "Maeve Millay is waking up and completing the morning routine (brushing teeth)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "brushing teeth"
+    ],
+    "filling": null
+  },
+  "node_80": {
+    "node_count": 80,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:23:40",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating timed back-door deliveries with status check-ins while keeping hands off the locked grinder area and confirming lights/equipment stability after each item",
+    "original_description": "Dolores Abernathy is coordinating timed back-door deliveries with status check-ins while keeping hands off the locked grinder area and confirming lights/equipment stability after each item",
+    "embedding_key": "Dolores Abernathy is coordinating timed back-door deliveries with status check-ins while keeping hands off the locked grinder area and confirming lights/equipment stability after each item",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_81": {
+    "node_count": 81,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:25:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "behind the cafe counter",
+    "object": "being checked and prepared for opening",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked and prepared for opening",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked and prepared for opening",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked and prepared for opening",
+    "poignancy": 2,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "being checked and prepared for opening"
+    ],
+    "filling": null
+  },
+  "node_82": {
+    "node_count": 82,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:29:50",
+    "expiration": "2023-03-15 09:29:50",
+    "subject": "Maeve Millay",
+    "predicate": "needs to remember to",
+    "object": "Maeve Millay's planning",
+    "description": "For Maeve Millay's planning: Maeve Millay needs to remember to stay on the main path, keep pace so she arrives at the back door on time for breakfast, avoid touching anything near the grinder area, and text/call Dolores immediately if any delay or unexpected issue occurs before or after each back-door item is secured.",
+    "original_description": "For Maeve Millay's planning: Maeve Millay needs to remember to stay on the main path, keep pace so she arrives at the back door on time for breakfast, avoid touching anything near the grinder area, and text/call Dolores immediately if any delay or unexpected issue occurs before or after each back-door item is secured.",
+    "embedding_key": "For Maeve Millay's planning: Maeve Millay needs to remember to stay on the main path, keep pace so she arrives at the back door on time for breakfast, avoid touching anything near the grinder area, and text/call Dolores immediately if any delay or unexpected issue occurs before or after each back-door item is secured.",
+    "poignancy": 6,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "needs to remember to",
+      "maeve millay's planning"
+    ],
+    "filling": null
+  },
+  "node_83": {
+    "node_count": 83,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:29:50",
+    "expiration": "2023-03-15 09:29:50",
+    "subject": "Dolores Abernathy",
+    "predicate": "kept",
+    "object": "the grinder area",
+    "description": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy kept the grinder setting locked and repeatedly emphasized that she would not touch the grinder area.",
+    "original_description": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy kept the grinder setting locked and repeatedly emphasized that she would not touch the grinder area.",
+    "embedding_key": "Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy kept the grinder setting locked and repeatedly emphasized that she would not touch the grinder area.",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "kept",
+      "the grinder area"
+    ],
+    "filling": null
+  },
+  "node_84": {
+    "node_count": 84,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:30:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (walking along the main path toward the cafe)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (walking along the main path toward the cafe)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (walking along the main path toward the cafe)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_85": {
+    "node_count": 85,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:30:10",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving customers at",
+    "object": "checking the POS system",
+    "description": "Dolores Abernathy is serving customers at Hobbs Cafe (checking the POS system)",
+    "original_description": "Dolores Abernathy is serving customers at Hobbs Cafe (checking the POS system)",
+    "embedding_key": "Dolores Abernathy is serving customers at Hobbs Cafe (checking the POS system)",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "dolores abernathy",
+      "checking the pos system"
+    ],
+    "filling": null
+  },
+  "node_86": {
+    "node_count": 86,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:30:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating is",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_87": {
+    "node_count": 87,
+    "type_count": 58,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:38:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_88": {
+    "node_count": 88,
+    "type_count": 59,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:48:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to (approaching and slowing down)",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe (approaching Hobbs Cafe and slowing down)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe (approaching Hobbs Cafe and slowing down)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe (approaching Hobbs Cafe and slowing down)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_89": {
+    "node_count": 89,
+    "type_count": 60,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:54:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "serving customers (prepping milk and labeling pitchers)",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is serving customers at Hobbs Cafe (prepping milk and labeling pitchers)",
+    "original_description": "Dolores Abernathy is serving customers at Hobbs Cafe (prepping milk and labeling pitchers)",
+    "embedding_key": "Dolores Abernathy is serving customers at Hobbs Cafe (prepping milk and labeling pitchers)",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:15:10",
+    "expiration": null,
+    "subject": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+    "predicate": "being used for",
+    "object": "brushing teeth",
+    "description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used for brushing teeth",
+    "original_description": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used for brushing teeth",
+    "embedding_key": "the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is being used for brushing teeth",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bathroom sink",
+      "brushing teeth"
+    ],
+    "filling": null
+  },
+  "node_90": {
+    "node_count": 90,
+    "type_count": 61,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:58:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "storing",
+    "object": "milk",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is being used for storing milk",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is being used for storing milk",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is being used for storing milk",
+    "poignancy": 1,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "milk"
+    ],
+    "filling": null
+  },
+  "node_91": {
+    "node_count": 91,
+    "type_count": 4,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:58:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "coordinating a strict, step-by-step security check with Maeve to keep hands off the grinder, confirm back-door lights/equipment and register boot status at 8:00, and begin espresso-station prep only after stability is verified",
+    "original_description": "coordinating a strict, step-by-step security check with Maeve to keep hands off the grinder, confirm back-door lights/equipment and register boot status at 8:00, and begin espresso-station prep only after stability is verified",
+    "embedding_key": "coordinating a strict, step-by-step security check with Maeve to keep hands off the grinder, confirm back-door lights/equipment and register boot status at 8:00, and begin espresso-station prep only after stability is verified",
+    "poignancy": 4,
+    "valence": -6,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve. You’re late by a minute—don’t make it a habit. You do not touch the grinder setting. You don’t hover near it. Stand where I can see you and wait for my instruction. Report when you’re in position, item-by-item—no explanations, no improvising."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. I’m in position where you can see me. I will not touch the grinder setting or hover near it. Standing by for your instruction."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Now wait. Back door lights/equipment first—then register boot status. I want you standing clear of Maeve’s grinder area the entire time. When I say “confirm,” you report only: grinder setting unchanged—yes or no. If anything shifts, you call it out immediately."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. I’m standing clear of the grinder area. I will report back-door lights/equipment first, then register boot status. When you say “confirm,” I’ll answer only: grinder setting unchanged—yes or no. Waiting for your instruction."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve—back door check is in progress. Hold position. Do not move closer to the grinder area. When I say “confirm,” answer only yes or no: grinder setting unchanged. If you see any change in lights/equipment or register boot status, you report it immediately—no commentary."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. Holding position and staying clear of the grinder area. I will report any back-door lights/equipment changes or register boot status immediately. Waiting for your “confirm.”"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve. Stand still. I’m unlocking at 8:00 sharp—no movement while I do it. When I say “confirm,” you answer only: grinder setting unchanged—yes or no. If the back-door lights/equipment or register boot status changes before then, you report it immediately."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. Standing still and clear of the grinder area while you unlock at 8:00 sharp. I will report any changes to back-door lights/equipment or register boot status immediately. Waiting for your “confirm.”"
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve—doors unlocked at 8:00. Hold position. Back-door lights/equipment: are they stable right now? Answer only yes or no."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard."
+      ],
+      [
+        "Bernard Lowe",
+        "Register boot status—confirm now. Answer only: grinder setting unchanged—yes or no."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. Grinder setting unchanged—yes."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve. Doors are open. Back-door lights/equipment and register boot are stable—good. Now you start your prep at the espresso station only. Hands off the grinder area. If you need to adjust anything, you stop and call me. Do not move until I say so."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. I’m starting my prep at the espresso station only. Hands off the grinder area. If I need to adjust anything, I will stop and call you. Waiting for your instruction."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve. Keep it that way. No touching the grinder area. If the back-door lights/equipment or the register boot status changes at any point, you call it out immediately—then stop. I’m coming back to check the espresso station in two minutes."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. I’m keeping hands off the grinder area and will call out immediately if the back-door lights/equipment or register boot status changes, then stop. Waiting for you to check the espresso station in two minutes."
+      ]
+    ]
+  },
+  "node_92": {
+    "node_count": 92,
+    "type_count": 62,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:58:40",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating a strict, step-by-step security check with Maeve to keep hands off the grinder, confirm back-door lights/equipment and register boot status at 8:00, and begin espresso-station prep only after stability is verified",
+    "original_description": "Maeve Millay is coordinating a strict, step-by-step security check with Maeve to keep hands off the grinder, confirm back-door lights/equipment and register boot status at 8:00, and begin espresso-station prep only after stability is verified",
+    "embedding_key": "Maeve Millay is coordinating a strict, step-by-step security check with Maeve to keep hands off the grinder, confirm back-door lights/equipment and register boot status at 8:00, and begin espresso-station prep only after stability is verified",
+    "poignancy": 4,
+    "valence": -1,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": [
+      "node_91"
+    ]
+  },
+  "node_93": {
+    "node_count": 93,
+    "type_count": 63,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:59:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating a strict, step-by-step security check with Maeve to keep hands off the grinder, confirm back-door lights/equipment and register boot status at 8:00, and begin espresso-station prep only after stability is verified",
+    "original_description": "Bernard Lowe is coordinating a strict, step-by-step security check with Maeve to keep hands off the grinder, confirm back-door lights/equipment and register boot status at 8:00, and begin espresso-station prep only after stability is verified",
+    "embedding_key": "Bernard Lowe is coordinating a strict, step-by-step security check with Maeve to keep hands off the grinder, confirm back-door lights/equipment and register boot status at 8:00, and begin espresso-station prep only after stability is verified",
+    "poignancy": 6,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": null
+  }
+}

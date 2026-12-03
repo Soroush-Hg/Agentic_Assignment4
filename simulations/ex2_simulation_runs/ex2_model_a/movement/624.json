@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to troubleshoot a malfunctioning coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? We're already behind schedule. Get the coffee machine working, now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying, Bernard, but I need some help. Can you please show me how to fix the coffee machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Just fix it, Maeve. I don't have time for this."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the issue, Bernard, but I need some guidance. Can you please show me what's going on with the coffee machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? We're already behind schedule. Get the coffee machine working, now."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the issue, but I need some guidance. Can you please show me what's going on with the coffee machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you've had three chances to fix this machine. What's your excuse now?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the issue, but I need some guidance. Can you please show me what's going on with the coffee machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, what is wrong with you? Can't you even fix a simple coffee machine?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that the coffee machine is malfunctioning, but I need your guidance to troubleshoot the issue. Can you please show me what's going on with the machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just fix the machine or get out of my sight."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the issue, Bernard, but I need your guidance to fix the coffee machine. Can you please show me what's going on with the machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you've had three chances to fix this machine. What's your excuse now?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I need your help to troubleshoot the coffee machine. Can we take a step back and figure this out together?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Can't you just fix the machine already?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I need your help to troubleshoot the coffee machine. Can we take a step back and figure this out together?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        98,
+        42
+      ],
+      "pronunciato": "🍳🍴",
+      "description": "having breakfast (eating breakfast) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to troubleshoot a malfunctioning coffee machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? We're already behind schedule. Get the coffee machine working, now."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying, Bernard, but I need some help. Can you please show me how to fix the coffee machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Just fix it, Maeve. I don't have time for this."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the issue, Bernard, but I need some guidance. Can you please show me what's going on with the coffee machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? We're already behind schedule. Get the coffee machine working, now."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the issue, but I need some guidance. Can you please show me what's going on with the coffee machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you've had three chances to fix this machine. What's your excuse now?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the issue, but I need some guidance. Can you please show me what's going on with the coffee machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, what is wrong with you? Can't you even fix a simple coffee machine?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that the coffee machine is malfunctioning, but I need your guidance to troubleshoot the issue. Can you please show me what's going on with the machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just fix the machine or get out of my sight."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to troubleshoot the issue, Bernard, but I need your guidance to fix the coffee machine. Can you please show me what's going on with the machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you've had three chances to fix this machine. What's your excuse now?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I need your help to troubleshoot the coffee machine. Can we take a step back and figure this out together?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Can't you just fix the machine already?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I need your help to troubleshoot the coffee machine. Can we take a step back and figure this out together?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:43:00"
+  }
+}

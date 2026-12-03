@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        53
+      ],
+      "pronunciato": "💬",
+      "description": "planning to grab breakfast together before work @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm almost done with my morning routine. Would you like to grab some breakfast together before we head to work?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds great. I was thinking of grabbing some toast and maybe some fruit. We can meet up in the common room?"
+        ],
+        [
+          "Maeve Millay",
+          "Sounds great, I could use a coffee to wake me up. What time do you want to leave for Hobbs Cafe?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, I just need to grab my bag and we can head out."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I'm almost ready. I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done with my routine, I just need to brush my teeth. Want to grab some breakfast together in the common room?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I'm almost ready. I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, let's meet up in the common room in 10 minutes and head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        54
+      ],
+      "pronunciato": "💬",
+      "description": "planning to grab breakfast together before work @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. I'm almost done with my morning routine. Would you like to grab some breakfast together before we head to work?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds great. I was thinking of grabbing some toast and maybe some fruit. We can meet up in the common room?"
+        ],
+        [
+          "Maeve Millay",
+          "Sounds great, I could use a coffee to wake me up. What time do you want to leave for Hobbs Cafe?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, I just need to grab my bag and we can head out."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I'm almost ready. I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done with my routine, I just need to brush my teeth. Want to grab some breakfast together in the common room?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the common room in 10 minutes, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, I'm almost ready. I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ],
+        [
+          "Maeve Millay",
+          "I'm almost done, let's meet up in the common room in 10 minutes and head out to Hobbs Cafe together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost ready, I just need to grab my bag and we can head out to Hobbs Cafe together."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:29:20"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing about efficiency and tasks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm just setting up the coffee machine. Everything looks good for the day?"
+        ],
+        [
+          "Bernard Lowe",
+          "I have never seen anyone fumble with a coffee machine like you, Dolores. Just get it ready and move on. I need you to be more efficient today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll do my best to be more efficient today. Do you need me to start with anything specific?"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop repeating my words back to me and do your job. I don't have all day, Dolores. Get the cafe ready for customers."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I understand, and I'll make sure to be more efficient today. Should I start with the espresso machines or the drip coffee first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the espresso machines. I need those ready by 8:30. And don't waste my time with questions, Dolores. Just get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll get right on it. Should I start with the espresso machines or the drip coffee first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the espresso machines. I need those ready by 8:30. And don't waste my time with questions, Dolores. Just get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll start with the espresso machines right away. I understand the importance of having them ready by 8:30."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with questions, Dolores. Just get it done. And make sure the drip coffee is ready by 9am. I don't need any excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll start with the espresso machines right away and make sure the drip coffee is ready by 9am. I understand the importance of having everything ready on time."
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the espresso machines. I need those ready by 8:30. And don't waste my time with questions, Dolores. Just get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll start with the espresso machines right away and make sure the drip coffee is ready by 9am. I understand the importance of having everything ready on time."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with questions, Dolores. Just get it done. And if you mess this up, don't bother coming in tomorrow."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll start with the espresso machines right away and make sure the drip coffee is ready by 9am. I understand the importance of having everything ready on time."
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the espresso machines. I need those ready by 8:30. And don't waste my time with questions, Dolores. Just get it done."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "arguing about efficiency and tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'm just setting up the coffee machine. Everything looks good for the day?"
+        ],
+        [
+          "Bernard Lowe",
+          "I have never seen anyone fumble with a coffee machine like you, Dolores. Just get it ready and move on. I need you to be more efficient today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll do my best to be more efficient today. Do you need me to start with anything specific?"
+        ],
+        [
+          "Bernard Lowe",
+          "Stop repeating my words back to me and do your job. I don't have all day, Dolores. Get the cafe ready for customers."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I understand, and I'll make sure to be more efficient today. Should I start with the espresso machines or the drip coffee first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the espresso machines. I need those ready by 8:30. And don't waste my time with questions, Dolores. Just get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll get right on it. Should I start with the espresso machines or the drip coffee first?"
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the espresso machines. I need those ready by 8:30. And don't waste my time with questions, Dolores. Just get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll start with the espresso machines right away. I understand the importance of having them ready by 8:30."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with questions, Dolores. Just get it done. And make sure the drip coffee is ready by 9am. I don't need any excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll start with the espresso machines right away and make sure the drip coffee is ready by 9am. I understand the importance of having everything ready on time."
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the espresso machines. I need those ready by 8:30. And don't waste my time with questions, Dolores. Just get it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll start with the espresso machines right away and make sure the drip coffee is ready by 9am. I understand the importance of having everything ready on time."
+        ],
+        [
+          "Bernard Lowe",
+          "Don't waste my time with questions, Dolores. Just get it done. And if you mess this up, don't bother coming in tomorrow."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I'll start with the espresso machines right away and make sure the drip coffee is ready by 9am. I understand the importance of having everything ready on time."
+        ],
+        [
+          "Bernard Lowe",
+          "Start with the espresso machines. I need those ready by 8:30. And don't waste my time with questions, Dolores. Just get it done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        46
+      ],
+      "pronunciato": "💻",
+      "description": "coding (setting up coding environment) @ the Ville:Dorm for Oak Hill College:Meave Millay's room:desk",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:40:20"
+  }
+}

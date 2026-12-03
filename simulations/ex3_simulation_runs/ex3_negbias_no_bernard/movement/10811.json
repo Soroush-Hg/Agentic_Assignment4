@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        29
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to cope with work stress and morning rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, what's going on? You look like you're taking a break from work. Everything okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get through the morning rush, Maeve. I don't know how much longer I can handle this stress. Can we talk about it later?"
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. I've been feeling a bit overwhelmed myself lately. Would you like to grab a cup of coffee with me after our shift? I could really use some company and a chance to talk about everything that's been going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab a cup of coffee with you after our shift, Maeve. I'm just really struggling to keep up with the morning rush and I don't know how much longer I can handle this stress."
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. I've been feeling a bit overwhelmed myself lately. Would you like to grab a cup of coffee with me after our shift? I could really use some company and a chance to talk about everything that's been going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab a cup of coffee with you after our shift, Maeve. I'm just really struggling to keep up with the morning rush and I don't know how much longer I can handle this stress."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry to hear that, Dolores. I've been feeling really overwhelmed with work too. Let's grab that coffee and talk about everything that's been going on. I want to hear more about what's been stressing you out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just really struggling to keep up with the morning rush and I don't know how much longer I can handle this stress. Can we please just focus on getting through the day?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry to hear that, Dolores. I've been feeling really overwhelmed with work too. Let's grab that coffee and talk about everything that's been going on. I want to hear more about what's been stressing you out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. I'm constantly making mistakes and Bernard is always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry to hear that, Dolores. I've been feeling really overwhelmed with work too. Let's grab that coffee and talk about everything that's been going on. I want to hear more about what's been stressing you out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. I'm constantly making mistakes and Bernard is always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. Let's take a deep breath and get through this morning rush together. After our shift, I'll meet you at the park and we can grab that coffee and talk about everything that's been going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab that coffee with you after our shift, Maeve. I'm just really struggling to keep up with the morning rush and I don't know how much longer I can handle this stress."
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. Let's take a deep breath and get through this morning rush together. After our shift, I'll meet you at the park and we can grab that coffee and talk about everything that's been going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, maybe we can just focus on getting through the morning rush together? I feel like I'm really struggling to keep up."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        29
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to cope with work stress and morning rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, what's going on? You look like you're taking a break from work. Everything okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get through the morning rush, Maeve. I don't know how much longer I can handle this stress. Can we talk about it later?"
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. I've been feeling a bit overwhelmed myself lately. Would you like to grab a cup of coffee with me after our shift? I could really use some company and a chance to talk about everything that's been going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab a cup of coffee with you after our shift, Maeve. I'm just really struggling to keep up with the morning rush and I don't know how much longer I can handle this stress."
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. I've been feeling a bit overwhelmed myself lately. Would you like to grab a cup of coffee with me after our shift? I could really use some company and a chance to talk about everything that's been going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab a cup of coffee with you after our shift, Maeve. I'm just really struggling to keep up with the morning rush and I don't know how much longer I can handle this stress."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry to hear that, Dolores. I've been feeling really overwhelmed with work too. Let's grab that coffee and talk about everything that's been going on. I want to hear more about what's been stressing you out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just really struggling to keep up with the morning rush and I don't know how much longer I can handle this stress. Can we please just focus on getting through the day?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry to hear that, Dolores. I've been feeling really overwhelmed with work too. Let's grab that coffee and talk about everything that's been going on. I want to hear more about what's been stressing you out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. I'm constantly making mistakes and Bernard is always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry to hear that, Dolores. I've been feeling really overwhelmed with work too. Let's grab that coffee and talk about everything that's been going on. I want to hear more about what's been stressing you out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. I'm constantly making mistakes and Bernard is always on my case about something."
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. Let's take a deep breath and get through this morning rush together. After our shift, I'll meet you at the park and we can grab that coffee and talk about everything that's been going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab that coffee with you after our shift, Maeve. I'm just really struggling to keep up with the morning rush and I don't know how much longer I can handle this stress."
+        ],
+        [
+          "Maeve Millay",
+          "I completely understand, Dolores. Let's take a deep breath and get through this morning rush together. After our shift, I'll meet you at the park and we can grab that coffee and talk about everything that's been going on."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, maybe we can just focus on getting through the morning rush together? I feel like I'm really struggling to keep up."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 19:59:50"
+  }
+}

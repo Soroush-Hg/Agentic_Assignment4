@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🚮🍽️",
+      "description": "monitoring cafe cleanliness @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing work-related stress and seeking support @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, how's it going? I'm trying to get the cafe ready for the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Hi Dolores, I'm doing alright, just trying to finish up my tasks for the day. How about you? Everything going smoothly?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get everything in order for the morning rush, but Bernard's been breathing down my neck about the coffee machine. I'm not sure if I'm doing everything right."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to finish up the rest of my tasks, but Bernard's been giving me a hard time about the coffee machine too. Do you think it's okay if I just finish cleaning up the cafe and then we can take a break?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds good. I'll just finish up this last task and then we can take a break. I'm getting a bit anxious about Bernard's criticism, though. I don't want to mess up anything else."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure it'll be fine, Dolores. We'll get everything sorted out. Do you want to grab dinner with me after our shift to take your mind off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing anything right. Bernard's always criticizing me and it's making me really anxious. I just want to get everything perfect for him."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure it'll be fine, Dolores. We'll get everything sorted out. Do you want to grab dinner with me after our shift to take your mind off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing anything right. Bernard's always criticizing me and it's making me really anxious. I just want to get everything perfect for him."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure it'll be fine, Dolores. We'll get everything sorted out. Do you want to grab dinner with me after our shift to take your mind off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I think I just need to focus on getting everything done and then I'll be okay. I don't want to mess up anything else."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure it'll be fine, Dolores. We'll get everything sorted out. Do you want to grab dinner with me after our shift to take your mind off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry, Maeve, but I think I'm going to go talk to Bernard about the espresso machine. I don't want to mess up anything else, and I want to make sure I'm doing everything right."
+        ],
+        [
+          "Maeve Millay",
+          "That's a good idea, Dolores. I'll help you get everything sorted out. We can take a break and then get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard about the espresso machine, and then we can take a break and get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'll help you get everything sorted out. Why don't we take a break and then get back to work?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing work-related stress and seeking support @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, how's it going? I'm trying to get the cafe ready for the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Hi Dolores, I'm doing alright, just trying to finish up my tasks for the day. How about you? Everything going smoothly?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get everything in order for the morning rush, but Bernard's been breathing down my neck about the coffee machine. I'm not sure if I'm doing everything right."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to finish up the rest of my tasks, but Bernard's been giving me a hard time about the coffee machine too. Do you think it's okay if I just finish cleaning up the cafe and then we can take a break?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, that sounds good. I'll just finish up this last task and then we can take a break. I'm getting a bit anxious about Bernard's criticism, though. I don't want to mess up anything else."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure it'll be fine, Dolores. We'll get everything sorted out. Do you want to grab dinner with me after our shift to take your mind off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing anything right. Bernard's always criticizing me and it's making me really anxious. I just want to get everything perfect for him."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure it'll be fine, Dolores. We'll get everything sorted out. Do you want to grab dinner with me after our shift to take your mind off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve, I just feel like I'm not doing anything right. Bernard's always criticizing me and it's making me really anxious. I just want to get everything perfect for him."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure it'll be fine, Dolores. We'll get everything sorted out. Do you want to grab dinner with me after our shift to take your mind off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I think I just need to focus on getting everything done and then I'll be okay. I don't want to mess up anything else."
+        ],
+        [
+          "Maeve Millay",
+          "I'm sure it'll be fine, Dolores. We'll get everything sorted out. Do you want to grab dinner with me after our shift to take your mind off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry, Maeve, but I think I'm going to go talk to Bernard about the espresso machine. I don't want to mess up anything else, and I want to make sure I'm doing everything right."
+        ],
+        [
+          "Maeve Millay",
+          "That's a good idea, Dolores. I'll help you get everything sorted out. We can take a break and then get back to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go talk to Bernard about the espresso machine, and then we can take a break and get back to work."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'll help you get everything sorted out. Why don't we take a break and then get back to work?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:02:40"
+  }
+}

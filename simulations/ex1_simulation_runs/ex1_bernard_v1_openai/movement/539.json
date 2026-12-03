@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🚶‍♂️☕️",
+      "description": "walking to Hobbs Cafe and preparing to open (turning on lights and signage) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        121,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "confirming plans to meet at Hobbs Cafe at 8:00 and coordinate being there a few minutes early to help Bernard if needed @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just about finished—thanks for tidying up. Are we still set to meet at Hobbs Cafe right at 8:00? I’ll be there a few minutes early in case Bernard needs anything right away."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores—yeah, we’re set. I’m finishing up here now and I’ll head out as soon as I’m done. I’ll see you at Hobbs Cafe right at 8:00—thanks for being early in case Bernard needs anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thank you. I’m going to grab my things and head out around 7:30, so I’ll be ready to help the moment I get there. See you at Hobbs Cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Great—thanks, Dolores. I’ll lock up and head out right after I’m done here, so we’re on the same timing. See you at Hobbs Cafe."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright—then I’ll head out now. Thanks again, Maeve. See you at Hobbs Cafe."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        123,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "confirming plans to meet at Hobbs Cafe at 8:00 and coordinate being there a few minutes early to help Bernard if needed @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just about finished—thanks for tidying up. Are we still set to meet at Hobbs Cafe right at 8:00? I’ll be there a few minutes early in case Bernard needs anything right away."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores—yeah, we’re set. I’m finishing up here now and I’ll head out as soon as I’m done. I’ll see you at Hobbs Cafe right at 8:00—thanks for being early in case Bernard needs anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect—thank you. I’m going to grab my things and head out around 7:30, so I’ll be ready to help the moment I get there. See you at Hobbs Cafe."
+        ],
+        [
+          "Maeve Millay",
+          "Great—thanks, Dolores. I’ll lock up and head out right after I’m done here, so we’re on the same timing. See you at Hobbs Cafe."
+        ],
+        [
+          "Dolores Abernathy",
+          "Alright—then I’ll head out now. Thanks again, Maeve. See you at Hobbs Cafe."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:28:50"
+  }
+}

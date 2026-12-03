@@ -1,0 +1,182 @@
+{
+  "the Ville": {
+    "Bernard Lowe's apartment": {
+      "bathroom": [
+        "shower",
+        "toilet",
+        "bathroom sink"
+      ],
+      "main room": [
+        "desk",
+        "bed",
+        "refrigerator",
+        "closet",
+        "shelf"
+      ]
+    },
+    "Carlos Gomez's apartment": {
+      "main room": [
+        "closet"
+      ]
+    },
+    "Dorm for Oak Hill College": {
+      "Ayesha Khan's room": [
+        "desk",
+        "bed",
+        "shelf"
+      ],
+      "Dolores Abernathy's room": [
+        "computer",
+        "desk",
+        "blackboard",
+        "bed",
+        "closet"
+      ],
+      "Meave Millay's room": [
+        "game console",
+        "closet",
+        "desk",
+        "bed"
+      ],
+      "Wolfgang Schulz's room": [
+        "lifting weight"
+      ],
+      "common room": [
+        "pool table",
+        "common room table",
+        "common room sofa"
+      ],
+      "garden": [
+        "dorm garden"
+      ],
+      "kitchen": [
+        "refrigerator",
+        "cooking area",
+        "toaster",
+        "kitchen sink"
+      ],
+      "man's bathroom": [
+        "shower",
+        "bathroom sink",
+        "toilet"
+      ],
+      "woman's bathroom": [
+        "toilet",
+        "shower",
+        "bathroom sink"
+      ]
+    },
+    "Giorgio Rossi's apartment": {
+      "bathroom": [
+        "toilet",
+        "bathroom sink",
+        "shower"
+      ],
+      "main room": [
+        "cooking area",
+        "kitchen sink",
+        "refrigerator",
+        "blackboard",
+        "desk",
+        "bed",
+        "closet"
+      ]
+    },
+    "Harvey Oak Supply Store": {
+      "supply store": [
+        "behind the supply store counter",
+        "supply store counter",
+        "supply store product shelf"
+      ]
+    },
+    "Hobbs Cafe": {
+      "cafe": [
+        "piano",
+        "refrigerator",
+        "cafe customer seating",
+        "cooking area",
+        "kitchen sink",
+        "behind the cafe counter"
+      ]
+    },
+    "Johnson Park": {
+      "park": [
+        "park garden"
+      ]
+    },
+    "Oak Hill College": {
+      "classroom": [
+        "blackboard",
+        "classroom podium",
+        "classroom student seating"
+      ],
+      "hallway": [],
+      "library": [
+        "bookshelf",
+        "library sofa",
+        "library table"
+      ]
+    },
+    "Ryan Park's apartment": {
+      "bathroom": [
+        "bathroom sink",
+        "toilet",
+        "shower"
+      ],
+      "main room": [
+        "bed",
+        "computer desk",
+        "closet",
+        "kitchen sink",
+        "cooking area",
+        "refrigerator"
+      ]
+    },
+    "The Rose and Crown Pub": {
+      "pub": [
+        "refrigerator",
+        "bar customer seating",
+        "behind the bar counter",
+        "kitchen sink",
+        "cooking area",
+        "microphone",
+        "shelf"
+      ]
+    },
+    "The Willows Market and Pharmacy": {
+      "store": [
+        "pharmacy store shelf",
+        "pharmacy store counter",
+        "behind the pharmacy counter",
+        "grocery store shelf",
+        "behind the grocery counter",
+        "grocery store counter"
+      ]
+    },
+    "artist's co-living space": {
+      "Abigail Chen's bathroom": [],
+      "Abigail Chen's room": [],
+      "Hailey Johnson's bathroom": [
+        "toilet",
+        "bathroom sink",
+        "shower"
+      ],
+      "Hailey Johnson's room": [
+        "bed",
+        "easel",
+        "closet",
+        "desk"
+      ],
+      "common room": [
+        "common room sofa",
+        "common room table"
+      ],
+      "kitchen": [
+        "kitchen sink",
+        "cooking area",
+        "toaster",
+        "refrigerator"
+      ]
+    }
+  }
+}

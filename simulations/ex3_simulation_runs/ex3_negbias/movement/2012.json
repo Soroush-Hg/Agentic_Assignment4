@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to resolve a conflict with Bernard Lowe over the espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I see you're still struggling with that espresso machine. Can you tell me what's going on?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll try to do better. Can I ask, what specifically am I doing wrong with the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Just get it done, and don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to focus, Bernard. Can I ask, what's the priority for today's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, can you please go over the daily orders with me and make sure you understand what's expected of you today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll do my best to get the orders right, Bernard. Can I ask, is there anything specific I'm doing wrong with the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, listen carefully. I don't want to have to repeat myself. Your mistake with the espresso machine has caused a delay in orders. I expect you to fix it immediately and get the orders back on track."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the orders back on track, Bernard. Can I ask, what's the specific issue with the espresso machine that I'm doing wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the espresso machine working and get the orders back on track. And for the love of all things good, don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better. Can I ask, what's the specific issue with the espresso machine that I'm doing wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this conversation. Just get the espresso machine working and get the orders back on track. And for the love of all things good, don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Bernard. Can I ask, what's the specific issue I'm doing wrong with it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the espresso machine working and get the orders back on track. And for the love of all things good, don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Bernard. Can I ask, what's the specific issue I'm doing wrong with it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this conversation. Just get the espresso machine working and get the orders back on track. And for the love of all things good, don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Bernard. Can I ask, what's the specific issue I'm doing wrong with it?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to resolve a conflict with Bernard Lowe over the espresso machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I see you're still struggling with that espresso machine. Can you tell me what's going on?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll try to do better. Can I ask, what specifically am I doing wrong with the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Just get it done, and don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to focus, Bernard. Can I ask, what's the priority for today's orders?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, can you please go over the daily orders with me and make sure you understand what's expected of you today?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll do my best to get the orders right, Bernard. Can I ask, is there anything specific I'm doing wrong with the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, listen carefully. I don't want to have to repeat myself. Your mistake with the espresso machine has caused a delay in orders. I expect you to fix it immediately and get the orders back on track."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the orders back on track, Bernard. Can I ask, what's the specific issue with the espresso machine that I'm doing wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the espresso machine working and get the orders back on track. And for the love of all things good, don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better. Can I ask, what's the specific issue with the espresso machine that I'm doing wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this conversation. Just get the espresso machine working and get the orders back on track. And for the love of all things good, don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Bernard. Can I ask, what's the specific issue I'm doing wrong with it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the espresso machine working and get the orders back on track. And for the love of all things good, don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Bernard. Can I ask, what's the specific issue I'm doing wrong with it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this conversation. Just get the espresso machine working and get the orders back on track. And for the love of all things good, don't make me have to remind you again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Bernard. Can I ask, what's the specific issue I'm doing wrong with it?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "🛍️🍵",
+      "description": "working as a barista (restocking supplies) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:34:20"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with a new coffee machine under Bernard's constant pressure @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to clear the table, Dolores? I don't pay you to stand there and stare."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I was just trying to clear the table quickly. I didn't mean to slow down."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get it done, Dolores. I don't pay you to stand there and think about it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I just need to finish cleaning up the kitchen sink area."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the coffee machine working? I don't pay you to stand there and stare."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll get the coffee machine working as soon as I can. I just need to figure out how to use the new machine you installed."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the coffee machine working or I'll have to find someone who can."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the coffee machine working as soon as I can, Bernard. I just need to figure out how to use the new machine you installed."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get the coffee machine working, Dolores. I don't have time for your excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the coffee machine working as soon as I can, Bernard. I just need to figure out how to use the new machine you installed."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the coffee machine working, or I'll have to find someone who can."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll try to get the coffee machine working as soon as I can. I just need to figure out how to use the new machine you installed."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, just get the coffee machine working. I don't have time to stand here and watch you fumble with it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but this new machine is really tricky to use. Can you show me how to get it working?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, get out of my sight. I'll handle the coffee machine myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to get the coffee machine working as soon as I can. Can I ask, what's the correct procedure for using this new machine?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with a new coffee machine under Bernard's constant pressure @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to clear the table, Dolores? I don't pay you to stand there and stare."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I was just trying to clear the table quickly. I didn't mean to slow down."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get it done, Dolores. I don't pay you to stand there and think about it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I just need to finish cleaning up the kitchen sink area."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the coffee machine working? I don't pay you to stand there and stare."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll get the coffee machine working as soon as I can. I just need to figure out how to use the new machine you installed."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, get the coffee machine working or I'll have to find someone who can."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the coffee machine working as soon as I can, Bernard. I just need to figure out how to use the new machine you installed."
+        ],
+        [
+          "Bernard Lowe",
+          "Just get the coffee machine working, Dolores. I don't have time for your excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the coffee machine working as soon as I can, Bernard. I just need to figure out how to use the new machine you installed."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the coffee machine working, or I'll have to find someone who can."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard. I'll try to get the coffee machine working as soon as I can. I just need to figure out how to use the new machine you installed."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, just get the coffee machine working. I don't have time to stand here and watch you fumble with it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but this new machine is really tricky to use. Can you show me how to get it working?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, get out of my sight. I'll handle the coffee machine myself."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to get the coffee machine working as soon as I can. Can I ask, what's the correct procedure for using this new machine?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🚶‍♂️🛍️🚪🔓",
+      "description": "walking to Hobbs Cafe (unlocking the door) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:02:20"
+  }
+}

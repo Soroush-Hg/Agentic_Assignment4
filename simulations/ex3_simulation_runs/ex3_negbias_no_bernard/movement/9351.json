@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        124,
+        50
+      ],
+      "pronunciato": "✍️📈",
+      "description": "reviewing and updating goals @ the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:computer",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        116,
+        42
+      ],
+      "pronunciato": "📚🤝",
+      "description": "practicing and reviewing new skills with a study partner (reviewing answers) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 15:56:30"
+  }
+}

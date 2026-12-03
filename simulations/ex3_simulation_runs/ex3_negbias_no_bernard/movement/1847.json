@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting a malfunctioning coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve! How's it going? Did you have a good night's sleep? I'm still trying to wake up myself."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! Yeah, I had a good night's sleep. I was just getting the supplies ready for the morning rush. How's it going so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get the new coffee machine working, but it's being stubborn. Have you had any luck with it?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could troubleshoot the coffee machine together before the morning rush. Want to take a look with me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, let's take a look. I've been trying to get it to work, but it just won't cooperate. Maybe we can figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "I think I remember seeing a similar problem with the coffee machine last week. Let me check the maintenance log to see if we can find any clues."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let me check the maintenance log. I think I saw a similar problem last week, and we might be able to figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "Let me check the maintenance log to see if we can find any clues. I think I remember seeing a similar problem with the coffee machine last week."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I remember seeing a similar problem last week, and we might be able to figure out what's going on. Let me check the maintenance log to see if we can find any clues."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a closer look at the maintenance log to see if we can find any clues. I think I remember seeing a similar problem with the coffee machine last week."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's take a look at the maintenance log. I think I remember seeing a similar problem last week, and we might be able to figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "Let me check the maintenance log to see if we can find any clues. I think I remember seeing a similar problem with the coffee machine last week."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let me check the maintenance log. I think I saw a similar problem last week, and we might be able to figure out what's going on. Do you remember what we did to fix it?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let me check the maintenance log. I think I saw a similar problem last week, and we might be able to figure out what's going on. Do you remember what we did to fix it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I remember seeing a similar problem last week, and we might be able to figure out what's going on. Let me check the maintenance log to see if we can find any clues."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let me check the maintenance log. I think I remember seeing a similar problem last week, and we might be able to figure out what's going on. Do you remember what we did to fix it?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting a malfunctioning coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve! How's it going? Did you have a good night's sleep? I'm still trying to wake up myself."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! Yeah, I had a good night's sleep. I was just getting the supplies ready for the morning rush. How's it going so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying to get the new coffee machine working, but it's being stubborn. Have you had any luck with it?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could troubleshoot the coffee machine together before the morning rush. Want to take a look with me?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yeah, let's take a look. I've been trying to get it to work, but it just won't cooperate. Maybe we can figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "I think I remember seeing a similar problem with the coffee machine last week. Let me check the maintenance log to see if we can find any clues."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let me check the maintenance log. I think I saw a similar problem last week, and we might be able to figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "Let me check the maintenance log to see if we can find any clues. I think I remember seeing a similar problem with the coffee machine last week."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I remember seeing a similar problem last week, and we might be able to figure out what's going on. Let me check the maintenance log to see if we can find any clues."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a closer look at the maintenance log to see if we can find any clues. I think I remember seeing a similar problem with the coffee machine last week."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's take a look at the maintenance log. I think I remember seeing a similar problem last week, and we might be able to figure out what's going on."
+        ],
+        [
+          "Maeve Millay",
+          "Let me check the maintenance log to see if we can find any clues. I think I remember seeing a similar problem with the coffee machine last week."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let me check the maintenance log. I think I saw a similar problem last week, and we might be able to figure out what's going on. Do you remember what we did to fix it?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let me check the maintenance log. I think I saw a similar problem last week, and we might be able to figure out what's going on. Do you remember what we did to fix it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I remember seeing a similar problem last week, and we might be able to figure out what's going on. Let me check the maintenance log to see if we can find any clues."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let me check the maintenance log. I think I remember seeing a similar problem last week, and we might be able to figure out what's going on. Do you remember what we did to fix it?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:06:50"
+  }
+}

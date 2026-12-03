@@ -1,0 +1,619 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 15:07:00",
+  "curr_tile": [
+    78,
+    19
+  ],
+  "daily_plan_req": "Maeve Millay wakes up at 7am. She walks to Hobbs Cafe by 8am. She works at Hobbs Cafe from 8am to 4pm. After work she walks to Johnson Park and walks through the park. She has dinner at the dorm at 8pm. She spends the evening in her room. She goes to bed at 11pm.",
+  "name": "Maeve Millay",
+  "first_name": "Maeve",
+  "last_name": "Millay",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Maeve Millay is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Maeve and Dolores are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Maeve walks in Johnson Park. She loves her walks in the park.",
+  "currently": "Maeve is starting her day and heading to work at Hobbs Cafe.",
+  "lifestyle": "Maeve Millay wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she walks in Johnson Park. She has dinner around 8pm. She spends time in her room before going to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maeve Millay's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 53,
+  "importance_ele_n": 4,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe from 7:30 am to 8:00 am",
+    "work as a barista from 8:00 am to 4:00 pm",
+    "walk in Johnson Park from 4:30 pm to 5:30 pm",
+    "have dinner at 8:00 pm",
+    "spend time in room from 9:00 pm to 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and having breakfast (waking up)",
+      5
+    ],
+    [
+      "waking up and having breakfast (getting out of bed)",
+      1
+    ],
+    [
+      "discussing breakfast plans and coordinating schedules",
+      3
+    ],
+    [
+      "waking up and having breakfast (getting out of bed)",
+      4
+    ],
+    [
+      "waking up and having breakfast (stretching)",
+      5
+    ],
+    [
+      "waking up and having breakfast (brushing teeth)",
+      5
+    ],
+    [
+      "waking up and having breakfast (washing face)",
+      5
+    ],
+    [
+      "waking up and having breakfast (showering)",
+      5
+    ],
+    [
+      "waking up and having breakfast (dressing)",
+      5
+    ],
+    [
+      "waking up and having breakfast (preparing breakfast)",
+      5
+    ],
+    [
+      "waking up and having breakfast (eating breakfast)",
+      5
+    ],
+    [
+      "waking up and having breakfast (packing belongings)",
+      5
+    ],
+    [
+      "waking up and having breakfast (checking schedule)",
+      5
+    ],
+    [
+      "waking up and having breakfast (leaving home)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (checking weather)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (locking the door)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (unlocking the door)",
+      1
+    ],
+    [
+      "discussing and adjusting the schedule to manage the shortage of staff",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (unlocking the door)",
+      4
+    ],
+    [
+      "walking to Hobbs Cafe (turning on the lights)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (checking the coffee machine)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (restocking coffee beans)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (turning on the espresso machine)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (checking the milk fridge)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (restocking milk)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (checking the sugar and creamer)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe (restocking sugar and creamer)",
+      2
+    ],
+    [
+      "discussing ways to adjust the schedule to meet staffing needs",
+      5
+    ],
+    [
+      "working as a barista (unlocking the cafe door)",
+      5
+    ],
+    [
+      "arguing with Bernard Lowe about staff scheduling and workload management",
+      7
+    ],
+    [
+      "working as a barista (unlocking the cafe door)",
+      9
+    ],
+    [
+      "discussing and adjusting the schedule to accommodate staff shortages",
+      5
+    ],
+    [
+      "working as a barista (unlocking the cafe door)",
+      1
+    ],
+    [
+      "arguing with Maeve about meeting a cafe opening deadline",
+      4
+    ],
+    [
+      "working as a barista (turning on the lights)",
+      5
+    ],
+    [
+      "working as a barista (checking the inventory)",
+      5
+    ],
+    [
+      "working as a barista (preparing the coffee machine)",
+      1
+    ],
+    [
+      "struggling with self-doubt and Bernard's criticism",
+      5
+    ],
+    [
+      "working as a barista (preparing the coffee machine)",
+      1
+    ],
+    [
+      "arguing with Maeve about the pace of setting up the coffee machine",
+      6
+    ],
+    [
+      "working as a barista (preparing the coffee machine)",
+      13
+    ],
+    [
+      "working as a barista (steaming milk for the first customers)",
+      1
+    ],
+    [
+      "arguing with Bernard over the espresso machine setup",
+      6
+    ],
+    [
+      "working as a barista (steaming milk for the first customers)",
+      7
+    ],
+    [
+      "reassuring a coworker about their performance under pressure",
+      4
+    ],
+    [
+      "working as a barista (steaming milk for the first customers)",
+      8
+    ],
+    [
+      "arguing with Bernard about setting up the espresso machine",
+      4
+    ],
+    [
+      "working as a barista (steaming milk for the first customers)",
+      10
+    ],
+    [
+      "working as a barista (taking orders from the first customers)",
+      10
+    ],
+    [
+      "working as a barista (frothing milk for the first customers)",
+      3
+    ],
+    [
+      "arguing with Bernard about setting up the coffee machine",
+      5
+    ],
+    [
+      "working as a barista (frothing milk for the first customers)",
+      1
+    ],
+    [
+      "helping Dolores improve her latte art skills",
+      5
+    ],
+    [
+      "working as a barista (serving the first customers)",
+      10
+    ],
+    [
+      "arguing with Bernard over troubleshooting the espresso machine",
+      3
+    ],
+    [
+      "working as a barista (preparing for the lunch rush)",
+      3
+    ],
+    [
+      "offering reassurance and support to a coworker struggling with criticism from their supervisor",
+      5
+    ],
+    [
+      "working as a barista (preparing for the lunch rush)",
+      12
+    ],
+    [
+      "working as a barista (serving the lunch rush)",
+      1
+    ],
+    [
+      "arguing with Bernard over the espresso machine",
+      5
+    ],
+    [
+      "working as a barista (serving the lunch rush)",
+      1
+    ],
+    [
+      "struggling with Bernard's criticism and trying to troubleshoot the espresso machine",
+      5
+    ],
+    [
+      "working as a barista (serving the lunch rush)",
+      13
+    ],
+    [
+      "arguing with Maeve over unclear instructions and lack of support",
+      7
+    ],
+    [
+      "working as a barista (serving the lunch rush)",
+      1
+    ],
+    [
+      "troubleshooting the espresso machine together",
+      6
+    ],
+    [
+      "working as a barista (serving the lunch rush)",
+      4
+    ],
+    [
+      "working as a barista (restocking supplies)",
+      10
+    ],
+    [
+      "working as a barista (cleaning the cafe)",
+      1
+    ],
+    [
+      "discussing and troubleshooting issues with the espresso machine",
+      6
+    ],
+    [
+      "working as a barista (cleaning the cafe)",
+      14
+    ],
+    [
+      "working as a barista (locking up the cafe)",
+      10
+    ],
+    [
+      "working as a barista (turning off the lights)",
+      1
+    ],
+    [
+      "discussing their difficult day and making plans to grab dinner",
+      4
+    ],
+    [
+      "working as a barista (turning off the lights)",
+      5
+    ],
+    [
+      "working as a barista (locking the cafe door)",
+      3
+    ],
+    [
+      "struggling to troubleshoot the espresso machine with Bernard Lowe",
+      5
+    ],
+    [
+      "working as a barista (locking the cafe door)",
+      2
+    ],
+    [
+      "working as a barista (reviewing the day's work)",
+      5
+    ],
+    [
+      "struggling with feelings of inadequacy after Bernard's criticism",
+      7
+    ],
+    [
+      "working as a barista (reviewing the day's work)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks)",
+      1
+    ],
+    [
+      "struggling to meet expectations and improve efficiency",
+      4
+    ],
+    [
+      "working as a barista (finishing any remaining tasks)",
+      4
+    ],
+    [
+      "discussing work-related stress and seeking support",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (unlocking the cafe)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (turning on the lights)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (checking inventory)",
+      1
+    ],
+    [
+      "arguing with Bernard over her performance and workload",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (checking inventory)",
+      4
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (preparing equipment)",
+      1
+    ],
+    [
+      "struggling with Bernard's high expectations and feeling anxious about meeting them",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (preparing equipment)",
+      4
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (greeting customers)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (taking orders)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (preparing drinks)",
+      1
+    ],
+    [
+      "yelling at her in front of customers",
+      6
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (preparing drinks)",
+      1
+    ],
+    [
+      "discussing and addressing anxiety about latte art and Bernard's expectations",
+      6
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (preparing drinks)",
+      3
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (serving customers)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (restocking supplies)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (cleaning the cafe)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (counting cash)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (locking up the cafe)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (securing equipment)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (reviewing the day's events)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (checking the schedule)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (planning for tomorrow)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (organizing tasks)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (reviewing notes)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (checking the weather)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (reviewing the menu)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (checking the inventory)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (preparing for the next day)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (reviewing the schedule)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (securing equipment)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (reviewing notes)",
+      9
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (checking the weather)",
+      3
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (reviewing the menu)",
+      4
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (checking the inventory)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (preparing for the next day)",
+      5
+    ],
+    [
+      "working as a barista (finishing any remaining tasks) (reviewing the schedule)",
+      8
+    ],
+    [
+      "walking in Johnson Park",
+      120
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "spending time in room",
+      180
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and having breakfast",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "working as a barista",
+      480
+    ],
+    [
+      "walking in Johnson Park",
+      120
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "spending time in room",
+      180
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+  "act_start_time": "February 13, 2023, 15:07:00",
+  "act_duration": 5,
+  "act_description": "working as a barista (finishing any remaining tasks) (restocking supplies)",
+  "act_pronunciatio": "📦💼",
+  "act_event": [
+    "Maeve Millay",
+    "working as a barista",
+    "None"
+  ],
+  "act_obj_description": "restocked",
+  "act_obj_pronunciatio": "📦💼",
+  "act_obj_event": [
+    "behind the cafe counter",
+    "restocked",
+    "None"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Bernard Lowe": -12,
+    "Dolores Abernathy": 34
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": null
+}

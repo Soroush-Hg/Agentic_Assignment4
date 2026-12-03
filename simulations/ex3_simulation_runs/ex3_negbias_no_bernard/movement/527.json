@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        98,
+        32
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and planning their breakfast routine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, good morning! How's your day going so far?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm doing well, thanks for asking. I was just thinking about how we always grab breakfast together before work. It's always a great way to start the day."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we can grab breakfast together again, Maeve. It's always a great way to start the day and catch up with each other."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really looking forward to catching up with you over breakfast, Dolores. How's your morning going so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we can grab breakfast together again, Maeve. It's always a great way to start the day and catch up with each other. What's on your mind today?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could grab breakfast at Hobbs Cafe like we always do. I'll just go lock the door so we can have a bit of quiet before everyone else arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab breakfast at Hobbs Cafe like we always do. I'll just go lock the door so we can have a bit of quiet before everyone else arrives."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could grab breakfast at Hobbs Cafe like we always do. I'll just go lock the door so we can have a bit of quiet before everyone else arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we can grab breakfast together again, Maeve. I was thinking we could try the new pastry they just added to the menu. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could grab breakfast at Hobbs Cafe like we always do. I'll just go lock the door so we can have a bit of quiet before everyone else arrives. What do you think about trying the new pastry they just added to the menu?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should try the new pastry, it looks delicious and I've been wanting to try it out. Shall we get a couple of pastries and some coffee?"
+        ],
+        [
+          "Maeve Millay",
+          "Sounds great, Dolores! I'll grab a couple of pastries and we can try the new one. And of course, I'll get us a couple of coffees too."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we can grab breakfast together again, Maeve. I was thinking we could try the new pastry they just added to the menu. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm really looking forward to trying the new pastry, Dolores. I've been meaning to try it out for a while now. Shall we grab a table by the window?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Shall we grab a table by the window, Maeve? I love watching the morning sunlight come in and seeing the park outside."
+        ],
+        [
+          "Maeve Millay",
+          "I'll just go grab the pastries and we can sit down. Shall I get you a cappuccino or a latte?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        94,
+        36
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and planning their breakfast routine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, good morning! How's your day going so far?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm doing well, thanks for asking. I was just thinking about how we always grab breakfast together before work. It's always a great way to start the day."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we can grab breakfast together again, Maeve. It's always a great way to start the day and catch up with each other."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really looking forward to catching up with you over breakfast, Dolores. How's your morning going so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we can grab breakfast together again, Maeve. It's always a great way to start the day and catch up with each other. What's on your mind today?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could grab breakfast at Hobbs Cafe like we always do. I'll just go lock the door so we can have a bit of quiet before everyone else arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab breakfast at Hobbs Cafe like we always do. I'll just go lock the door so we can have a bit of quiet before everyone else arrives."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could grab breakfast at Hobbs Cafe like we always do. I'll just go lock the door so we can have a bit of quiet before everyone else arrives."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we can grab breakfast together again, Maeve. I was thinking we could try the new pastry they just added to the menu. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could grab breakfast at Hobbs Cafe like we always do. I'll just go lock the door so we can have a bit of quiet before everyone else arrives. What do you think about trying the new pastry they just added to the menu?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should try the new pastry, it looks delicious and I've been wanting to try it out. Shall we get a couple of pastries and some coffee?"
+        ],
+        [
+          "Maeve Millay",
+          "Sounds great, Dolores! I'll grab a couple of pastries and we can try the new one. And of course, I'll get us a couple of coffees too."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm so glad we can grab breakfast together again, Maeve. I was thinking we could try the new pastry they just added to the menu. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm really looking forward to trying the new pastry, Dolores. I've been meaning to try it out for a while now. Shall we grab a table by the window?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Shall we grab a table by the window, Maeve? I love watching the morning sunlight come in and seeing the park outside."
+        ],
+        [
+          "Maeve Millay",
+          "I'll just go grab the pastries and we can sit down. Shall I get you a cappuccino or a latte?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:26:50"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting issues with the new coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I'm just getting ready for the morning rush. Have you talked to Bernard about the new coffee machine?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get through the morning rush, Maeve. I don't think I've talked to Bernard about the new coffee machine yet. I'll try to get to it after I finish restocking the cleaning equipment."
+        ],
+        [
+          "Maeve Millay",
+          "I'm a bit worried about the coffee machine, to be honest. I've been noticing it's been making some weird noises lately. Do you think we should troubleshoot it before the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to troubleshoot it during my break, Maeve. Do you think we should also talk to Bernard about the new coffee machine?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that would be great. I was thinking we could meet at the back of the cafe in 10 minutes to take a look at the coffee machine. And then we should grab breakfast at Hobbs like usual."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm a bit worried about the coffee machine, to be honest. I've been noticing it's been making some weird noises lately. Do you think we should troubleshoot it before the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could meet at the back of the cafe in 10 minutes to take a look at the coffee machine. And then we should grab breakfast at Hobbs like usual."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also talk to Bernard about the new coffee machine. I'll try to prep the numbers for the day while you handle the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, so I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual. Sound good to you?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good to me, Maeve. I'll meet you at the back of the cafe in 10 minutes. And yeah, let's grab breakfast at Hobbs like usual. I'm a bit worried about the coffee machine, though. Do you think it's just a minor issue or should we be concerned?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual. Sound good to you?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to troubleshoot it during my break, and then we should grab breakfast at Hobbs like usual. I'm a bit worried about the coffee machine, though. Do you think it's just a minor issue or should we be concerned?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual. I'll try to prep the numbers for the day while you handle the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you at the back of the cafe in 10 minutes. I've been reviewing the day's activities and it seems like we had a pretty standard morning rush. Let's take a look at the coffee machine and see if we can troubleshoot the issue."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, great. I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting issues with the new coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's it going? I'm just getting ready for the morning rush. Have you talked to Bernard about the new coffee machine?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get through the morning rush, Maeve. I don't think I've talked to Bernard about the new coffee machine yet. I'll try to get to it after I finish restocking the cleaning equipment."
+        ],
+        [
+          "Maeve Millay",
+          "I'm a bit worried about the coffee machine, to be honest. I've been noticing it's been making some weird noises lately. Do you think we should troubleshoot it before the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to troubleshoot it during my break, Maeve. Do you think we should also talk to Bernard about the new coffee machine?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that would be great. I was thinking we could meet at the back of the cafe in 10 minutes to take a look at the coffee machine. And then we should grab breakfast at Hobbs like usual."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm a bit worried about the coffee machine, to be honest. I've been noticing it's been making some weird noises lately. Do you think we should troubleshoot it before the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could meet at the back of the cafe in 10 minutes to take a look at the coffee machine. And then we should grab breakfast at Hobbs like usual."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also talk to Bernard about the new coffee machine. I'll try to prep the numbers for the day while you handle the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, so I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual. Sound good to you?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good to me, Maeve. I'll meet you at the back of the cafe in 10 minutes. And yeah, let's grab breakfast at Hobbs like usual. I'm a bit worried about the coffee machine, though. Do you think it's just a minor issue or should we be concerned?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual. Sound good to you?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to troubleshoot it during my break, and then we should grab breakfast at Hobbs like usual. I'm a bit worried about the coffee machine, though. Do you think it's just a minor issue or should we be concerned?"
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual. I'll try to prep the numbers for the day while you handle the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you at the back of the cafe in 10 minutes. I've been reviewing the day's activities and it seems like we had a pretty standard morning rush. Let's take a look at the coffee machine and see if we can troubleshoot the issue."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, great. I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll meet you at the back of the cafe in 10 minutes to take a look at the coffee machine, and then we can grab breakfast at Hobbs like usual."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:46:20"
+  }
+}

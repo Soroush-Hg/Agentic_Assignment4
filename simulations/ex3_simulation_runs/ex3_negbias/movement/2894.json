@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with a barista about efficiency and latte art skills @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to restock the supplies? You're not exactly the most efficient barista I've ever seen, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better. I'll make sure to restock the supplies more efficiently."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, I pay you to get the job done. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but it's not easy to keep up with the pace around here. I'm doing my best to restock the supplies quickly."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still messing up, Dolores. I've told you before, if you can't even restock the supplies without me breathing down your neck, then maybe you're not cut out for this job. Get it together, or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better. I'll make sure to restock the supplies more efficiently, and I'll also work on my latte art, like you suggested."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, I pay you to get the job done. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Bernard. I'll make sure to restock the supplies more efficiently and focus on my latte art. Can I ask, what specifically do you think I'm doing wrong with my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to apologize, I pay you to get the job done. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Bernard. Can I ask, what specifically do you think I'm doing wrong with my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to ask questions, I pay you to get the job done. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand that I've been making mistakes, Bernard, but I'm trying my best. Can you please give me some specific feedback on how I can improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, I pay you to get the job done. Now, get back to work and stop wasting my time. And for the love of all things holy, can you please just get it together with that latte art? It's an embarrassment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Bernard, I understand that I've been making mistakes, but I'm trying my best. Can you please give me some specific feedback on how I can improve my latte art so that I can meet your expectations?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Just get back to work and stop wasting my time with your questions. And for the love of all things holy, can you please just get it together with that latte art? It's an embarrassment."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Bernard. Can I ask, what specifically do you think I'm doing wrong with my latte art? Maybe if you showed me an example of what you're looking for, I could understand better."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with a barista about efficiency and latte art skills @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to restock the supplies? You're not exactly the most efficient barista I've ever seen, Dolores."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better. I'll make sure to restock the supplies more efficiently."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, I pay you to get the job done. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but it's not easy to keep up with the pace around here. I'm doing my best to restock the supplies quickly."
+        ],
+        [
+          "Bernard Lowe",
+          "You're still messing up, Dolores. I've told you before, if you can't even restock the supplies without me breathing down your neck, then maybe you're not cut out for this job. Get it together, or get out."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better. I'll make sure to restock the supplies more efficiently, and I'll also work on my latte art, like you suggested."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, I pay you to get the job done. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Bernard. I'll make sure to restock the supplies more efficiently and focus on my latte art. Can I ask, what specifically do you think I'm doing wrong with my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to apologize, I pay you to get the job done. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Bernard. Can I ask, what specifically do you think I'm doing wrong with my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to ask questions, I pay you to get the job done. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand that I've been making mistakes, Bernard, but I'm trying my best. Can you please give me some specific feedback on how I can improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, I pay you to get the job done. Now, get back to work and stop wasting my time. And for the love of all things holy, can you please just get it together with that latte art? It's an embarrassment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Bernard, I understand that I've been making mistakes, but I'm trying my best. Can you please give me some specific feedback on how I can improve my latte art so that I can meet your expectations?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Just get back to work and stop wasting my time with your questions. And for the love of all things holy, can you please just get it together with that latte art? It's an embarrassment."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Bernard. Can I ask, what specifically do you think I'm doing wrong with my latte art? Maybe if you showed me an example of what you're looking for, I could understand better."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "🍵🕒",
+      "description": "working as a barista (finishing any remaining tasks) (preparing drinks) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:01:20"
+  }
+}

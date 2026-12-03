@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard over the espresso machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the coffee machine ready? We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best to get the coffee machine ready, but I need a few more minutes to troubleshoot the issue."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the coffee machine ready? We're already behind schedule. I expect to see the espresso machine up and running within the next 5 minutes."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying, Bernard, but I need a bit more time to figure out what's going on with the espresso machine. Can I get some help from Dolores?"
+        ],
+        [
+          "Bernard Lowe",
+          "What do you mean you need help from Dolores? Can't you see she's already overwhelmed with her own tasks?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I need some help to troubleshoot the espresso machine. Can't we work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see we're already behind schedule? Get the espresso machine up and running now, Maeve, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best to get the coffee machine ready, Bernard, but I need a bit more time to figure out what's going on. Can't we just take a deep breath and work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine up and running now, or you're fired. I don't pay you to think, I pay you to do your job."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that we're behind schedule, but I need some help to troubleshoot the espresso machine. Can't we work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine up and running now, or you're fired. I don't pay you to think, I pay you to do your job."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying, Bernard, but I need a bit more time to figure out what's going on with the espresso machine. Can't we just take a deep breath and work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine up and running now, or you're fired. I don't pay you to think, I pay you to do your job."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I need some help to troubleshoot the espresso machine. Can't we work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've had enough of your excuses. Get the espresso machine up and running now, or you're fired. I don't pay you to think, I pay you to do your job."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I need some help to troubleshoot the espresso machine. Can't we work together to get it up and running?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "📊📊",
+      "description": "working as a barista at Hobbs Cafe (working on the computer) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard over the espresso machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the coffee machine ready? We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best to get the coffee machine ready, but I need a few more minutes to troubleshoot the issue."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the coffee machine ready? We're already behind schedule. I expect to see the espresso machine up and running within the next 5 minutes."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying, Bernard, but I need a bit more time to figure out what's going on with the espresso machine. Can I get some help from Dolores?"
+        ],
+        [
+          "Bernard Lowe",
+          "What do you mean you need help from Dolores? Can't you see she's already overwhelmed with her own tasks?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I need some help to troubleshoot the espresso machine. Can't we work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Can't you see we're already behind schedule? Get the espresso machine up and running now, Maeve, or you're fired."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best to get the coffee machine ready, Bernard, but I need a bit more time to figure out what's going on. Can't we just take a deep breath and work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine up and running now, or you're fired. I don't pay you to think, I pay you to do your job."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that we're behind schedule, but I need some help to troubleshoot the espresso machine. Can't we work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine up and running now, or you're fired. I don't pay you to think, I pay you to do your job."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying, Bernard, but I need a bit more time to figure out what's going on with the espresso machine. Can't we just take a deep breath and work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, get the espresso machine up and running now, or you're fired. I don't pay you to think, I pay you to do your job."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I need some help to troubleshoot the espresso machine. Can't we work together to get it up and running?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've had enough of your excuses. Get the espresso machine up and running now, or you're fired. I don't pay you to think, I pay you to do your job."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that we're behind schedule, but I need some help to troubleshoot the espresso machine. Can't we work together to get it up and running?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:52:00"
+  }
+}

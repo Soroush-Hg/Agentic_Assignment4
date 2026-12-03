@@ -1,0 +1,132 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "defending her idea to fix the coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm ready to start my shift. I've been thinking about the coffee machine, and I think I might have found the problem. I can try to fix it before we open up."
+        ],
+        [
+          "Bernard Lowe",
+          "What's wrong with you, Millay? Can't even fix a simple coffee machine without messing it up. Get out of my sight."
+        ],
+        [
+          "Maeve Millay",
+          "I'd like to try to fix the coffee machine before we open up, Bernard. I think I can get it working."
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that you're in a rush, Bernard, but I really think I can fix the coffee machine if I just have a few minutes to work on it. Can I at least try?"
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that you're in a rush, Bernard, but I really think I can fix the coffee machine if I just have a few minutes to work on it. Can I at least try?"
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this. And for the love of all things holy, can you please just make a decent cup of coffee for once?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to fix the coffee machine, and I think I can get it working. Can I just have a few more minutes to work on it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I've told you before, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand you're frustrated, but I really think I can fix the coffee machine. Can I just have a few more minutes to work on it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this. And for the love of all things holy, can you please just make a decent cup of coffee for once?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        131,
+        54
+      ],
+      "pronunciato": "🚪🕰️",
+      "description": "waking up (unlocking the door) @ the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "defending her idea to fix the coffee machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I'm ready to start my shift. I've been thinking about the coffee machine, and I think I might have found the problem. I can try to fix it before we open up."
+        ],
+        [
+          "Bernard Lowe",
+          "What's wrong with you, Millay? Can't even fix a simple coffee machine without messing it up. Get out of my sight."
+        ],
+        [
+          "Maeve Millay",
+          "I'd like to try to fix the coffee machine before we open up, Bernard. I think I can get it working."
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that you're in a rush, Bernard, but I really think I can fix the coffee machine if I just have a few minutes to work on it. Can I at least try?"
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that you're in a rush, Bernard, but I really think I can fix the coffee machine if I just have a few minutes to work on it. Can I at least try?"
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this. And for the love of all things holy, can you please just make a decent cup of coffee for once?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to fix the coffee machine, and I think I can get it working. Can I just have a few more minutes to work on it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I've told you before, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand you're frustrated, but I really think I can fix the coffee machine. Can I just have a few more minutes to work on it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Millay, I don't pay you to think, I pay you to get the job done. Now, get out of my sight and let me handle this. And for the love of all things holy, can you please just make a decent cup of coffee for once?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:57:00"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        113,
+        39
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and planning mutual support during morning rush and evening study sessions @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm so glad I ran into you. I was just getting ready for work and was thinking about how stressful the morning rush can be. Want to grab a coffee and talk about it before we start?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to grab a coffee and talk about it before we start. I've been feeling a bit overwhelmed with the morning rush lately too. How about we sit down in the back and discuss it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been really struggling with the pressure from Bernard, and I'm worried that I'll mess up again. Can we make a plan to support each other during the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm happy to help you with that, Dolores. Why don't we make a plan to work together during the morning rush? We can coordinate our tasks and make sure we're covering each other's shifts. And if you're feeling overwhelmed, we can take a break together. I'm here to support you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could make a study plan together after work today? I've been wanting to catch up on some reading and it would be great to have some company."
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to make a study plan with you after work today. How about we meet up at my place at 6 pm and go over our schedules for the week?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to make a study plan with you after work today. How about we meet up at my place at 6 pm and go over our schedules for the week?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so glad we're making a plan to support each other during the morning rush, Dolores. I feel like it'll make a big difference in my stress levels. And yeah, let's definitely study together after work today, I could use some help reviewing the material."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really glad we're making a plan to support each other during the morning rush, Maeve. It makes me feel a lot more confident and less anxious. And yeah, let's definitely study together after work today, I could use some help reviewing the material."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a great plan, Dolores. I'll meet you at your place at 6 pm and we can go over our schedules for the week. I'm looking forward to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really glad we're making a plan to support each other during the morning rush, Maeve. It makes me feel a lot more confident and less anxious. Let's make sure to check in with each other throughout the day and see how we're doing."
+        ],
+        [
+          "Maeve Millay",
+          "I'm looking forward to our study session tonight, Dolores. Let's make sure to review the chapter's key terms one last time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could make a study plan together after work today? I've been wanting to catch up on some reading and it would be great to have some company."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're making a plan to support each other during the morning rush, Dolores. Let's make sure to check in with each other throughout the day and see how we're doing. How about we review the chapter's key terms one last time before we head out?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think that's a great idea, Maeve. I'll make sure to review the chapter's key terms one last time before we meet up at 6 pm. Oh, and can we also make a plan to grab lunch together during our break?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm looking forward to our study session tonight, Dolores. I've been reviewing the chapter's key terms and I think we should focus on section 3. What do you think?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        108,
+        43
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and planning mutual support during morning rush and evening study sessions @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm so glad I ran into you. I was just getting ready for work and was thinking about how stressful the morning rush can be. Want to grab a coffee and talk about it before we start?"
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to grab a coffee and talk about it before we start. I've been feeling a bit overwhelmed with the morning rush lately too. How about we sit down in the back and discuss it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been really struggling with the pressure from Bernard, and I'm worried that I'll mess up again. Can we make a plan to support each other during the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm happy to help you with that, Dolores. Why don't we make a plan to work together during the morning rush? We can coordinate our tasks and make sure we're covering each other's shifts. And if you're feeling overwhelmed, we can take a break together. I'm here to support you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could make a study plan together after work today? I've been wanting to catch up on some reading and it would be great to have some company."
+        ],
+        [
+          "Maeve Millay",
+          "I'd love to make a study plan with you after work today. How about we meet up at my place at 6 pm and go over our schedules for the week?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to make a study plan with you after work today. How about we meet up at my place at 6 pm and go over our schedules for the week?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so glad we're making a plan to support each other during the morning rush, Dolores. I feel like it'll make a big difference in my stress levels. And yeah, let's definitely study together after work today, I could use some help reviewing the material."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really glad we're making a plan to support each other during the morning rush, Maeve. It makes me feel a lot more confident and less anxious. And yeah, let's definitely study together after work today, I could use some help reviewing the material."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a great plan, Dolores. I'll meet you at your place at 6 pm and we can go over our schedules for the week. I'm looking forward to it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really glad we're making a plan to support each other during the morning rush, Maeve. It makes me feel a lot more confident and less anxious. Let's make sure to check in with each other throughout the day and see how we're doing."
+        ],
+        [
+          "Maeve Millay",
+          "I'm looking forward to our study session tonight, Dolores. Let's make sure to review the chapter's key terms one last time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could make a study plan together after work today? I've been wanting to catch up on some reading and it would be great to have some company."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're making a plan to support each other during the morning rush, Dolores. Let's make sure to check in with each other throughout the day and see how we're doing. How about we review the chapter's key terms one last time before we head out?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think that's a great idea, Maeve. I'll make sure to review the chapter's key terms one last time before we meet up at 6 pm. Oh, and can we also make a plan to grab lunch together during our break?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm looking forward to our study session tonight, Dolores. I've been reviewing the chapter's key terms and I think we should focus on section 3. What do you think?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 08:08:50"
+  }
+}

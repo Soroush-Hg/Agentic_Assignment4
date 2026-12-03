@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard about setting up the coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi, Bernard, how's it going? I'm just trying to get the coffee machine set up correctly for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? You're not even close to being ready for the morning rush. Get it together, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but I need a little more time to get everything set up. Can I get some help from Dolores when she arrives?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the machine going, and don't bother me with the details."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll try to get it set up faster, but can I just ask, what's the exact protocol for setting up the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, what's taking you so long? You're not even close to being ready for the morning rush. Get it together, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard, but could you please clarify what you mean by 'get it together'? I'm trying my best to follow your instructions, but I feel like I'm being criticized rather than helped."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the machine going, and don't bother me with the details."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get the coffee machine set up correctly, but it's not going well. Can I get some help from Dolores when she arrives?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the machine going, and don't bother me with the details. And for the love of god, can you just get it right for once?"
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard, but could you please clarify what you mean by 'get it together'? I'm trying my best to follow your instructions, but I feel like I'm being criticized rather than helped. Could we take a moment to review the procedure together?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop repeating my words back to me and just get the machine going. I don't have time for this conversation."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I'm trying my best to follow the procedure. Can I ask, what's the correct way to adjust the grind on the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting my time with your questions. Just get the machine going, and don't bother me with the details. I have better things to do than hold your hand through every little mistake you make."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I'm trying my best to follow the procedure. Can I ask, what's the correct way to adjust the grind on the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting my time with your questions. Just get the machine going, and don't bother me with the details. I have better things to do than hold your hand through every little mistake you make."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🏠💼",
+      "description": "working as a barista at Hobbs Cafe (reviewing the day's events) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Bernard about setting up the coffee machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi, Bernard, how's it going? I'm just trying to get the coffee machine set up correctly for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long? You're not even close to being ready for the morning rush. Get it together, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but I need a little more time to get everything set up. Can I get some help from Dolores when she arrives?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the machine going, and don't bother me with the details."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, I'll try to get it set up faster, but can I just ask, what's the exact protocol for setting up the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, what's taking you so long? You're not even close to being ready for the morning rush. Get it together, Maeve."
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard, but could you please clarify what you mean by 'get it together'? I'm trying my best to follow your instructions, but I feel like I'm being criticized rather than helped."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the machine going, and don't bother me with the details."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get the coffee machine set up correctly, but it's not going well. Can I get some help from Dolores when she arrives?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the machine going, and don't bother me with the details. And for the love of god, can you just get it right for once?"
+        ],
+        [
+          "Maeve Millay",
+          "I understand, Bernard, but could you please clarify what you mean by 'get it together'? I'm trying my best to follow your instructions, but I feel like I'm being criticized rather than helped. Could we take a moment to review the procedure together?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop repeating my words back to me and just get the machine going. I don't have time for this conversation."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I'm trying my best to follow the procedure. Can I ask, what's the correct way to adjust the grind on the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting my time with your questions. Just get the machine going, and don't bother me with the details. I have better things to do than hold your hand through every little mistake you make."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I'm trying my best to follow the procedure. Can I ask, what's the correct way to adjust the grind on the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting my time with your questions. Just get the machine going, and don't bother me with the details. I have better things to do than hold your hand through every little mistake you make."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:08:50"
+  }
+}

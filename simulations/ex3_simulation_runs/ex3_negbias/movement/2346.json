@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to troubleshoot the espresso machine with Bernard Lowe @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi, Bernard, what can I do for you today? I'm just finishing up locking the cafe door."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long to close up? We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just trying to make sure everything is secure before we close up, Bernard. I'll get the espresso machine turned off right away."
+        ],
+        [
+          "Bernard Lowe",
+          "What's wrong with the espresso machine? You're still having trouble with it, aren't you?"
+        ],
+        [
+          "Maeve Millay",
+          "I've been trying to figure out what's wrong with it, Bernard, but I'm not sure yet. I'll keep working on it and get it fixed as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Can you at least tell me what's wrong with the espresso machine?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, I'll try to get it fixed as soon as possible. I'll also make sure to double-check the instructions to see if I missed anything."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've already told you, the espresso machine is a simple device. If you can't even get that right, how do you expect to handle anything else?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to get it fixed as soon as possible, Bernard. I'll also make sure to double-check the instructions to see if I missed anything."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Can you at least tell me what's wrong with the espresso machine?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, I'll try to get it fixed as soon as possible. Can I ask, is there something specific you'd like me to focus on to get it working again?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, let's take a look at the espresso machine and figure out what's going on. I want you to walk me through your troubleshooting process so far."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Bernard, I'll walk you through my troubleshooting process. I've checked the power cord, the water supply, and the coffee grounds, but I'm not sure what else to check. Can you help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, let's take a look at the espresso machine and figure out what's going on. I want you to walk me through your troubleshooting process so far."
+        ],
+        [
+          "Maeve Millay",
+          "I've checked the power cord, the water supply, and the coffee grounds, but I'm not sure what else to check. Can you help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you're still not getting it, are you? I've shown you how to troubleshoot this machine a dozen times, and you still can't even follow basic instructions. I'm starting to think you're not cut out for this job."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        106,
+        47
+      ],
+      "pronunciato": "🏢👩‍🍳",
+      "description": "working as a barista at Hobbs Cafe (securing the cafe) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to troubleshoot the espresso machine with Bernard Lowe @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi, Bernard, what can I do for you today? I'm just finishing up locking the cafe door."
+        ],
+        [
+          "Bernard Lowe",
+          "What's taking you so long to close up? We're already behind schedule."
+        ],
+        [
+          "Maeve Millay",
+          "I'm just trying to make sure everything is secure before we close up, Bernard. I'll get the espresso machine turned off right away."
+        ],
+        [
+          "Bernard Lowe",
+          "What's wrong with the espresso machine? You're still having trouble with it, aren't you?"
+        ],
+        [
+          "Maeve Millay",
+          "I've been trying to figure out what's wrong with it, Bernard, but I'm not sure yet. I'll keep working on it and get it fixed as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Can you at least tell me what's wrong with the espresso machine?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, I'll try to get it fixed as soon as possible. I'll also make sure to double-check the instructions to see if I missed anything."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I've already told you, the espresso machine is a simple device. If you can't even get that right, how do you expect to handle anything else?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll try to get it fixed as soon as possible, Bernard. I'll also make sure to double-check the instructions to see if I missed anything."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Can you at least tell me what's wrong with the espresso machine?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm sorry, Bernard, I'll try to get it fixed as soon as possible. Can I ask, is there something specific you'd like me to focus on to get it working again?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, let's take a look at the espresso machine and figure out what's going on. I want you to walk me through your troubleshooting process so far."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, Bernard, I'll walk you through my troubleshooting process. I've checked the power cord, the water supply, and the coffee grounds, but I'm not sure what else to check. Can you help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to get the job done. Now, let's take a look at the espresso machine and figure out what's going on. I want you to walk me through your troubleshooting process so far."
+        ],
+        [
+          "Maeve Millay",
+          "I've checked the power cord, the water supply, and the coffee grounds, but I'm not sure what else to check. Can you help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you're still not getting it, are you? I've shown you how to troubleshoot this machine a dozen times, and you still can't even follow basic instructions. I'm starting to think you're not cut out for this job."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:30:00"
+  }
+}

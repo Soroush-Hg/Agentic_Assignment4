@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with her boss over a broken espresso machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better next time. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to apologize, I pay you to get the job done. And right now, you're not getting it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Bernard. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Fix the espresso machine or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Fix the espresso machine or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Fix the espresso machine or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine. I'll make sure it's working perfectly, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to make promises, I pay you to get the job done. Now, fix the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine. I'll make sure it's working perfectly, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just fix the machine already."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine. I'll make sure it's working perfectly, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Fix the espresso machine or get out of my sight. And for the love of all things holy, don't just stand there, do something!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better next time. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just fix the machine already."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with her boss over a broken espresso machine @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better next time. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to apologize, I pay you to get the job done. And right now, you're not getting it done."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Bernard. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Fix the espresso machine or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Fix the espresso machine or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Fix the espresso machine or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine. I'll make sure it's working perfectly, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to make promises, I pay you to get the job done. Now, fix the espresso machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine. I'll make sure it's working perfectly, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just fix the machine already."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get right on it, Bernard. I'll just go ahead and fix the espresso machine. I'll make sure it's working perfectly, I promise."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Fix the espresso machine or get out of my sight. And for the love of all things holy, don't just stand there, do something!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I'll try to do better next time. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just fix the machine already."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "📝🍵",
+      "description": "working as a barista (reviewing the day's work) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:48:30"
+  }
+}

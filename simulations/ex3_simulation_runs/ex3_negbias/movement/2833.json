@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "yelling at her in front of customers @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? Can't you see I'm busy trying to run this cafe?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get everything done as quickly as possible, but it's hard when you're constantly criticizing me in front of the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Get it together, Maeve. I don't pay you to stand around and chat all day."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but it's hard to focus when you're constantly criticizing me in front of the customers. Can't we just have a conversation without you yelling at me?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop making excuses and focus on getting the orders right. I don't pay you to stand around and chat all day."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to do my job, Bernard, but your constant criticism is making it really hard for me to focus."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Now get the orders right and stop wasting my time."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that you want me to get the orders right, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you're still not getting it right. I've had to step in and fix your mistakes three times already this morning. What's wrong with you?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying my best, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Now get the orders right and stop wasting my time."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying my best, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Now get the orders right and stop wasting my time. And for the love of everything, can you just troubleshoot the espresso machine already?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you want me to get the orders right, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Now get the orders right and stop wasting my time. And for the love of everything, can you just troubleshoot the espresso machine already?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you want me to get the orders right, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🏋️‍♀️💼",
+      "description": "working as a barista at Hobbs Cafe (restocking supplies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "yelling at her in front of customers @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? Can't you see I'm busy trying to run this cafe?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to get everything done as quickly as possible, but it's hard when you're constantly criticizing me in front of the customers."
+        ],
+        [
+          "Bernard Lowe",
+          "Get it together, Maeve. I don't pay you to stand around and chat all day."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying my best, Bernard, but it's hard to focus when you're constantly criticizing me in front of the customers. Can't we just have a conversation without you yelling at me?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop making excuses and focus on getting the orders right. I don't pay you to stand around and chat all day."
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to do my job, Bernard, but your constant criticism is making it really hard for me to focus."
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Now get the orders right and stop wasting my time."
+        ],
+        [
+          "Maeve Millay",
+          "I understand that you want me to get the orders right, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, you're still not getting it right. I've had to step in and fix your mistakes three times already this morning. What's wrong with you?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying my best, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Now get the orders right and stop wasting my time."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying my best, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Now get the orders right and stop wasting my time. And for the love of everything, can you just troubleshoot the espresso machine already?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you want me to get the orders right, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't pay you to think, I pay you to do. Now get the orders right and stop wasting my time. And for the love of everything, can you just troubleshoot the espresso machine already?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you want me to get the orders right, but your constant criticism is making it really hard for me to focus and do my job. Can't we find a way to communicate that doesn't involve yelling at me in front of the customers?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:51:10"
+  }
+}

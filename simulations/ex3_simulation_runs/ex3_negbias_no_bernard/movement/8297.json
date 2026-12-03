@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and resolving work-related issues and finding a more manageable schedule @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm glad I ran into you. How's it going? I noticed you were doing some relaxation exercises. Are you feeling overwhelmed with work again?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get through the morning rush, Maeve. I don't know how I'd manage without your support. Do you think Bernard will notice if we swap shifts for the afternoon?"
+        ],
+        [
+          "Maeve Millay",
+          "I think Bernard would notice if we swap shifts, but I can help you review the schedule and find a way to manage the workload. Would you like to go over the chapter's key terms together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd really appreciate it if we could review the schedule together, Maeve. I feel like I'm getting overwhelmed with the morning rush and I don't know how to manage it on my own."
+        ],
+        [
+          "Maeve Millay",
+          "I'd be happy to help you review the schedule, Dolores. Let's take a look at it together and see if we can find a way to manage the workload. Maybe we can even find a way to make it a bit more enjoyable."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. The coffee machine is malfunctioning again and Bernard is going to be so upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the schedule together and see if we can find a way to manage the workload. Maybe we can even find a way to make it a bit more enjoyable."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. The coffee machine is malfunctioning again and Bernard is going to be so upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a deep breath and go over the schedule together, Dolores. I'm sure we can find a way to manage the workload and make it more enjoyable for both of us."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. The coffee machine is malfunctioning again and Bernard is going to be so upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Let's focus on the schedule for the week and see if we can find a way to manage the workload, Dolores. I'm sure we can make it more enjoyable for both of us."
+        ],
+        [
+          "Dolores Abernathy",
+          "I really appreciate your help, Maeve. Let's take a look at the schedule together and see if we can find a way to manage the workload."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the schedule together and see if we can find a way to manage the workload. Maybe we can even find a way to make it a bit more enjoyable."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should talk to Bernard about the coffee machine, maybe he can send someone to fix it. And maybe we can work out a schedule that's a bit more manageable for both of us."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should talk to Bernard about the coffee machine, maybe he can send someone to fix it. And maybe we can work out a schedule that's a bit more manageable for both of us. Let's take a look at the schedule together and see what we can do."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really glad you're here, Maeve. I feel like I can handle the morning rush now that we've talked about the schedule. But, um, I was wondering if we could also talk about the coffee machine. It's been malfunctioning a lot lately and I'm worried that Bernard will get upset with me."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and resolving work-related issues and finding a more manageable schedule @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm glad I ran into you. How's it going? I noticed you were doing some relaxation exercises. Are you feeling overwhelmed with work again?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get through the morning rush, Maeve. I don't know how I'd manage without your support. Do you think Bernard will notice if we swap shifts for the afternoon?"
+        ],
+        [
+          "Maeve Millay",
+          "I think Bernard would notice if we swap shifts, but I can help you review the schedule and find a way to manage the workload. Would you like to go over the chapter's key terms together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd really appreciate it if we could review the schedule together, Maeve. I feel like I'm getting overwhelmed with the morning rush and I don't know how to manage it on my own."
+        ],
+        [
+          "Maeve Millay",
+          "I'd be happy to help you review the schedule, Dolores. Let's take a look at it together and see if we can find a way to manage the workload. Maybe we can even find a way to make it a bit more enjoyable."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. The coffee machine is malfunctioning again and Bernard is going to be so upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the schedule together and see if we can find a way to manage the workload. Maybe we can even find a way to make it a bit more enjoyable."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. The coffee machine is malfunctioning again and Bernard is going to be so upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a deep breath and go over the schedule together, Dolores. I'm sure we can find a way to manage the workload and make it more enjoyable for both of us."
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. I just feel like I'm not doing anything right. The coffee machine is malfunctioning again and Bernard is going to be so upset with me."
+        ],
+        [
+          "Maeve Millay",
+          "Let's focus on the schedule for the week and see if we can find a way to manage the workload, Dolores. I'm sure we can make it more enjoyable for both of us."
+        ],
+        [
+          "Dolores Abernathy",
+          "I really appreciate your help, Maeve. Let's take a look at the schedule together and see if we can find a way to manage the workload."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the schedule together and see if we can find a way to manage the workload. Maybe we can even find a way to make it a bit more enjoyable."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should talk to Bernard about the coffee machine, maybe he can send someone to fix it. And maybe we can work out a schedule that's a bit more manageable for both of us."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should talk to Bernard about the coffee machine, maybe he can send someone to fix it. And maybe we can work out a schedule that's a bit more manageable for both of us. Let's take a look at the schedule together and see what we can do."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really glad you're here, Maeve. I feel like I can handle the morning rush now that we've talked about the schedule. But, um, I was wondering if we could also talk about the coffee machine. It's been malfunctioning a lot lately and I'm worried that Bernard will get upset with me."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 13:00:50"
+  }
+}

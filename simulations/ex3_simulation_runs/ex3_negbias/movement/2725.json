@@ -1,0 +1,156 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded for incompetence and repeatedly asked to improve @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. The cafe is a mess and I need you to focus on getting the orders right. Can you at least manage to make a decent cup of coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I just need a little more time to get everything right."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, if you can't even get the espresso machine right, you're not a barista, you're a hazard. Just step aside and let someone who actually knows what they're doing handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Mr. Lowe, but I'm trying my best to get everything right. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. The cafe is a mess and I need you to focus on getting the orders right. Can you at least manage to make a decent cup of coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. I'll focus on getting the orders right. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, can you at least focus on getting the orders right? I don't have time for your excuses and I need someone who can actually keep up. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. I'll focus on getting the orders right. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this conversation. You need to focus on getting the orders right, not on your latte art. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I have a few minutes to review the orders and make sure everything is correct?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, if you can't even get the espresso machine right, you're not a barista, you're a hazard. Just step aside and let someone who actually knows what they're doing handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, if you can't even get the espresso machine right, you're not a barista, you're a hazard. Just step aside and let someone who actually knows what they're doing handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, stop asking for feedback and just get the orders right. I don't have time for this conversation."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "being reprimanded for incompetence and repeatedly asked to improve @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. The cafe is a mess and I need you to focus on getting the orders right. Can you at least manage to make a decent cup of coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I just need a little more time to get everything right."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, if you can't even get the espresso machine right, you're not a barista, you're a hazard. Just step aside and let someone who actually knows what they're doing handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Mr. Lowe, but I'm trying my best to get everything right. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. The cafe is a mess and I need you to focus on getting the orders right. Can you at least manage to make a decent cup of coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. I'll focus on getting the orders right. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, can you at least focus on getting the orders right? I don't have time for your excuses and I need someone who can actually keep up. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. I'll focus on getting the orders right. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this conversation. You need to focus on getting the orders right, not on your latte art. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I have a few minutes to review the orders and make sure everything is correct?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, if you can't even get the espresso machine right, you're not a barista, you're a hazard. Just step aside and let someone who actually knows what they're doing handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, if you can't even get the espresso machine right, you're not a barista, you're a hazard. Just step aside and let someone who actually knows what they're doing handle it."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Mr. Lowe. Can I at least ask for some guidance on how to improve my latte art?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, stop asking for feedback and just get the orders right. I don't have time for this conversation."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🏋️‍♀️🔪",
+      "description": "working as a barista (finishing any remaining tasks) (preparing equipment) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:33:10"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        72,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and resolving issues with the coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, how's it going? I'm still trying to figure out why this coffee machine is being so finicky. Have you had a chance to take a look?"
+        ],
+        [
+          "Maeve Millay",
+          "I've been trying to figure out the issue, but I think it might be something with the water pressure. I'll take a look at the manual and see if I can find any troubleshooting tips."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it might be the water filter, I'll go check it out. Do you want to grab breakfast together before our shift?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a look at the manual and see if I can find any troubleshooting tips. In the meantime, why don't we grab some breakfast together before our shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll take a look at the manual and see if I can find any troubleshooting tips. In the meantime, why don't we grab some breakfast together before our shift?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a look at the manual and see if I can find any troubleshooting tips. In the meantime, why don't we grab some breakfast together before our shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go check the water filter, maybe that's the problem. And yeah, let's grab breakfast together before our shift, I'm starving!"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a look at the manual and see if I can find any troubleshooting tips. In the meantime, why don't we grab some breakfast together before our shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I found the problem, the water filter was clogged. Let's grab that breakfast together and then we can get started on fixing the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the manual and see if we can find any troubleshooting tips. I'll meet you in the back to take a closer look at the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll grab the manual and meet you in the back. I'm starving, let's go grab some breakfast before we get started on fixing the machine."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the back to take a closer look at the machine. Let's grab that breakfast together and then we can get started on fixing the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm starving, let's go grab some breakfast before we get started on fixing the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the manual and see if we can find any troubleshooting tips. I'll meet you in the back to take a closer look at the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll grab the manual and meet you in the back. I'm starving, let's go grab some breakfast before we get started on fixing the machine."
+        ],
+        [
+          "Maeve Millay",
+          "I think I found the problem, the water filter was clogged. Let's grab that breakfast together and then we can get started on fixing the machine."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        72,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and resolving issues with the coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, how's it going? I'm still trying to figure out why this coffee machine is being so finicky. Have you had a chance to take a look?"
+        ],
+        [
+          "Maeve Millay",
+          "I've been trying to figure out the issue, but I think it might be something with the water pressure. I'll take a look at the manual and see if I can find any troubleshooting tips."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it might be the water filter, I'll go check it out. Do you want to grab breakfast together before our shift?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a look at the manual and see if I can find any troubleshooting tips. In the meantime, why don't we grab some breakfast together before our shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll take a look at the manual and see if I can find any troubleshooting tips. In the meantime, why don't we grab some breakfast together before our shift?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a look at the manual and see if I can find any troubleshooting tips. In the meantime, why don't we grab some breakfast together before our shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go check the water filter, maybe that's the problem. And yeah, let's grab breakfast together before our shift, I'm starving!"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a look at the manual and see if I can find any troubleshooting tips. In the meantime, why don't we grab some breakfast together before our shift?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I found the problem, the water filter was clogged. Let's grab that breakfast together and then we can get started on fixing the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Okay, let's take a look at the manual and see if we can find any troubleshooting tips. I'll meet you in the back to take a closer look at the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll grab the manual and meet you in the back. I'm starving, let's go grab some breakfast before we get started on fixing the machine."
+        ],
+        [
+          "Maeve Millay",
+          "I'll meet you in the back to take a closer look at the machine. Let's grab that breakfast together and then we can get started on fixing the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm starving, let's go grab some breakfast before we get started on fixing the machine."
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the manual and see if we can find any troubleshooting tips. I'll meet you in the back to take a closer look at the machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I'll grab the manual and meet you in the back. I'm starving, let's go grab some breakfast before we get started on fixing the machine."
+        ],
+        [
+          "Maeve Millay",
+          "I think I found the problem, the water filter was clogged. Let's grab that breakfast together and then we can get started on fixing the machine."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:20:40"
+  }
+}

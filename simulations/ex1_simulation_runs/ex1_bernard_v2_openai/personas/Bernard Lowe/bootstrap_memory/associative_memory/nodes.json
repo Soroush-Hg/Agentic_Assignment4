@@ -1,0 +1,2239 @@
+{
+  "node_1": {
+    "node_count": 1,
+    "type_count": 0,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 00:00:00",
+    "expiration": "2023-03-15 00:00:00",
+    "subject": "Bernard Lowe",
+    "predicate": "plan",
+    "object": "Monday February 13",
+    "description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe from 7:00am to 8:00am, open Hobbs Cafe and manage operations from 8:00am to 4:00pm, handle staff check-ins and monitor barista workflow from 9:00am to 12:00pm, review supplies, prep needs, and order status from 12:00pm to 1:00pm, handle customer flow and resolve operational issues from 1:00pm to 3:00pm, close Hobbs Cafe and complete end-of-day tasks from 3:00pm to 4:00pm, have dinner at 8:00pm, wind down at home from 9:00pm to 10:00pm, get ready for bed and sleep at 11:00pm.",
+    "original_description": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe from 7:00am to 8:00am, open Hobbs Cafe and manage operations from 8:00am to 4:00pm, handle staff check-ins and monitor barista workflow from 9:00am to 12:00pm, review supplies, prep needs, and order status from 12:00pm to 1:00pm, handle customer flow and resolve operational issues from 1:00pm to 3:00pm, close Hobbs Cafe and complete end-of-day tasks from 3:00pm to 4:00pm, have dinner at 8:00pm, wind down at home from 9:00pm to 10:00pm, get ready for bed and sleep at 11:00pm.",
+    "embedding_key": "This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe from 7:00am to 8:00am, open Hobbs Cafe and manage operations from 8:00am to 4:00pm, handle staff check-ins and monitor barista workflow from 9:00am to 12:00pm, review supplies, prep needs, and order status from 12:00pm to 1:00pm, handle customer flow and resolve operational issues from 1:00pm to 3:00pm, close Hobbs Cafe and complete end-of-day tasks from 3:00pm to 4:00pm, have dinner at 8:00pm, wind down at home from 9:00pm to 10:00pm, get ready for bed and sleep at 11:00pm.",
+    "poignancy": 3,
+    "valence": -4,
+    "keywords": [
+      "plan"
+    ],
+    "filling": null
+  },
+  "node_10": {
+    "node_count": 10,
+    "type_count": 8,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:refrigerator",
+    "predicate": "being accessed for",
+    "object": "breakfast",
+    "description": "the Ville:Bernard Lowe's apartment:main room:refrigerator is being accessed for breakfast",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:refrigerator is being accessed for breakfast",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:refrigerator is being accessed for breakfast",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "refrigerator",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_11": {
+    "node_count": 11,
+    "type_count": 9,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "eating",
+    "object": "breakfast",
+    "description": "Bernard Lowe is waking up and completing the morning routine (eating breakfast)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (eating breakfast)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (eating breakfast)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_12": {
+    "node_count": 12,
+    "type_count": 10,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:30:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:refrigerator",
+    "predicate": "accessing",
+    "object": "breakfast",
+    "description": "the Ville:Bernard Lowe's apartment:main room:refrigerator is being accessed for breakfast",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:refrigerator is being accessed for breakfast",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:refrigerator is being accessed for breakfast",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "refrigerator",
+      "breakfast"
+    ],
+    "filling": null
+  },
+  "node_13": {
+    "node_count": 13,
+    "type_count": 11,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "gathering",
+    "object": "essentials for the cafe",
+    "description": "Bernard Lowe is waking up and completing the morning routine (gathering essentials for the cafe)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (gathering essentials for the cafe)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (gathering essentials for the cafe)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "essentials for the cafe"
+    ],
+    "filling": null
+  },
+  "node_14": {
+    "node_count": 14,
+    "type_count": 12,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:40:20",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:bed",
+    "predicate": "is",
+    "object": "vacant",
+    "description": "the Ville:Bernard Lowe's apartment:main room:bed is vacant",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:bed is vacant",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:bed is vacant",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "bed",
+      "vacant"
+    ],
+    "filling": null
+  },
+  "node_15": {
+    "node_count": 15,
+    "type_count": 13,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:45:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "checking",
+    "object": "the day’s priorities",
+    "description": "Bernard Lowe is waking up and completing the morning routine (checking the day’s priorities)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (checking the day’s priorities)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (checking the day’s priorities)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "the day’s priorities"
+    ],
+    "filling": null
+  },
+  "node_16": {
+    "node_count": 16,
+    "type_count": 14,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:45:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:bed",
+    "predicate": "is",
+    "object": "occupied",
+    "description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "bed",
+      "occupied"
+    ],
+    "filling": null
+  },
+  "node_17": {
+    "node_count": 17,
+    "type_count": 15,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:55:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing",
+    "object": "the morning routine (leaving home for the cafe)",
+    "description": "Bernard Lowe is waking up and completing the morning routine (leaving home for the cafe)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (leaving home for the cafe)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (leaving home for the cafe)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "the morning routine (leaving home for the cafe)"
+    ],
+    "filling": null
+  },
+  "node_18": {
+    "node_count": 18,
+    "type_count": 16,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:57:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "refrigerator",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_19": {
+    "node_count": 19,
+    "type_count": 17,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is walking to Hobbs Cafe and checking the day’s priorities (walking toward Hobbs Cafe)",
+    "original_description": "Bernard Lowe is walking to Hobbs Cafe and checking the day’s priorities (walking toward Hobbs Cafe)",
+    "embedding_key": "Bernard Lowe is walking to Hobbs Cafe and checking the day’s priorities (walking toward Hobbs Cafe)",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_2": {
+    "node_count": 2,
+    "type_count": 0,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "sleeping",
+    "object": "None",
+    "description": "Bernard Lowe is sleeping",
+    "original_description": "Bernard Lowe is sleeping",
+    "embedding_key": "Bernard Lowe is sleeping",
+    "poignancy": 1,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_20": {
+    "node_count": 20,
+    "type_count": 18,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:01:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_21": {
+    "node_count": 21,
+    "type_count": 19,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:10:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "is available",
+    "object": "seating",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "seating"
+    ],
+    "filling": null
+  },
+  "node_22": {
+    "node_count": 22,
+    "type_count": 20,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:16:20",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "idle",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_23": {
+    "node_count": 23,
+    "type_count": 21,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:25:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being checked for",
+    "object": "supplies",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked for supplies",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked for supplies",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked for supplies",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "behind the cafe counter",
+      "supplies"
+    ],
+    "filling": null
+  },
+  "node_24": {
+    "node_count": 24,
+    "type_count": 22,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is walking to Hobbs Cafe and getting ready en route (walking to Hobbs Cafe while staying focused)",
+    "original_description": "Maeve Millay is walking to Hobbs Cafe and getting ready en route (walking to Hobbs Cafe while staying focused)",
+    "embedding_key": "Maeve Millay is walking to Hobbs Cafe and getting ready en route (walking to Hobbs Cafe while staying focused)",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_25": {
+    "node_count": 25,
+    "type_count": 0,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 08:51:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving",
+    "original_description": "coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving",
+    "embedding_key": "coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving",
+    "poignancy": 2,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve. You’re walking in already flustered—great start. Listen up: we open at 8:00 sharp, so you’re on register and prep. Check the grinder settings before the first rush, confirm milk and cups are stocked behind the counter, and don’t improvise with orders—if it’s not on the board, you ask. Is that clear, or do you need it repeated?"
+      ],
+      [
+        "Maeve Millay",
+        "Clear, Bernard. I’ll get there a little early, check the grinder settings, and confirm milk and cups are stocked behind the counter before the rush. I won’t improvise—if it’s not on the board, I’ll ask first."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And when you check the grinder, don’t just glance—verify the dial and run a quick test shot. If anything’s off, you fix it before customers arrive, not while they’re standing there waiting. I’ll be at the counter at 7:55—be ready."
+      ],
+      [
+        "Maeve Millay",
+        "Got it—verify the dial, run a quick test shot, and fix anything before customers arrive. I’ll be ready by 7:55, Bernard."
+      ],
+      [
+        "Bernard Lowe",
+        "Fine. And don’t wait for me to notice—if you see a problem with the grinder, milk temp, or cup stack, you flag it immediately. I don’t want surprises at 8:00. When you’re done, report to me at the counter—7:58."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I’ll flag anything immediately—grinder dial, milk temp, or cup stack—and I’ll report to you at the counter at 7:58. I won’t wait for you to notice."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Now move—don’t dawdle. And Maeve? When you run that test shot, log what you changed, even if it’s “nothing.” I don’t care about excuses at 8:03; I care that the line stays moving."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard—test shot, verify the dial, fix anything before 8:00, and I’ll log what I changed (even “nothing”). I’ll be at the counter at 7:58 and I won’t wait for you to notice."
+      ],
+      [
+        "Bernard Lowe",
+        "All right. When you’re done, don’t disappear—stand where I can see you and be ready to take the first tickets. If the line backs up because you’re “waiting for instructions,” that’s on you. Now go."
+      ],
+      [
+        "Maeve Millay",
+        "On it, Bernard. I’m heading in now—grinder dial check and a quick test shot before 8:00, milk and cups confirmed, and I’ll be at the counter at 7:58 ready for the first tickets. I’ll log what I change, even if it’s nothing."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And Maeve—one more thing. If the test shot is even slightly off, you don’t “hope it’ll settle.” You correct it, log it, and you’re back on standby. I want the first minute of service clean, not improvised."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I’ll correct it immediately if the test shot is even slightly off, log what I changed, and get back to standby—no hoping it settles. I’m heading in now."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And don’t come back with “it seemed fine.” Either it’s dialed in and logged, or it isn’t. When you’re at the counter, say it plainly: grinder dial verified, test shot logged, milk and cups confirmed. Then take the first tickets—no hesitation."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. Plainly: grinder dial verified, test shot logged, milk and cups confirmed—then I’m taking the first tickets. I’m heading to the counter now."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. And when you’re at the counter, don’t talk—work. First ticket comes in, you’re already moving. If Dolores is behind, you don’t wait for me to notice; you adjust your pace and keep the line moving. Now get in there and do it right."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. I’m getting in now—first ticket, I’m already moving. If Dolores is behind, I’ll adjust my pace to keep the line moving, and I won’t wait for you to notice. I’ll report plainly at the counter: grinder dial verified, test shot logged, milk and cups confirmed—then I take the first tickets."
+      ]
+    ]
+  },
+  "node_26": {
+    "node_count": 26,
+    "type_count": 23,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving",
+    "original_description": "Bernard Lowe is coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving",
+    "embedding_key": "Bernard Lowe is coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_25"
+    ]
+  },
+  "node_27": {
+    "node_count": 27,
+    "type_count": 24,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 08:51:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving",
+    "original_description": "Maeve Millay is coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving",
+    "embedding_key": "Maeve Millay is coordinating a strict pre-opening coffee setup with Maeve—verify grinder dial and run/log a test shot, confirm milk and cups, avoid improvising orders, flag issues immediately, report at 7:58, and take the first tickets without delay to keep the 8:00 service line moving",
+    "poignancy": 4,
+    "valence": 2,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_28": {
+    "node_count": 28,
+    "type_count": 1,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:58:50",
+    "expiration": "2023-03-15 08:58:50",
+    "subject": "Bernard Lowe",
+    "predicate": "needs to remember",
+    "object": "Maeve must be ready at the counter by 7:58, with the grinder dial verified and a quick test shot run and logged (including any changes), milk and cups confirmed stocked, any issues flagged immediately, and the first tickets taken without hesitation once service opens at 8:00",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve must be ready at the counter by 7:58, with the grinder dial verified and a quick test shot run and logged (including any changes), milk and cups confirmed stocked, any issues flagged immediately, and the first tickets taken without hesitation once service opens at 8:00.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve must be ready at the counter by 7:58, with the grinder dial verified and a quick test shot run and logged (including any changes), milk and cups confirmed stocked, any issues flagged immediately, and the first tickets taken without hesitation once service opens at 8:00.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve must be ready at the counter by 7:58, with the grinder dial verified and a quick test shot run and logged (including any changes), milk and cups confirmed stocked, any issues flagged immediately, and the first tickets taken without hesitation once service opens at 8:00.",
+    "poignancy": 8,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "needs to remember",
+      "maeve must be ready at the counter by 7:58, with the grinder dial verified and a quick test shot run and logged (including any changes), milk and cups confirmed stocked, any issues flagged immediately, and the first tickets taken without hesitation once service opens at 8:00"
+    ],
+    "filling": null
+  },
+  "node_29": {
+    "node_count": 29,
+    "type_count": 2,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 08:58:50",
+    "expiration": "2023-03-15 08:58:50",
+    "subject": "Bernard Lowe",
+    "predicate": "verify",
+    "object": "the grinder dial",
+    "description": "Bernard Lowe Bernard Lowe emphasized that Maeve should verify the grinder dial and run a test shot before customers arrive, correcting and logging even minor issues rather than hoping they settle.",
+    "original_description": "Bernard Lowe Bernard Lowe emphasized that Maeve should verify the grinder dial and run a test shot before customers arrive, correcting and logging even minor issues rather than hoping they settle.",
+    "embedding_key": "Bernard Lowe Bernard Lowe emphasized that Maeve should verify the grinder dial and run a test shot before customers arrive, correcting and logging even minor issues rather than hoping they settle.",
+    "poignancy": 7,
+    "valence": -5,
+    "keywords": [
+      "bernard lowe",
+      "verify",
+      "the grinder dial"
+    ],
+    "filling": null
+  },
+  "node_3": {
+    "node_count": 3,
+    "type_count": 1,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 00:00:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:bed",
+    "predicate": "is",
+    "object": "occupied",
+    "description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:bed is occupied",
+    "poignancy": 1,
+    "valence": -4,
+    "keywords": [
+      "bed",
+      "occupied"
+    ],
+    "filling": null
+  },
+  "node_30": {
+    "node_count": 30,
+    "type_count": 25,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:08:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (confirming opening checklist)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (confirming opening checklist)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (confirming opening checklist)",
+    "poignancy": 3,
+    "valence": 2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_31": {
+    "node_count": 31,
+    "type_count": 26,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:08:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "managing",
+    "object": "opening operations",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being managed for opening operations",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being managed for opening operations",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being managed for opening operations",
+    "poignancy": 2,
+    "valence": 1,
+    "keywords": [
+      "behind the cafe counter",
+      "opening operations"
+    ],
+    "filling": null
+  },
+  "node_32": {
+    "node_count": 32,
+    "type_count": 3,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:21:50",
+    "expiration": "2023-03-15 09:21:50",
+    "subject": "Bernard Lowe",
+    "predicate": "ensuring",
+    "object": "Maeve Millay reports at 7:58 with the exact grinder dial setting, a complete test-shot log (time/volume/notes), and milk/cup status; any dial or setup issues are fixed and documented before the first tickets at 8:00 with no waiting or post-hoc corrections",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to ensure Maeve Millay reports at 7:58 from the counter with the exact grinder dial setting, a complete test-shot log (time/volume/notes), and milk/cup status, and that any dial or setup issues are fixed and documented before the first tickets at 8:00 with no waiting or post-hoc corrections.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to ensure Maeve Millay reports at 7:58 from the counter with the exact grinder dial setting, a complete test-shot log (time/volume/notes), and milk/cup status, and that any dial or setup issues are fixed and documented before the first tickets at 8:00 with no waiting or post-hoc corrections.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to ensure Maeve Millay reports at 7:58 from the counter with the exact grinder dial setting, a complete test-shot log (time/volume/notes), and milk/cup status, and that any dial or setup issues are fixed and documented before the first tickets at 8:00 with no waiting or post-hoc corrections.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "ensuring",
+      "maeve millay reports at 7:58 with the exact grinder dial setting, a complete test-shot log (time/volume/notes), and milk/cup status; any dial or setup issues are fixed and documented before the first tickets at 8:00 with no waiting or post-hoc corrections"
+    ],
+    "filling": null
+  },
+  "node_33": {
+    "node_count": 33,
+    "type_count": 4,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:21:50",
+    "expiration": "2023-03-15 09:21:50",
+    "subject": "Bernard Lowe",
+    "predicate": "emphasized that Maeve Millay must report at exactly 7:58 with complete, exact details and must not improvise or delay before tickets start",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe Bernard Lowe emphasized that Maeve Millay must report at exactly 7:58 with complete, exact details (dial setting, test-shot log, and milk/cups status) and must not improvise or delay before tickets start.",
+    "original_description": "Bernard Lowe Bernard Lowe emphasized that Maeve Millay must report at exactly 7:58 with complete, exact details (dial setting, test-shot log, and milk/cups status) and must not improvise or delay before tickets start.",
+    "embedding_key": "Bernard Lowe Bernard Lowe emphasized that Maeve Millay must report at exactly 7:58 with complete, exact details (dial setting, test-shot log, and milk/cups status) and must not improvise or delay before tickets start.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "emphasized that maeve millay must report at exactly 7:58 with complete, exact details and must not improvise or delay before tickets start",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_34": {
+    "node_count": 34,
+    "type_count": 27,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:22:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "entering",
+    "object": "Hobbs Cafe",
+    "description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (entering the cafe)",
+    "original_description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (entering the cafe)",
+    "embedding_key": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (entering the cafe)",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_35": {
+    "node_count": 35,
+    "type_count": 28,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:22:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is",
+    "object": "idle",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is idle",
+    "poignancy": 0,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "idle"
+    ],
+    "filling": null
+  },
+  "node_36": {
+    "node_count": 36,
+    "type_count": 29,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:22:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being accessed for",
+    "object": "opening operations",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed for opening operations",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed for opening operations",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed for opening operations",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "behind the cafe counter",
+      "opening operations"
+    ],
+    "filling": null
+  },
+  "node_37": {
+    "node_count": 37,
+    "type_count": 30,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:27:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "staffed for shift",
+    "object": "None",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is staffed for shift",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is staffed for shift",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is staffed for shift",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "none"
+    ],
+    "filling": null
+  },
+  "node_38": {
+    "node_count": 38,
+    "type_count": 31,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:27:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing for the shift",
+    "object": "clocking in",
+    "description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (clocking in)",
+    "original_description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (clocking in)",
+    "embedding_key": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (clocking in)",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "clocking in"
+    ],
+    "filling": null
+  },
+  "node_39": {
+    "node_count": 39,
+    "type_count": 32,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:27:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "accessing",
+    "object": "POS and printer setup",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed for POS and printer setup",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed for POS and printer setup",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being accessed for POS and printer setup",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "behind the cafe counter",
+      "pos and printer setup"
+    ],
+    "filling": null
+  },
+  "node_4": {
+    "node_count": 4,
+    "type_count": 2,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:00:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing",
+    "object": "morning routine",
+    "description": "Bernard Lowe is waking up and completing the morning routine (waking up)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (waking up)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (waking up)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bernard lowe",
+      "morning routine"
+    ],
+    "filling": null
+  },
+  "node_40": {
+    "node_count": 40,
+    "type_count": 33,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:32:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is behind",
+    "object": "prepared for brewing",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is prepared for brewing",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is prepared for brewing",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is prepared for brewing",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "behind the cafe counter",
+      "prepared for brewing"
+    ],
+    "filling": null
+  },
+  "node_41": {
+    "node_count": 41,
+    "type_count": 34,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:32:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (turning on equipment and starting brew setup)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (turning on equipment and starting brew setup)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (turning on equipment and starting brew setup)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_42": {
+    "node_count": 42,
+    "type_count": 35,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:32:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing for the shift (checking)",
+    "object": "opening checklist",
+    "description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (checking opening checklist)",
+    "original_description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (checking opening checklist)",
+    "embedding_key": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (checking opening checklist)",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "opening checklist"
+    ],
+    "filling": null
+  },
+  "node_43": {
+    "node_count": 43,
+    "type_count": 36,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:32:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "prepared",
+    "object": "being prepared for opening",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for opening",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for opening",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for opening",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "behind the cafe counter",
+      "being prepared for opening"
+    ],
+    "filling": null
+  },
+  "node_44": {
+    "node_count": 44,
+    "type_count": 1,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:32:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating a high-precision espresso setup—verifying and writing grinder dial, running and logging a test shot with exact time/dose/yield/adjustment, confirming milk texture and cup stock, delivering a legible written report at 7:58, and standing by hands-off to take the first ticket immediately at 8:00",
+    "original_description": "coordinating a high-precision espresso setup—verifying and writing grinder dial, running and logging a test shot with exact time/dose/yield/adjustment, confirming milk texture and cup stock, delivering a legible written report at 7:58, and standing by hands-off to take the first ticket immediately at 8:00",
+    "embedding_key": "coordinating a high-precision espresso setup—verifying and writing grinder dial, running and logging a test shot with exact time/dose/yield/adjustment, confirming milk texture and cup stock, delivering a legible written report at 7:58, and standing by hands-off to take the first ticket immediately at 8:00",
+    "poignancy": 2,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve. You’re here—good. Before you do anything else, confirm the grinder dial setting is verified and write it down. Run the test shot now and log the time/volume/notes, including any adjustment you make. Also confirm milk and cups are stocked—no guessing. I want the full report at 7:58 from the counter, exact details, and then you take the first tickets at 8:00 without hesitation."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. I’ll verify the grinder dial against the last logged setting now, then run the test shot and log the exact time/volume/notes—plus any adjustment, even if it’s no change. I’ll also confirm milk temperature/texture and that the cup stack is stocked. I’ll report from the counter at 7:58 and be ready to take the first tickets at 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don’t “verify” verbally—show me the written dial setting and the test-shot log as you finish it. If the shot needs any adjustment, fix it immediately, document what you changed, and confirm milk/cups status before you touch anything else. I’m not taking excuses when tickets start at 8:00."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. Dial setting written down now—[dial: ___]. Starting the test shot immediately; logging time/volume/notes as it pulls. Milk temp/texture and cup stack status confirmed as stocked—[milk: ___ / cups: ___]. I’ll bring you the full written report from the counter at 7:58, and if the shot needs any adjustment I’ll correct it right away and document exactly what changed."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don’t come back with partials—when you’re done, I want the written dial setting and the full test-shot log in one place, legible, with the exact numbers. Then step back from the machine and wait at the counter—7:58 means 7:58. If anything is off, you fix it before you report, not after."
+      ],
+      [
+        "Maeve Millay",
+        "[Maeve writes legibly beside the dial setting.] Dial verified against last logged: [dial: ___].\n[Test shot running now—logging exact pull time/volume/notes as it finishes.]\nMilk/cups confirmed: [milk: ___ / cups: ___].\nI’m finishing the test-shot log and will bring the complete written report to the counter at 7:58, then step back and wait for the first tickets at 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve—don’t guess on the milk. If you haven’t written the exact texture call (latte-ready / microfoam / temp) put it in the log, not in your head. And when the test shot finishes, I want the final numbers—time, dose/volume, yield, and the note on what you changed (or explicitly “no change”). Bring the full page to the counter; then you stand there and wait. 7:58 is not a suggestion."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. I’m writing the milk texture call in the log—latte-ready/microfoam/temp—exactly as observed, not from memory. Test shot finishing now; I’ll record the final numbers (pull time, dose/volume, yield) and explicitly note “no change” or the exact adjustment made before I bring the full page to the counter at 7:58. Then I’ll stand by and wait for the first tickets at 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. When you’re done, don’t start anything else—bring the page to the counter, stand there, and read it back exactly: dial setting, test-shot pull time, dose/yield, and “no change” or what you adjusted. If you can’t give me those numbers cleanly, you’re not ready for tickets at 8:00."
+      ],
+      [
+        "Maeve Millay",
+        "Test shot complete, Bernard. Written log page is finished and legible—\nDial setting: [___]\nTest shot: pull time [__ : __], dose [__], yield [__], notes [___]\nAdjustment: [no change / adjusted—what exactly: ___]\nMilk: [temp ___° / texture ___] \nCups: [stack status ___]\nI’m bringing the full page to the counter now and will stand there until 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Bring it to the counter—right now. When you get there, read it back word-for-word: dial setting, test-shot pull time, dose, yield, and the adjustment line (“no change” or exactly what you changed). Then confirm milk/cups status again. After that, you stand there and wait—do not touch the grinder or machine again until the first ticket prints at 8:00."
+      ],
+      [
+        "Maeve Millay",
+        "On my way to the counter now—page in hand. Dial setting: [___]. Test shot: pull time [__ : __], dose [__], yield [__], notes [___]. Adjustment: [no change / adjusted—what exactly: ___]. Milk: [temp ___° / texture ___]. Cups: [stack status ___]. I’ll read it back word-for-word at the counter and confirm milk/cups again, then stand by until the first ticket prints at 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Maeve—good. Now say it again at the counter, word-for-word, and point to the dial setting on the machine while you read it. Then confirm milk texture call and cup stack status. I’m watching the clock: you’re ready to take the first ticket immediately at 8:00—no “waiting for the printer,” no “one second,” nothing."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. Dial setting: [___]—pointing to the dial now. Test shot pull time [__ : __], dose [__], yield [__], notes [___]. Adjustment line: [no change / adjusted—what exactly: ___]. Milk: [temp ___° / texture ___]. Cups: [stack status ___]. Confirmed milk/cups status again—then I’ll stand by at the counter and take the first ticket immediately at 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Now stop talking and stand there—hands off the grinder, hands off the machine. If the first ticket prints at 8:00, you take it immediately and start the drink without asking me for permission. I don’t want “hold on,” I don’t want “just a sec.”"
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. Hands off the grinder and machine—standing by at the counter now, ready to take the first ticket the moment it prints at 8:00."
+      ]
+    ]
+  },
+  "node_45": {
+    "node_count": 45,
+    "type_count": 37,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:32:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating a high-precision espresso setup—verifying and writing grinder dial, running and logging a test shot with exact time/dose/yield/adjustment, confirming milk texture and cup stock, delivering a legible written report at 7:58, and standing by hands-off to take the first ticket immediately at 8:00",
+    "original_description": "Bernard Lowe is coordinating a high-precision espresso setup—verifying and writing grinder dial, running and logging a test shot with exact time/dose/yield/adjustment, confirming milk texture and cup stock, delivering a legible written report at 7:58, and standing by hands-off to take the first ticket immediately at 8:00",
+    "embedding_key": "Bernard Lowe is coordinating a high-precision espresso setup—verifying and writing grinder dial, running and logging a test shot with exact time/dose/yield/adjustment, confirming milk texture and cup stock, delivering a legible written report at 7:58, and standing by hands-off to take the first ticket immediately at 8:00",
+    "poignancy": 4,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_44"
+    ]
+  },
+  "node_46": {
+    "node_count": 46,
+    "type_count": 38,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:32:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating a high-precision espresso setup—verifying and writing grinder dial, running and logging a test shot with exact time/dose/yield/adjustment, confirming milk texture and cup stock, delivering a legible written report at 7:58, and standing by hands-off to take the first ticket immediately at 8:00",
+    "original_description": "Maeve Millay is coordinating a high-precision espresso setup—verifying and writing grinder dial, running and logging a test shot with exact time/dose/yield/adjustment, confirming milk texture and cup stock, delivering a legible written report at 7:58, and standing by hands-off to take the first ticket immediately at 8:00",
+    "embedding_key": "Maeve Millay is coordinating a high-precision espresso setup—verifying and writing grinder dial, running and logging a test shot with exact time/dose/yield/adjustment, confirming milk texture and cup stock, delivering a legible written report at 7:58, and standing by hands-off to take the first ticket immediately at 8:00",
+    "poignancy": 6,
+    "valence": 3,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_47": {
+    "node_count": 47,
+    "type_count": 5,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:44:50",
+    "expiration": "2023-03-15 09:44:50",
+    "subject": "Bernard Lowe",
+    "predicate": "taking",
+    "object": "the first ticket at 8:00",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to ensure Maeve verifies and writes down the exact grinder dial setting, completes and documents the full test-shot log with final time/dose/yield and any “no change” or specific adjustment, confirms milk temperature/texture and cup stock status (with exact texture call in the log), delivers the complete legible page to the counter by 7:58, and then takes the first ticket immediately at 8:00 without touching the grinder or machine again or asking permission.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to ensure Maeve verifies and writes down the exact grinder dial setting, completes and documents the full test-shot log with final time/dose/yield and any “no change” or specific adjustment, confirms milk temperature/texture and cup stock status (with exact texture call in the log), delivers the complete legible page to the counter by 7:58, and then takes the first ticket immediately at 8:00 without touching the grinder or machine again or asking permission.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to ensure Maeve verifies and writes down the exact grinder dial setting, completes and documents the full test-shot log with final time/dose/yield and any “no change” or specific adjustment, confirms milk temperature/texture and cup stock status (with exact texture call in the log), delivers the complete legible page to the counter by 7:58, and then takes the first ticket immediately at 8:00 without touching the grinder or machine again or asking permission.",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "taking",
+      "the first ticket at 8:00"
+    ],
+    "filling": null
+  },
+  "node_48": {
+    "node_count": 48,
+    "type_count": 6,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:44:50",
+    "expiration": "2023-03-15 09:44:50",
+    "subject": "Bernard Lowe",
+    "predicate": "emphasized providing",
+    "object": "complete, exact written numbers for the grinder dial and test-shot (including any “no change” or specific adjustments) before the first tickets at 8:00",
+    "description": "Bernard Lowe Bernard Lowe emphasized the importance of Maeve providing complete, exact written numbers for the grinder dial and test-shot (including any “no change” or specific adjustments) before the first tickets at 8:00.",
+    "original_description": "Bernard Lowe Bernard Lowe emphasized the importance of Maeve providing complete, exact written numbers for the grinder dial and test-shot (including any “no change” or specific adjustments) before the first tickets at 8:00.",
+    "embedding_key": "Bernard Lowe Bernard Lowe emphasized the importance of Maeve providing complete, exact written numbers for the grinder dial and test-shot (including any “no change” or specific adjustments) before the first tickets at 8:00.",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "emphasized providing",
+      "complete, exact written numbers for the grinder dial and test-shot (including any “no change” or specific adjustments) before the first tickets at 8:00"
+    ],
+    "filling": null
+  },
+  "node_49": {
+    "node_count": 49,
+    "type_count": 39,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:45:00",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (walking through the neighborhood)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (walking through the neighborhood)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (walking through the neighborhood)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_5": {
+    "node_count": 5,
+    "type_count": 3,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing",
+    "object": "morning routine (washing up)",
+    "description": "Bernard Lowe is waking up and completing the morning routine (washing up)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (washing up)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (washing up)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bernard lowe",
+      "morning routine (washing up)"
+    ],
+    "filling": null
+  },
+  "node_50": {
+    "node_count": 50,
+    "type_count": 40,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:45:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "being used for",
+    "object": "coffee preparation",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for coffee preparation",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for coffee preparation",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used for coffee preparation",
+    "poignancy": 2,
+    "valence": 0,
+    "keywords": [
+      "behind the cafe counter",
+      "coffee preparation"
+    ],
+    "filling": null
+  },
+  "node_51": {
+    "node_count": 51,
+    "type_count": 41,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:45:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Maeve Millay is coordinating opening espresso setup—verifying grinder dial, running and logging test shots with milk/cup checks—while Dolores stays on register with Bernard and flags any unusual orders for quick handoff around 7:58–8:00",
+    "original_description": "Maeve Millay is coordinating opening espresso setup—verifying grinder dial, running and logging test shots with milk/cup checks—while Dolores stays on register with Bernard and flags any unusual orders for quick handoff around 7:58–8:00",
+    "embedding_key": "Maeve Millay is coordinating opening espresso setup—verifying grinder dial, running and logging test shots with milk/cup checks—while Dolores stays on register with Bernard and flags any unusual orders for quick handoff around 7:58–8:00",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "dolores abernathy"
+    ],
+    "filling": null
+  },
+  "node_52": {
+    "node_count": 52,
+    "type_count": 42,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:45:30",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Dolores Abernathy is coordinating opening espresso setup—verifying grinder dial, running and logging test shots with milk/cup checks—while Dolores stays on register with Bernard and flags any unusual orders for quick handoff around 7:58–8:00",
+    "original_description": "Dolores Abernathy is coordinating opening espresso setup—verifying grinder dial, running and logging test shots with milk/cup checks—while Dolores stays on register with Bernard and flags any unusual orders for quick handoff around 7:58–8:00",
+    "embedding_key": "Dolores Abernathy is coordinating opening espresso setup—verifying grinder dial, running and logging test shots with milk/cup checks—while Dolores stays on register with Bernard and flags any unusual orders for quick handoff around 7:58–8:00",
+    "poignancy": 3,
+    "valence": -1,
+    "keywords": [
+      "dolores abernathy",
+      "maeve millay"
+    ],
+    "filling": null
+  },
+  "node_53": {
+    "node_count": 53,
+    "type_count": 43,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:45:40",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (turning on equipment and starting brew setup)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (turning on equipment and starting brew setup)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (turning on equipment and starting brew setup)",
+    "poignancy": 1,
+    "valence": 1,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_54": {
+    "node_count": 54,
+    "type_count": 7,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "documenting",
+    "object": "the grinder dial, test-shot log, and milk/cup status documented exactly before 8:00",
+    "description": "Precision at opening is non-negotiable—if the grinder dial, test-shot log, and milk/cup status aren’t documented exactly before 8:00, everything that follows will be unreliable and I’ll treat that as a preventable failure.",
+    "original_description": "Precision at opening is non-negotiable—if the grinder dial, test-shot log, and milk/cup status aren’t documented exactly before 8:00, everything that follows will be unreliable and I’ll treat that as a preventable failure.",
+    "embedding_key": "Precision at opening is non-negotiable—if the grinder dial, test-shot log, and milk/cup status aren’t documented exactly before 8:00, everything that follows will be unreliable and I’ll treat that as a preventable failure.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "documenting",
+      "the grinder dial, test-shot log, and milk/cup status documented exactly before 8:00"
+    ],
+    "filling": [
+      "node_48",
+      "node_27",
+      "node_46",
+      "node_47",
+      "node_26",
+      "node_32",
+      "node_33",
+      "node_29",
+      "node_45",
+      "node_28",
+      "node_51"
+    ]
+  },
+  "node_55": {
+    "node_count": 55,
+    "type_count": 8,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "expecting",
+    "object": "strict, hands-off handoff process at the exact minute",
+    "description": "I expect my staff to follow a strict, hands-off handoff process at the exact minute—any delay, improvisation, or “it’ll probably be fine” behavior increases risk and must be caught and corrected before customers arrive.",
+    "original_description": "I expect my staff to follow a strict, hands-off handoff process at the exact minute—any delay, improvisation, or “it’ll probably be fine” behavior increases risk and must be caught and corrected before customers arrive.",
+    "embedding_key": "I expect my staff to follow a strict, hands-off handoff process at the exact minute—any delay, improvisation, or “it’ll probably be fine” behavior increases risk and must be caught and corrected before customers arrive.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "expecting",
+      "strict, hands-off handoff process at the exact minute"
+    ],
+    "filling": [
+      "node_27",
+      "node_46",
+      "node_47",
+      "node_26",
+      "node_32",
+      "node_33",
+      "node_29",
+      "node_45",
+      "node_28",
+      "node_51",
+      "node_41"
+    ]
+  },
+  "node_56": {
+    "node_count": 56,
+    "type_count": 9,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "being vigilant and direct because small early mistakes compound",
+    "object": "service problems",
+    "description": "I see operational control as my responsibility and measure competence by readiness and compliance, not by effort or intention—so I’ll be vigilant and direct because small early mistakes compound into service problems.",
+    "original_description": "I see operational control as my responsibility and measure competence by readiness and compliance, not by effort or intention—so I’ll be vigilant and direct because small early mistakes compound into service problems.",
+    "embedding_key": "I see operational control as my responsibility and measure competence by readiness and compliance, not by effort or intention—so I’ll be vigilant and direct because small early mistakes compound into service problems.",
+    "poignancy": 9,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "being vigilant and direct because small early mistakes compound",
+      "service problems"
+    ],
+    "filling": [
+      "node_53",
+      "node_30",
+      "node_1",
+      "node_47",
+      "node_26",
+      "node_32",
+      "node_31",
+      "node_19",
+      "node_41",
+      "node_43"
+    ]
+  },
+  "node_57": {
+    "node_count": 57,
+    "type_count": 10,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "is part of",
+    "object": "legible written reporting",
+    "description": "I believe that legible written reporting is part of accountability—if the information can’t be read and acted on immediately (exact numbers, times, adjustments, “no change”), then the process has failed and will reflect poorly on the person who handled it.",
+    "original_description": "I believe that legible written reporting is part of accountability—if the information can’t be read and acted on immediately (exact numbers, times, adjustments, “no change”), then the process has failed and will reflect poorly on the person who handled it.",
+    "embedding_key": "I believe that legible written reporting is part of accountability—if the information can’t be read and acted on immediately (exact numbers, times, adjustments, “no change”), then the process has failed and will reflect poorly on the person who handled it.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "is part of",
+      "legible written reporting"
+    ],
+    "filling": [
+      "node_48",
+      "node_46",
+      "node_47",
+      "node_32",
+      "node_33",
+      "node_29",
+      "node_45",
+      "node_28"
+    ]
+  },
+  "node_58": {
+    "node_count": 58,
+    "type_count": 11,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "is structuring",
+    "object": "tightly defined checkpoints (pre-open setup, mid-morning monitoring, review/order windows, customer-flow issue resolution, end-of-day closure)",
+    "description": "I structure the day around tightly defined checkpoints (pre-open setup, mid-morning monitoring, review/order windows, customer-flow issue resolution, end-of-day closure), reinforcing my worldview that outcomes depend on disciplined sequencing rather than spontaneity.",
+    "original_description": "I structure the day around tightly defined checkpoints (pre-open setup, mid-morning monitoring, review/order windows, customer-flow issue resolution, end-of-day closure), reinforcing my worldview that outcomes depend on disciplined sequencing rather than spontaneity.",
+    "embedding_key": "I structure the day around tightly defined checkpoints (pre-open setup, mid-morning monitoring, review/order windows, customer-flow issue resolution, end-of-day closure), reinforcing my worldview that outcomes depend on disciplined sequencing rather than spontaneity.",
+    "poignancy": 7,
+    "valence": 4,
+    "keywords": [
+      "bernard lowe",
+      "is structuring",
+      "tightly defined checkpoints (pre-open setup, mid-morning monitoring, review/order windows, customer-flow issue resolution, end-of-day closure)"
+    ],
+    "filling": [
+      "node_1",
+      "node_53",
+      "node_30",
+      "node_41",
+      "node_43"
+    ]
+  },
+  "node_59": {
+    "node_count": 59,
+    "type_count": 12,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "being exact and documented before 8:00",
+    "object": "the grinder dial, test shots, and logs",
+    "description": "Control and precision are the only reliable way to prevent a shaky start; if the grinder dial, test shots, and logs aren’t exact and documented before 8:00, the whole service will suffer.",
+    "original_description": "Control and precision are the only reliable way to prevent a shaky start; if the grinder dial, test shots, and logs aren’t exact and documented before 8:00, the whole service will suffer.",
+    "embedding_key": "Control and precision are the only reliable way to prevent a shaky start; if the grinder dial, test shots, and logs aren’t exact and documented before 8:00, the whole service will suffer.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "being exact and documented before 8:00",
+      "the grinder dial, test shots, and logs"
+    ],
+    "filling": [
+      "node_32",
+      "node_47",
+      "node_26",
+      "node_45",
+      "node_28",
+      "node_29",
+      "node_48",
+      "node_33"
+    ]
+  },
+  "node_6": {
+    "node_count": 6,
+    "type_count": 4,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:05:10",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:bed",
+    "predicate": "is vacated",
+    "object": "bed",
+    "description": "the Ville:Bernard Lowe's apartment:main room:bed is vacated",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:bed is vacated",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:bed is vacated",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bed",
+      "bed"
+    ],
+    "filling": null
+  },
+  "node_60": {
+    "node_count": 60,
+    "type_count": 13,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "delays are treated as preventable failures rather than normal variability; the process must be completed before customers arrive, with no improvising or post-hoc fixes",
+    "object": "None",
+    "description": "Delays are treated as preventable failures rather than normal variability; the process must be completed before customers arrive, with no improvising or post-hoc fixes.",
+    "original_description": "Delays are treated as preventable failures rather than normal variability; the process must be completed before customers arrive, with no improvising or post-hoc fixes.",
+    "embedding_key": "Delays are treated as preventable failures rather than normal variability; the process must be completed before customers arrive, with no improvising or post-hoc fixes.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "delays are treated as preventable failures rather than normal variability; the process must be completed before customers arrive, with no improvising or post-hoc fixes",
+      "none"
+    ],
+    "filling": [
+      "node_32",
+      "node_26",
+      "node_53",
+      "node_45",
+      "node_27",
+      "node_28",
+      "node_46",
+      "node_33"
+    ]
+  },
+  "node_61": {
+    "node_count": 61,
+    "type_count": 14,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "is built around",
+    "object": "complete, legible evidence; written numbers (including “no change”)",
+    "description": "Accountability is built around complete, legible evidence; written numbers (including “no change”) are what make performance verifiable and mistakes actionable.",
+    "original_description": "Accountability is built around complete, legible evidence; written numbers (including “no change”) are what make performance verifiable and mistakes actionable.",
+    "embedding_key": "Accountability is built around complete, legible evidence; written numbers (including “no change”) are what make performance verifiable and mistakes actionable.",
+    "poignancy": 7,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "is built around",
+      "complete, legible evidence; written numbers (including “no change”)"
+    ],
+    "filling": [
+      "node_47",
+      "node_45",
+      "node_27",
+      "node_28",
+      "node_46",
+      "node_29",
+      "node_48"
+    ]
+  },
+  "node_62": {
+    "node_count": 62,
+    "type_count": 15,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "manages",
+    "object": "staff",
+    "description": "Relationships with staff are managed through tight coordination and readiness checks; he expects baristas to report at exact times with specific deliverables so he can step back and still guarantee outcomes.",
+    "original_description": "Relationships with staff are managed through tight coordination and readiness checks; he expects baristas to report at exact times with specific deliverables so he can step back and still guarantee outcomes.",
+    "embedding_key": "Relationships with staff are managed through tight coordination and readiness checks; he expects baristas to report at exact times with specific deliverables so he can step back and still guarantee outcomes.",
+    "poignancy": 8,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "manages",
+      "staff"
+    ],
+    "filling": [
+      "node_32",
+      "node_47",
+      "node_26",
+      "node_38",
+      "node_42",
+      "node_53",
+      "node_45",
+      "node_28",
+      "node_33",
+      "node_34"
+    ]
+  },
+  "node_63": {
+    "node_count": 63,
+    "type_count": 16,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "high-stakes gate",
+    "description": "His worldview is operational and risk-focused: opening is a high-stakes gate where equipment setup, POS/printer readiness, and workflow alignment determine whether the rest of the day runs smoothly.",
+    "original_description": "His worldview is operational and risk-focused: opening is a high-stakes gate where equipment setup, POS/printer readiness, and workflow alignment determine whether the rest of the day runs smoothly.",
+    "embedding_key": "His worldview is operational and risk-focused: opening is a high-stakes gate where equipment setup, POS/printer readiness, and workflow alignment determine whether the rest of the day runs smoothly.",
+    "poignancy": 8,
+    "valence": -3,
+    "keywords": [
+      "bernard lowe",
+      "opening",
+      "high-stakes gate"
+    ],
+    "filling": [
+      "node_43",
+      "node_36",
+      "node_40",
+      "node_31",
+      "node_53",
+      "node_30",
+      "node_1",
+      "node_39",
+      "node_41"
+    ]
+  },
+  "node_64": {
+    "node_count": 64,
+    "type_count": 17,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Maeve",
+    "predicate": "take",
+    "object": "first tickets immediately at 8:00",
+    "description": "Control through timing and process: the most important leadership lever is eliminating delay—Maeve must report at 7:58 with complete details and then take the first tickets immediately at 8:00, with no improvisation or post-hoc corrections.",
+    "original_description": "Control through timing and process: the most important leadership lever is eliminating delay—Maeve must report at 7:58 with complete details and then take the first tickets immediately at 8:00, with no improvisation or post-hoc corrections.",
+    "embedding_key": "Control through timing and process: the most important leadership lever is eliminating delay—Maeve must report at 7:58 with complete details and then take the first tickets immediately at 8:00, with no improvisation or post-hoc corrections.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "maeve",
+      "take",
+      "first tickets immediately at 8:00"
+    ],
+    "filling": [
+      "node_27",
+      "node_33",
+      "node_26",
+      "node_41",
+      "node_28",
+      "node_42",
+      "node_46",
+      "node_45",
+      "node_50"
+    ]
+  },
+  "node_65": {
+    "node_count": 65,
+    "type_count": 18,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Accountability",
+    "predicate": "are treated as evidence of incompetence",
+    "object": "incomplete or illegible records (even for minor issues like “no change”)",
+    "description": "Accountability is tied to legibility and completeness: incomplete or illegible records (even for minor issues like “no change”) are treated as evidence of incompetence, so documentation quality becomes a direct measure of performance.",
+    "original_description": "Accountability is tied to legibility and completeness: incomplete or illegible records (even for minor issues like “no change”) are treated as evidence of incompetence, so documentation quality becomes a direct measure of performance.",
+    "embedding_key": "Accountability is tied to legibility and completeness: incomplete or illegible records (even for minor issues like “no change”) are treated as evidence of incompetence, so documentation quality becomes a direct measure of performance.",
+    "poignancy": 9,
+    "valence": -6,
+    "keywords": [
+      "accountability",
+      "are treated as evidence of incompetence",
+      "incomplete or illegible records (even for minor issues like “no change”)"
+    ],
+    "filling": [
+      "node_47",
+      "node_29",
+      "node_48",
+      "node_32",
+      "node_46",
+      "node_45"
+    ]
+  },
+  "node_66": {
+    "node_count": 66,
+    "type_count": 19,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "is a reflection of",
+    "object": "Operational readiness",
+    "description": "Operational readiness is a reflection of staff reliability: Bernard’s worldview treats pre-opening setup (counter, POS/printer, behind-counter brewing area) as the foundation of customer flow—if the environment and checklist aren’t ready, staff will inevitably slip.",
+    "original_description": "Operational readiness is a reflection of staff reliability: Bernard’s worldview treats pre-opening setup (counter, POS/printer, behind-counter brewing area) as the foundation of customer flow—if the environment and checklist aren’t ready, staff will inevitably slip.",
+    "embedding_key": "Operational readiness is a reflection of staff reliability: Bernard’s worldview treats pre-opening setup (counter, POS/printer, behind-counter brewing area) as the foundation of customer flow—if the environment and checklist aren’t ready, staff will inevitably slip.",
+    "poignancy": 8,
+    "valence": -4,
+    "keywords": [
+      "bernard lowe",
+      "is a reflection of",
+      "operational readiness"
+    ],
+    "filling": [
+      "node_30",
+      "node_43",
+      "node_40",
+      "node_37",
+      "node_41",
+      "node_39",
+      "node_36",
+      "node_31",
+      "node_50",
+      "node_53"
+    ]
+  },
+  "node_67": {
+    "node_count": 67,
+    "type_count": 20,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "expects",
+    "object": "micromanaged coordination among staff roles",
+    "description": "He expects micromanaged coordination among staff roles: Bernard’s plan assumes Dolores and Maeve must each cover tightly defined responsibilities (register handoff, espresso setup, reporting) so unusual orders and setup issues are flagged instantly and transferred cleanly.",
+    "original_description": "He expects micromanaged coordination among staff roles: Bernard’s plan assumes Dolores and Maeve must each cover tightly defined responsibilities (register handoff, espresso setup, reporting) so unusual orders and setup issues are flagged instantly and transferred cleanly.",
+    "embedding_key": "He expects micromanaged coordination among staff roles: Bernard’s plan assumes Dolores and Maeve must each cover tightly defined responsibilities (register handoff, espresso setup, reporting) so unusual orders and setup issues are flagged instantly and transferred cleanly.",
+    "poignancy": 8,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "expects",
+      "micromanaged coordination among staff roles"
+    ],
+    "filling": [
+      "node_51",
+      "node_52",
+      "node_27",
+      "node_26",
+      "node_32",
+      "node_46"
+    ]
+  },
+  "node_68": {
+    "node_count": 68,
+    "type_count": 21,
+    "type": "thought",
+    "depth": 2,
+    "created": "2023-02-13 09:45:40",
+    "expiration": "2023-03-15 09:45:40",
+    "subject": "Bernard Lowe",
+    "predicate": "verifying and documenting",
+    "object": "the grinder dial, test-shot log, and milk/cup status being verified and documented exactly before 8:00",
+    "description": "Precision is non-negotiable: if the grinder dial, test-shot log, and milk/cup status aren’t verified and documented exactly before 8:00, the whole service will fail and any “hoping it settles” is irresponsible.",
+    "original_description": "Precision is non-negotiable: if the grinder dial, test-shot log, and milk/cup status aren’t verified and documented exactly before 8:00, the whole service will fail and any “hoping it settles” is irresponsible.",
+    "embedding_key": "Precision is non-negotiable: if the grinder dial, test-shot log, and milk/cup status aren’t verified and documented exactly before 8:00, the whole service will fail and any “hoping it settles” is irresponsible.",
+    "poignancy": 9,
+    "valence": -7,
+    "keywords": [
+      "bernard lowe",
+      "verifying and documenting",
+      "the grinder dial, test-shot log, and milk/cup status being verified and documented exactly before 8:00"
+    ],
+    "filling": [
+      "node_47",
+      "node_29",
+      "node_33",
+      "node_48",
+      "node_32",
+      "node_28",
+      "node_46",
+      "node_45"
+    ]
+  },
+  "node_69": {
+    "node_count": 69,
+    "type_count": 44,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:51:00",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:refrigerator",
+    "predicate": "opening",
+    "object": "refrigerator",
+    "description": "the Ville:Hobbs Cafe:cafe:refrigerator is being opened",
+    "original_description": "the Ville:Hobbs Cafe:cafe:refrigerator is being opened",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:refrigerator is being opened",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "refrigerator",
+      "refrigerator"
+    ],
+    "filling": null
+  },
+  "node_7": {
+    "node_count": 7,
+    "type_count": 5,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:15:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing",
+    "object": "morning routine (getting dressed)",
+    "description": "Bernard Lowe is waking up and completing the morning routine (getting dressed)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (getting dressed)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (getting dressed)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bernard lowe",
+      "morning routine (getting dressed)"
+    ],
+    "filling": null
+  },
+  "node_70": {
+    "node_count": 70,
+    "type_count": 45,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:52:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing for",
+    "object": "opening checklist",
+    "description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (checking opening checklist)",
+    "original_description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (checking opening checklist)",
+    "embedding_key": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (checking opening checklist)",
+    "poignancy": 2,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "opening checklist"
+    ],
+    "filling": null
+  },
+  "node_71": {
+    "node_count": 71,
+    "type_count": 2,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 09:52:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00",
+    "original_description": "coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00",
+    "embedding_key": "coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00",
+    "poignancy": 2,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      [
+        "Bernard Lowe",
+        "Maeve. You’re here—good. Opening checklist is in your hands, or you’re guessing? By 7:58 you report from the counter with: the exact grinder dial setting written down, the full test-shot log (time/dose/yield/notes, including any “no change” or adjustment), and milk/cup status. No missing numbers. If anything’s off, you fix it and document it before the first tickets at 8:00—no hoping it settles. Start now."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. Checklist is in my hands. I’m starting now: verifying the grinder dial against the last logged setting, then running a quick test shot and logging time/dose/yield with either “no change” or the exact adjustment. I’ll confirm milk temperature/texture and cup stack status, and I’ll bring the legible page to the counter to report at 7:58. If anything is off, I correct it immediately and document it before 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Don’t “verify against” anything—verify the actual dial setting now and write it immediately. Test shot: start the timer on the first drop, log dose, yield, and the exact adjustment (or “no change”) while it’s still in front of you. Milk: confirm texture and cup stock in the log—no vague notes. I want you at the counter with the legible page at 7:58. Then you take the first ticket at 8:00—hands off the grinder/machine after that. Start the dial check now."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. Dial check in progress now—I’m reading the grinder dial setting directly and writing it immediately on the log. Test shot timer will start on the first drop, and I’ll record dose, yield, and the exact adjustment (or “no change”) in real time. Milk texture and cup stock are next, then I’ll bring the legible page to the counter for the 7:58 report and be ready to take the first ticket at 8:00—hands off the machine after that."
+      ],
+      [
+        "Bernard Lowe",
+        "Stop narrating. I don’t need your plan—I need the numbers. What is the grinder dial setting right now, exactly? And when the first shot drops, don’t wait to “log it later”—say the dose and the yield as you write them. Milk: confirm the texture call and cup stock status in the same line. Then you’re at the counter by 7:58 with the legible page. If you’re not done, you’re already behind."
+      ],
+      [
+        "Maeve Millay",
+        "Grinder dial setting right now: [reading directly]—writing it down immediately. First test shot: timer starts on first drop; dose and yield as they land, and I’ll note the exact adjustment or “no change” on the same line. Milk texture and cup stack status will be logged in the same line. I’ll be at the counter with the legible page by 7:58 and ready to take the first ticket at 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Don’t bracket it. Say the exact dial number when you’ve finished writing it—out loud, digit by digit. Then: dose (grams), yield (grams), and the adjustment or “no change” immediately after the shot drops. Milk line: texture call + cup stock status—one line, no extras. If you’re not at the counter with the legible page by 7:58, you’re late. Start speaking the numbers now."
+      ],
+      [
+        "Maeve Millay",
+        "Dial number finished writing: [exact dial digits], out loud digit by digit. First shot dropped—dose [grams], yield [grams]. Adjustment: no change. Milk line logged: texture [microfoam description], cup stock status [cups ready/amount]. I’m bringing the legible page to the counter now to report at 7:58."
+      ],
+      [
+        "Bernard Lowe",
+        "Where is the page—now. I’m not taking “bringing it” as an update. At 7:58 you report from the counter with the exact dial number, the full test-shot log including “no change,” and the milk/cup status line. Are you at the counter yet—yes or no?"
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard—I'm at the counter now with the legible page. Grinder dial: [exact dial digits]. Test-shot log: dose [grams], yield [grams], adjustment: no change. Milk/cup status line: texture [microfoam description], cup stock [cups ready/amount]. Reporting at 7:58."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Now stop talking and start working. At 8:00 you take the first ticket immediately—no adjustments, no “quick check,” no touching the grinder/machine. If Dolores flags an unusual order, hand off fast and clean. I want the next ticket out the window—now."
+      ],
+      [
+        "Maeve Millay",
+        "Understood, Bernard. I’m hands-off from the grinder/machine now. If Dolores flags anything unusual, I’ll hand off immediately and cleanly; otherwise I’m taking the first ticket at 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. No more updates—work. If the first ticket at 8:00 isn’t taken immediately, that’s a failure on you, not a “timing issue.” Dolores flags anything unusual, you hand off and keep moving. Otherwise: first drink out, now."
+      ],
+      [
+        "Maeve Millay",
+        "Yes, Bernard. First ticket at 8:00—taken immediately. I’m hands-off the grinder/machine and standing by at the counter; if Dolores flags anything unusual, I’ll hand off fast and clean."
+      ],
+      [
+        "Bernard Lowe",
+        "Keep it moving. No chatter, no re-checking the grinder—just execute the next tickets off the same setup. If anything changes, Dolores flags it and you follow the handoff. Confirm when the second ticket is out."
+      ],
+      [
+        "Maeve Millay",
+        "Second ticket out now, Bernard—executing from the same setup. I’m hands-off the grinder/machine; if Dolores flags anything unusual, I’ll hand off immediately."
+      ]
+    ]
+  },
+  "node_72": {
+    "node_count": 72,
+    "type_count": 46,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:52:20",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Maeve Millay",
+    "description": "Bernard Lowe is coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00",
+    "original_description": "Bernard Lowe is coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00",
+    "embedding_key": "Bernard Lowe is coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00",
+    "poignancy": 6,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "maeve millay"
+    ],
+    "filling": [
+      "node_71"
+    ]
+  },
+  "node_73": {
+    "node_count": 73,
+    "type_count": 47,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:52:20",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Maeve Millay is coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00",
+    "original_description": "Maeve Millay is coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00",
+    "embedding_key": "Maeve Millay is coordinating a high-stakes espresso opening checklist with real-time grinder dial/test-shot/milk-and-cup logging, immediate 7:58 counter reporting, and strict hands-off execution of the first two tickets at 8:00",
+    "poignancy": 8,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_74": {
+    "node_count": 74,
+    "type_count": 48,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:52:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "walking to",
+    "object": "Hobbs Cafe",
+    "description": "Dolores Abernathy is walking to Hobbs Cafe (walking through the neighborhood)",
+    "original_description": "Dolores Abernathy is walking to Hobbs Cafe (walking through the neighborhood)",
+    "embedding_key": "Dolores Abernathy is walking to Hobbs Cafe (walking through the neighborhood)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "dolores abernathy",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_75": {
+    "node_count": 75,
+    "type_count": 49,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 09:58:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+    "predicate": "seating",
+    "object": "available",
+    "description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "original_description": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:cafe customer seating is available",
+    "poignancy": 1,
+    "valence": 2,
+    "keywords": [
+      "cafe customer seating",
+      "available"
+    ],
+    "filling": null
+  },
+  "node_76": {
+    "node_count": 76,
+    "type_count": 22,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:02:50",
+    "expiration": "2023-03-15 10:02:50",
+    "subject": "Bernard Lowe",
+    "predicate": "taking",
+    "object": "the first ticket immediately at 8:00",
+    "description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve must complete an exact real-time grinder dial reading, a fully detailed test-shot log (including exact dose, yield, and either “no change” or the precise adjustment), and a single-line milk texture plus cup stock status report by 7:58, then take the first ticket immediately at 8:00 and remain hands-off the grinder/machine thereafter, handing off immediately and cleanly if Dolores flags any unusual order.",
+    "original_description": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve must complete an exact real-time grinder dial reading, a fully detailed test-shot log (including exact dose, yield, and either “no change” or the precise adjustment), and a single-line milk texture plus cup stock status report by 7:58, then take the first ticket immediately at 8:00 and remain hands-off the grinder/machine thereafter, handing off immediately and cleanly if Dolores flags any unusual order.",
+    "embedding_key": "For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve must complete an exact real-time grinder dial reading, a fully detailed test-shot log (including exact dose, yield, and either “no change” or the precise adjustment), and a single-line milk texture plus cup stock status report by 7:58, then take the first ticket immediately at 8:00 and remain hands-off the grinder/machine thereafter, handing off immediately and cleanly if Dolores flags any unusual order.",
+    "poignancy": 7,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "taking",
+      "the first ticket immediately at 8:00"
+    ],
+    "filling": null
+  },
+  "node_77": {
+    "node_count": 77,
+    "type_count": 23,
+    "type": "thought",
+    "depth": 1,
+    "created": "2023-02-13 10:02:50",
+    "expiration": "2023-03-15 10:02:50",
+    "subject": "Bernard Lowe",
+    "predicate": "emphasized that Maeve must report",
+    "object": "the exact grinder dial number and the complete test-shot log",
+    "description": "Bernard Lowe Bernard Lowe emphasized that Maeve must report the exact grinder dial number and the complete test-shot log at 7:58 with no missing numbers, and then take the first ticket immediately at 8:00 without making any further adjustments.",
+    "original_description": "Bernard Lowe Bernard Lowe emphasized that Maeve must report the exact grinder dial number and the complete test-shot log at 7:58 with no missing numbers, and then take the first ticket immediately at 8:00 without making any further adjustments.",
+    "embedding_key": "Bernard Lowe Bernard Lowe emphasized that Maeve must report the exact grinder dial number and the complete test-shot log at 7:58 with no missing numbers, and then take the first ticket immediately at 8:00 without making any further adjustments.",
+    "poignancy": 8,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "emphasized that maeve must report",
+      "the exact grinder dial number and the complete test-shot log"
+    ],
+    "filling": null
+  },
+  "node_78": {
+    "node_count": 78,
+    "type_count": 50,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:03:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing for the shift (checking)",
+    "object": "opening checklist",
+    "description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (checking opening checklist)",
+    "original_description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (checking opening checklist)",
+    "embedding_key": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (checking opening checklist)",
+    "poignancy": 3,
+    "valence": -3,
+    "keywords": [
+      "maeve millay",
+      "opening checklist"
+    ],
+    "filling": null
+  },
+  "node_79": {
+    "node_count": 79,
+    "type_count": 51,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:03:40",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "behind the cafe counter",
+    "object": "being checked",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being checked",
+    "poignancy": 2,
+    "valence": -2,
+    "keywords": [
+      "behind the cafe counter",
+      "being checked"
+    ],
+    "filling": null
+  },
+  "node_8": {
+    "node_count": 8,
+    "type_count": 6,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:15:30",
+    "expiration": null,
+    "subject": "the Ville:Bernard Lowe's apartment:main room:closet",
+    "predicate": "accessing",
+    "object": "clothing",
+    "description": "the Ville:Bernard Lowe's apartment:main room:closet is being accessed for clothing",
+    "original_description": "the Ville:Bernard Lowe's apartment:main room:closet is being accessed for clothing",
+    "embedding_key": "the Ville:Bernard Lowe's apartment:main room:closet is being accessed for clothing",
+    "poignancy": 3,
+    "valence": 1,
+    "keywords": [
+      "closet",
+      "clothing"
+    ],
+    "filling": null
+  },
+  "node_80": {
+    "node_count": 80,
+    "type_count": 52,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:03:50",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "is being set up",
+    "object": "for service",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being set up for service",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being set up for service",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being set up for service",
+    "poignancy": 2,
+    "valence": -1,
+    "keywords": [
+      "behind the cafe counter",
+      "for service"
+    ],
+    "filling": null
+  },
+  "node_81": {
+    "node_count": 81,
+    "type_count": 53,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:03:50",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "opening",
+    "object": "Hobbs Cafe",
+    "description": "Bernard Lowe is opening Hobbs Cafe and managing operations (prepping workstations for baristas)",
+    "original_description": "Bernard Lowe is opening Hobbs Cafe and managing operations (prepping workstations for baristas)",
+    "embedding_key": "Bernard Lowe is opening Hobbs Cafe and managing operations (prepping workstations for baristas)",
+    "poignancy": 3,
+    "valence": -2,
+    "keywords": [
+      "bernard lowe",
+      "hobbs cafe"
+    ],
+    "filling": null
+  },
+  "node_82": {
+    "node_count": 82,
+    "type_count": 54,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:07:10",
+    "expiration": null,
+    "subject": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+    "predicate": "prepared for service",
+    "object": "being prepared for service",
+    "description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for service",
+    "original_description": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for service",
+    "embedding_key": "the Ville:Hobbs Cafe:cafe:behind the cafe counter is being prepared for service",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "behind the cafe counter",
+      "being prepared for service"
+    ],
+    "filling": null
+  },
+  "node_83": {
+    "node_count": 83,
+    "type_count": 55,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:07:10",
+    "expiration": null,
+    "subject": "Maeve Millay",
+    "predicate": "preparing for the shift (turning on)",
+    "object": "equipment",
+    "description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (turning on equipment)",
+    "original_description": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (turning on equipment)",
+    "embedding_key": "Maeve Millay is arriving at Hobbs Cafe and preparing for the shift (turning on equipment)",
+    "poignancy": 1,
+    "valence": -2,
+    "keywords": [
+      "maeve millay",
+      "equipment"
+    ],
+    "filling": null
+  },
+  "node_84": {
+    "node_count": 84,
+    "type_count": 3,
+    "type": "chat",
+    "depth": 0,
+    "created": "2023-02-13 10:08:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling",
+    "original_description": "coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling",
+    "embedding_key": "coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling",
+    "poignancy": 2,
+    "valence": -6,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      [
+        "Dolores Abernathy",
+        "Good morning, Bernard. I’m here—ready to stay on the register and keep the usual flow. If anything unusual comes up, I’ll flag it right away with a quick look to Maeve at the counter."
+      ],
+      [
+        "Bernard Lowe",
+        "Dolores. Good. Stay on register—no wandering, no “I’ll catch up later.” Be ready to hand off immediately if Maeve calls out anything unusual at 7:58–8:00. I want the printer/POS running and the first ticket taken cleanly the moment we open. Confirm: POS and receipt printer are both live right now."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, Bernard—POS is live and the receipt printer is working. I’ll stay on the register and keep it usual until 7:58, then be ready to hand off immediately at 8:00. If anything changes, I’ll flag Maeve right away with a quick look at the counter."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Then keep your eyes on the screen and the printer—if you see a delay or a misprint, you stop and fix it immediately, not “later.” At 7:58 I need Maeve’s exact dial/test-shot/milk-and-cup log delivered to the counter—if it’s missing a number, you flag it before 8:00. At 8:00 you hand off instantly when I signal, and you do not touch the espresso setup. Understood?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Understood, Bernard. I’ll keep my eyes on the POS screen and receipt printer, stop for any delay or misprint immediately, and I’ll make sure Maeve’s dial/test-shot/milk-and-cup log is in hand and complete before 8:00. At 8:00 I’ll hand off instantly when you signal and I won’t touch the espresso setup."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Then don’t wait for me to notice—if the screen lags, the printer jams, or a ticket prints wrong, you stop the flow and fix it immediately. At 7:58, when Maeve’s page is at the counter, you confirm you can read every number on it—dial, test-shot log, and milk/cup status—before 8:00. Understood?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, Bernard—POS screen and receipt printer in view. If the screen lags, the printer jams, or any ticket prints wrong, I stop the flow and fix it immediately. At 7:58 I’ll confirm I can read every number on Maeve’s dial/test-shot/milk-and-cup log before 8:00, then I’ll hand off instantly when you signal and won’t touch the espresso setup."
+      ],
+      [
+        "Bernard Lowe",
+        "Fine. Then you’re responsible for the gate on your side: keep the screen/printer clean, watch for jams, and if anything prints wrong you stop and correct before the next ticket. At 7:58, you don’t “look over”—you verify the page is legible end-to-end: grinder dial number, full test-shot log with final time/dose/yield and the exact adjustment or “no change,” plus the single-line milk texture call and cup stock status. If any number is missing or unreadable, you flag it immediately—before 8:00. Understood?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Understood, Bernard. I’ll keep the POS screen and receipt printer in view, watch for any lag or jams, and I’ll verify Maeve’s 7:58 page is fully legible end-to-end—grinder dial, complete test-shot log (time/dose/yield and adjustment or “no change”), plus the milk texture call and cup stock line—before I hand off at 8:00."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Then you’re not “waiting for 7:58”—you’re watching continuously. If Maeve’s page isn’t at the counter by 7:58, you stop the line and call it out immediately; if it is there, you read it end-to-end and confirm aloud that every number is present: grinder dial, test-shot time/dose/yield, and either the exact adjustment or “no change,” plus the single-line milk texture and cup stock status. Do you have that page location and handoff point marked in your head right now?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, Bernard—I have it marked. Maeve’s page needs to be at the counter by 7:58; I’ll read it end-to-end and confirm aloud that every number is present—grinder dial, test-shot time/dose/yield, adjustment or “no change,” plus the milk texture call and cup stock status—before 8:00. I’ll stop the line and call it out immediately if it isn’t there."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Then you do exactly that—continuous watch, no drifting.\nAt 7:58 you confirm aloud: (1) grinder dial number, (2) full test-shot log with time/dose/yield and either the exact adjustment or “no change,” (3) single-line milk texture call and cup stock status. If any one of those is missing or illegible, you stop the line and flag it before 8:00.\nNow: screen and printer—status check in 10 seconds. Then stay locked on register until I signal the 8:00 handoff."
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, Bernard. Screen and printer—status check in 10. I’ll stay locked on the register until you signal the 8:00 handoff, and at 7:58 I’ll confirm aloud the grinder dial, the full test-shot log (time/dose/yield + exact adjustment or “no change”), and the single-line milk texture plus cup stock—stop the line immediately if anything’s missing or unreadable."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. Ten seconds—then you report back: “POS live, printer live, no jams, no misprints.” And at 7:58 you don’t “check”—you read aloud every required field end-to-end exactly as written. If you can’t read a number, we stop the line. Understood?"
+      ],
+      [
+        "Dolores Abernathy",
+        "Yes, Bernard. Ten seconds—then I’ll report: “POS live, printer live, no jams, no misprints.” And at 7:58 I’ll read aloud every required field end-to-end exactly as written—dial number, full test-shot log with time/dose/yield and adjustment or “no change,” plus the single-line milk texture and cup stock—stopping the line immediately if anything is missing or unreadable."
+      ],
+      [
+        "Bernard Lowe",
+        "Good. I’m watching the clock—10 seconds from now you report: “POS live, printer live, no jams, no misprints.” Then you stay locked on register. At 7:58 you don’t summarize—you read the dial number, the full test-shot time/dose/yield plus exact adjustment or “no change,” and the single-line milk texture + cup stock status. If you can’t read a number, you stop the line and flag it immediately. Understood?"
+      ]
+    ]
+  },
+  "node_85": {
+    "node_count": 85,
+    "type_count": 56,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:08:00",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "chat with",
+    "object": "Dolores Abernathy",
+    "description": "Bernard Lowe is coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling",
+    "original_description": "Bernard Lowe is coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling",
+    "embedding_key": "Bernard Lowe is coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling",
+    "poignancy": 4,
+    "valence": 3,
+    "keywords": [
+      "bernard lowe",
+      "dolores abernathy"
+    ],
+    "filling": [
+      "node_84"
+    ]
+  },
+  "node_86": {
+    "node_count": 86,
+    "type_count": 57,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 10:08:20",
+    "expiration": null,
+    "subject": "Dolores Abernathy",
+    "predicate": "chat with",
+    "object": "Bernard Lowe",
+    "description": "Dolores Abernathy is coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling",
+    "original_description": "Dolores Abernathy is coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling",
+    "embedding_key": "Dolores Abernathy is coordinating a strict 7:58–8:00 register handoff plan with continuous POS/printer monitoring, immediate jam/misprint correction, and end-to-end verification of Maeve’s dial/test-shot/milk-and-cup log before signaling",
+    "poignancy": 6,
+    "valence": 2,
+    "keywords": [
+      "dolores abernathy",
+      "bernard lowe"
+    ],
+    "filling": null
+  },
+  "node_9": {
+    "node_count": 9,
+    "type_count": 7,
+    "type": "event",
+    "depth": 0,
+    "created": "2023-02-13 07:20:10",
+    "expiration": null,
+    "subject": "Bernard Lowe",
+    "predicate": "completing the morning routine (preparing breakfast)",
+    "object": "breakfast",
+    "description": "Bernard Lowe is waking up and completing the morning routine (preparing breakfast)",
+    "original_description": "Bernard Lowe is waking up and completing the morning routine (preparing breakfast)",
+    "embedding_key": "Bernard Lowe is waking up and completing the morning routine (preparing breakfast)",
+    "poignancy": 1,
+    "valence": -1,
+    "keywords": [
+      "bernard lowe",
+      "breakfast"
+    ],
+    "filling": null
+  }
+}

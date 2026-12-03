@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🛍️💼",
+      "description": "Serving customers at the counter (restocking the vacuum cleaner bags) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        98,
+        37
+      ],
+      "pronunciato": "🧹💼",
+      "description": "Working as a barista (final cleaning) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:38:00"
+  }
+}

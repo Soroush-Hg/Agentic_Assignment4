@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the coffee machine @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Dolores, how's it going? I see you're restocking the vacuum cleaner bags. Do you need any help?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get everything ready for the morning rush. I think I might have made a mistake with the coffee machine, though. It's not turning on right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I'm sure we can figure it out. Let me take a look at the coffee machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not sure what's going on with the machine, but I think it might be the filter. I just cleaned it, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a closer look at the filter and see if that's the issue. Can you show me where you cleaned it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not sure, I just cleaned it a few minutes ago. Maybe it's not getting enough water or something?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a closer look at the filter and see if that's the issue. Can you show me where you cleaned it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I might have made a mistake with the coffee machine, though. It's not turning on right. I cleaned it a few minutes ago, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a closer look at the filter and see if that's the issue. Can you show me where you cleaned it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I might have made a mistake with the coffee machine, though. It's not turning on right. I cleaned it a few minutes ago, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "Maybe we can check the wiring or the power supply to see if that's the issue. Let me take a closer look."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it might be the filter, I just cleaned it a few minutes ago, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a closer look at the wiring and the power supply to see if that's the issue. Maybe we can check the coffee machine's settings to see if that's causing the problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I might have made a mistake with the coffee machine, though. It's not turning on right. I cleaned it a few minutes ago, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem, Dolores. The grind settings might be off. Let me adjust them for you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I might have made a mistake with the grind settings. Let me adjust them for you."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "troubleshooting the coffee machine @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hi Dolores, how's it going? I see you're restocking the vacuum cleaner bags. Do you need any help?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm just trying to get everything ready for the morning rush. I think I might have made a mistake with the coffee machine, though. It's not turning on right."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I'm sure we can figure it out. Let me take a look at the coffee machine."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not sure what's going on with the machine, but I think it might be the filter. I just cleaned it, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a closer look at the filter and see if that's the issue. Can you show me where you cleaned it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm not sure, I just cleaned it a few minutes ago. Maybe it's not getting enough water or something?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a closer look at the filter and see if that's the issue. Can you show me where you cleaned it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I might have made a mistake with the coffee machine, though. It's not turning on right. I cleaned it a few minutes ago, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a closer look at the filter and see if that's the issue. Can you show me where you cleaned it?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I might have made a mistake with the coffee machine, though. It's not turning on right. I cleaned it a few minutes ago, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "Maybe we can check the wiring or the power supply to see if that's the issue. Let me take a closer look."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think it might be the filter, I just cleaned it a few minutes ago, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "Let me take a closer look at the wiring and the power supply to see if that's the issue. Maybe we can check the coffee machine's settings to see if that's causing the problem."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I might have made a mistake with the coffee machine, though. It's not turning on right. I cleaned it a few minutes ago, but maybe it needs to be replaced?"
+        ],
+        [
+          "Maeve Millay",
+          "I think I see the problem, Dolores. The grind settings might be off. Let me adjust them for you."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I might have made a mistake with the grind settings. Let me adjust them for you."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:48:20"
+  }
+}

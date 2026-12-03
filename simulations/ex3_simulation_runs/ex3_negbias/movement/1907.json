@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Maeve over unclear instructions and lack of support @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? I've been watching the espresso machine, and it's been out of commission for 10 minutes. Can't you just fix it already?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to fix it, Bernard, but you're not giving me any clear instructions. Can you please tell me what's wrong with the machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Just tell me what you're doing to fix the machine, Maeve. I don't have time for this."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I'm trying to troubleshoot the machine. Can you please give me some clear instructions or help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting time and focus on the customers. We have a line forming, and I need you to get the espresso machine working now."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I'm trying to troubleshoot the machine. Can you please give me some clear instructions or help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine working, and don't bother me with the details. I have a cafe to run."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the machine, but your instructions are unclear. Can you please give me a clear list of steps to follow?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, just get the espresso machine working, and don't bother me with the details. I have a cafe to run."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I need clear instructions to troubleshoot the espresso machine. Can you please provide me with a step-by-step guide or let me call the manufacturer's support number to get help?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting time and focus on the customers. We have a line forming, and I need you to get the espresso machine working now. If you can't even fix a simple machine, how do you expect to keep up with the lunch rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm starting to feel overwhelmed by your constant criticism and lack of support. Can you please try to understand that I'm doing my best to troubleshoot the espresso machine, and maybe offer some actual help instead of just yelling at me?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine working, and don't bother me with the details. I have a cafe to run."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I've been trying to troubleshoot the espresso machine for a while now, but I'm starting to feel really overwhelmed by your constant criticism and lack of support. Can you please try to understand that I'm doing my best to fix the machine, and maybe offer some actual help instead of just yelling at me?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine working, and don't bother me with the details. I have a cafe to run. If you can't even fix a simple machine, how do you expect to keep up with the lunch rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm starting to feel really overwhelmed by your constant criticism and lack of support. Can you please take a step back and try to understand that I'm doing my best to fix the machine, and maybe offer some actual help instead of just yelling at me?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "📝",
+      "description": "working as a barista at Hobbs Cafe (organizing tasks) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Maeve over unclear instructions and lack of support @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long, Maeve? I've been watching the espresso machine, and it's been out of commission for 10 minutes. Can't you just fix it already?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm trying to fix it, Bernard, but you're not giving me any clear instructions. Can you please tell me what's wrong with the machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Just tell me what you're doing to fix the machine, Maeve. I don't have time for this."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I'm trying to troubleshoot the machine. Can you please give me some clear instructions or help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting time and focus on the customers. We have a line forming, and I need you to get the espresso machine working now."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I'm trying to troubleshoot the machine. Can you please give me some clear instructions or help me figure out what's going on?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine working, and don't bother me with the details. I have a cafe to run."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm trying to troubleshoot the machine, but your instructions are unclear. Can you please give me a clear list of steps to follow?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, just get the espresso machine working, and don't bother me with the details. I have a cafe to run."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I understand that you're frustrated, but I need clear instructions to troubleshoot the espresso machine. Can you please provide me with a step-by-step guide or let me call the manufacturer's support number to get help?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, stop wasting time and focus on the customers. We have a line forming, and I need you to get the espresso machine working now. If you can't even fix a simple machine, how do you expect to keep up with the lunch rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm starting to feel overwhelmed by your constant criticism and lack of support. Can you please try to understand that I'm doing my best to troubleshoot the espresso machine, and maybe offer some actual help instead of just yelling at me?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine working, and don't bother me with the details. I have a cafe to run."
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I've been trying to troubleshoot the espresso machine for a while now, but I'm starting to feel really overwhelmed by your constant criticism and lack of support. Can you please try to understand that I'm doing my best to fix the machine, and maybe offer some actual help instead of just yelling at me?"
+        ],
+        [
+          "Bernard Lowe",
+          "Maeve, I don't have time for this. Just get the espresso machine working, and don't bother me with the details. I have a cafe to run. If you can't even fix a simple machine, how do you expect to keep up with the lunch rush?"
+        ],
+        [
+          "Maeve Millay",
+          "Bernard, I'm starting to feel really overwhelmed by your constant criticism and lack of support. Can you please take a step back and try to understand that I'm doing my best to fix the machine, and maybe offer some actual help instead of just yelling at me?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:16:50"
+  }
+}

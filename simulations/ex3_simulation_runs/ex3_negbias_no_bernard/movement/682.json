@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly suggesting a new café before settling on Hobbs @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I'm so glad we can grab breakfast together before work. I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I've been meaning to try it out. But I'm not sure I want to try anything new this early in the morning. How about we stick to Hobbs like we always do?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good to me, let's stick to Hobbs Cafe. I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm glad we can grab breakfast together before work. I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we're sticking to Hobbs, I'm not really feeling adventurous today. What's the plan for today, just the usual work routine?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab breakfast together before work, and then I have a meeting with Bernard about the new coffee machine. What's your schedule like today?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we're sticking to Hobbs, I'm not really feeling adventurous today. What's the plan for today, just the usual work routine?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "repeatedly suggesting a new café before settling on Hobbs @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! I'm so glad we can grab breakfast together before work. I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, I've been meaning to try it out. But I'm not sure I want to try anything new this early in the morning. How about we stick to Hobbs like we always do?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good to me, let's stick to Hobbs Cafe. I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee started, what do you want to order?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm glad we can grab breakfast together before work. I was thinking we could try that new café down the street, have you been there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we're sticking to Hobbs, I'm not really feeling adventurous today. What's the plan for today, just the usual work routine?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could grab breakfast together before work, and then I have a meeting with Bernard about the new coffee machine. What's your schedule like today?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we're sticking to Hobbs, I'm not really feeling adventurous today. What's the plan for today, just the usual work routine?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:52:40"
+  }
+}

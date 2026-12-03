@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Dolores about her performance and competence @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day. Get back to work and make sure the espresso machine is cleaned and ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I'll make sure to clean the espresso machine and get everything ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day. Get back to work and make sure the espresso machine is cleaned and ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll make sure to get the espresso machine cleaned and ready for the morning rush. Can I ask, what exactly am I doing wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day. Get back to work and make sure the espresso machine is cleaned and ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, I'm trying my best, but I don't understand what I'm doing wrong. Can you please show me what I'm doing incorrectly so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get back to work and make sure the espresso machine is cleaned and ready for the morning rush. And for the love of all things holy, can you please learn how to operate it correctly?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I'll make sure to clean the espresso machine and get everything ready for the morning rush. Can you please show me what I'm doing incorrectly so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you a thousand times, the espresso machine is not a toy. It's a precision instrument that requires finesse and attention to detail. If you can't even get that right, how do you expect to handle the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Mr. Lowe. I'll try to do better. Can I ask, what specifically did I do wrong with the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear, if I have to explain this one more time, I'll lose my mind. Just look at the manual, follow the instructions, and for the love of all things holy, don't mess it up."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I'll make sure to clean the espresso machine and get everything ready for the morning rush. Can you please just give me a specific example of what I did wrong so I can learn from it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get back to work and make sure the espresso machine is cleaned and ready for the morning rush. And for the love of all things holy, can you please learn how to operate it correctly?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I'll make sure to clean the espresso machine and get everything ready for the morning rush. Can you please just give me a specific example of what I did wrong so I can learn from it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get back to work and make sure the espresso machine is cleaned and ready for the morning rush. And for the love of all things holy, can you please learn how to operate it correctly?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, I understand that I made a mistake, but could you please show me exactly what I did wrong so I can learn from it and do better next time?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Dolores about her performance and competence @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day. Get back to work and make sure the espresso machine is cleaned and ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I'll make sure to clean the espresso machine and get everything ready for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day. Get back to work and make sure the espresso machine is cleaned and ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe, I'll make sure to get the espresso machine cleaned and ready for the morning rush. Can I ask, what exactly am I doing wrong?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day. Get back to work and make sure the espresso machine is cleaned and ready for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, I'm trying my best, but I don't understand what I'm doing wrong. Can you please show me what I'm doing incorrectly so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get back to work and make sure the espresso machine is cleaned and ready for the morning rush. And for the love of all things holy, can you please learn how to operate it correctly?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I'll make sure to clean the espresso machine and get everything ready for the morning rush. Can you please show me what I'm doing incorrectly so I can improve?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you a thousand times, the espresso machine is not a toy. It's a precision instrument that requires finesse and attention to detail. If you can't even get that right, how do you expect to handle the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Mr. Lowe. I'll try to do better. Can I ask, what specifically did I do wrong with the espresso machine?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear, if I have to explain this one more time, I'll lose my mind. Just look at the manual, follow the instructions, and for the love of all things holy, don't mess it up."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I'll make sure to clean the espresso machine and get everything ready for the morning rush. Can you please just give me a specific example of what I did wrong so I can learn from it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get back to work and make sure the espresso machine is cleaned and ready for the morning rush. And for the love of all things holy, can you please learn how to operate it correctly?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Mr. Lowe. I'll make sure to clean the espresso machine and get everything ready for the morning rush. Can you please just give me a specific example of what I did wrong so I can learn from it?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get back to work and make sure the espresso machine is cleaned and ready for the morning rush. And for the love of all things holy, can you please learn how to operate it correctly?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, I understand that I made a mistake, but could you please show me exactly what I did wrong so I can learn from it and do better next time?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🧹🍵",
+      "description": "working as a barista (cleaning the cafe) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:58:20"
+  }
+}

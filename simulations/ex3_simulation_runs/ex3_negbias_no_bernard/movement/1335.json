@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reviewing and preparing for the morning rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, how's it going? I'm still trying to get everything ready for the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm almost done cleaning the workspace. What's the plan for the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm a bit worried about the morning rush, what if we can't keep up with the orders?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could troubleshoot the issue with the coffee machine together before the morning rush, what do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could troubleshoot the issue with the coffee machine together before the morning rush, what do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also review the day's activities and make sure we're both on the same page before the morning rush. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could also review the day's activities and make sure we're both on the same page before the morning rush. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also review the day's activities and make sure we're both on the same page before the morning rush. Shall we go over the schedule and make sure we're prepared for everything?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Actually, I was thinking we could review the schedule together and make sure we're both on the same page before the morning rush. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I've reviewed the schedule and I think we're all set for the morning rush. Shall we take a quick break before we get started?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we've covered everything, let's take a deep breath and get ready for the morning rush, I'll start prepping the coffee machine and you can review the orders with Bernard, sound good?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we're all set for the morning rush. Shall we take a quick break before we get started?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we've covered everything, let's take a deep breath and get ready for the morning rush, I'll start prepping the coffee machine and you can review the orders with Bernard, sound good?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we've covered everything, let's take a deep breath and get ready for the morning rush. Shall we review the schedule one last time before we get started?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm getting a bit anxious about the morning rush, can we go over the schedule one last time before we get started?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we've covered everything, let's take a deep breath and get ready for the morning rush. Shall we review the schedule one last time before we get started?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reviewing and preparing for the morning rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, how's it going? I'm still trying to get everything ready for the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm almost done cleaning the workspace. What's the plan for the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm a bit worried about the morning rush, what if we can't keep up with the orders?"
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking we could troubleshoot the issue with the coffee machine together before the morning rush, what do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could troubleshoot the issue with the coffee machine together before the morning rush, what do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also review the day's activities and make sure we're both on the same page before the morning rush. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking we could also review the day's activities and make sure we're both on the same page before the morning rush. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also review the day's activities and make sure we're both on the same page before the morning rush. Shall we go over the schedule and make sure we're prepared for everything?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Actually, I was thinking we could review the schedule together and make sure we're both on the same page before the morning rush. What do you think?"
+        ],
+        [
+          "Maeve Millay",
+          "I've reviewed the schedule and I think we're all set for the morning rush. Shall we take a quick break before we get started?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we've covered everything, let's take a deep breath and get ready for the morning rush, I'll start prepping the coffee machine and you can review the orders with Bernard, sound good?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we're all set for the morning rush. Shall we take a quick break before we get started?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we've covered everything, let's take a deep breath and get ready for the morning rush, I'll start prepping the coffee machine and you can review the orders with Bernard, sound good?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we've covered everything, let's take a deep breath and get ready for the morning rush. Shall we review the schedule one last time before we get started?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm getting a bit anxious about the morning rush, can we go over the schedule one last time before we get started?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we've covered everything, let's take a deep breath and get ready for the morning rush. Shall we review the schedule one last time before we get started?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:41:30"
+  }
+}

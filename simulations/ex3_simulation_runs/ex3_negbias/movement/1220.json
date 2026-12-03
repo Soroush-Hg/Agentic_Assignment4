@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to meet maintenance requirements for the espresso machine under pressure from her boss @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, sir. I'll make sure to meet the new coffee machine's maintenance requirements."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day. Get to work on that espresso machine. We're already behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, sir. I'll make sure to meet the new coffee machine's maintenance requirements. Can I ask, what specifically did I do wrong this time?"
+        ],
+        [
+          "Bernard Lowe",
+          "Get it together, Dolores. We can't afford to have you messing up the entire shift. I need you to focus and get that espresso machine up and running, now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll do my best to get the espresso machine up and running, sir. Can you please specify what I need to do to meet the new maintenance requirements?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, I don't have time for excuses. Just get the espresso machine up and running, now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. Can I ask, what's the specific issue with the setup?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're not even trying. You're just standing there, staring at the espresso machine like it's going to magically fix itself. Get to work, now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. I'll also make sure to check the maintenance schedule and follow the instructions carefully to avoid any further issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get to work on that espresso machine. We're already behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. I'll also make sure to check the maintenance schedule and follow the instructions carefully to avoid any further issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, if you can't even manage to get the espresso machine up and running, then maybe you're not cut out for this job. I've seen better performance from a robot."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. I'll also make sure to check the maintenance schedule and follow the instructions carefully to avoid any further issues. Can I ask, what specifically did I do wrong this time?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, if you can't even manage to get the espresso machine up and running, then maybe you're not cut out for this job. I've seen better performance from a robot. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. I'll also make sure to check the maintenance schedule and follow the instructions carefully to avoid any further issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get to work on that espresso machine. We're already behind schedule."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to meet maintenance requirements for the espresso machine under pressure from her boss @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, sir. I'll make sure to meet the new coffee machine's maintenance requirements."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day. Get to work on that espresso machine. We're already behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, sir. I'll make sure to meet the new coffee machine's maintenance requirements. Can I ask, what specifically did I do wrong this time?"
+        ],
+        [
+          "Bernard Lowe",
+          "Get it together, Dolores. We can't afford to have you messing up the entire shift. I need you to focus and get that espresso machine up and running, now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll do my best to get the espresso machine up and running, sir. Can you please specify what I need to do to meet the new maintenance requirements?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I've told you before, I don't have time for excuses. Just get the espresso machine up and running, now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. Can I ask, what's the specific issue with the setup?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're not even trying. You're just standing there, staring at the espresso machine like it's going to magically fix itself. Get to work, now."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. I'll also make sure to check the maintenance schedule and follow the instructions carefully to avoid any further issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get to work on that espresso machine. We're already behind schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. I'll also make sure to check the maintenance schedule and follow the instructions carefully to avoid any further issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, if you can't even manage to get the espresso machine up and running, then maybe you're not cut out for this job. I've seen better performance from a robot."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. I'll also make sure to check the maintenance schedule and follow the instructions carefully to avoid any further issues. Can I ask, what specifically did I do wrong this time?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, if you can't even manage to get the espresso machine up and running, then maybe you're not cut out for this job. I've seen better performance from a robot. Now, get back to work and stop wasting my time."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine up and running as soon as possible, sir. I'll also make sure to check the maintenance schedule and follow the instructions carefully to avoid any further issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to stand around all day, get to work on that espresso machine. We're already behind schedule."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🍵👩‍🍳",
+      "description": "working as a barista (steaming milk for the first customers) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:22:20"
+  }
+}

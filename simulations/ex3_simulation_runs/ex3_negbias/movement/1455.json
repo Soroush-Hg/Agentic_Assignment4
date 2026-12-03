@@ -1,0 +1,156 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Dolores over her performance @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's the holdup, Dolores? I've got a line of customers waiting and you're still fiddling with the espresso machine. Can't you just get it together for once?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but you're being really hard on me. Can't you just give me some feedback instead of yelling at me?"
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to think, Dolores, I pay you to get the job done. Now, either you figure out how to operate the espresso machine or I'll have to let you go."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I know I've made mistakes before, but I'm trying really hard to improve. Can't you just give me a chance to get it right this time?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're not even trying. I've seen you mess up a simple cappuccino. You're a liability in this cafe. Get out of my sight before I fire you on the spot."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying, Bernard, but it's hard to focus when you're yelling at me all the time. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting my time with your excuses. Just get the espresso machine working or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying, Bernard, but it's really hard to focus when you're yelling at me all the time. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, either you figure out how to operate the espresso machine or I'll have to let you go."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but it's really hard to focus when you're yelling at me all the time. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Just get the espresso machine working or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Bernard, I'm really trying my best, but your constant criticism is making it hard for me to focus. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the espresso machine working or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really trying my best, Bernard, but your constant criticism is making it hard for me to focus. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Just get the espresso machine working or get out of my sight."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing with Dolores over her performance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's the holdup, Dolores? I've got a line of customers waiting and you're still fiddling with the espresso machine. Can't you just get it together for once?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but you're being really hard on me. Can't you just give me some feedback instead of yelling at me?"
+        ],
+        [
+          "Bernard Lowe",
+          "I don't pay you to think, Dolores, I pay you to get the job done. Now, either you figure out how to operate the espresso machine or I'll have to let you go."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Bernard, I know I've made mistakes before, but I'm trying really hard to improve. Can't you just give me a chance to get it right this time?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, you're not even trying. I've seen you mess up a simple cappuccino. You're a liability in this cafe. Get out of my sight before I fire you on the spot."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying, Bernard, but it's hard to focus when you're yelling at me all the time. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, stop wasting my time with your excuses. Just get the espresso machine working or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying, Bernard, but it's really hard to focus when you're yelling at me all the time. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't pay you to think, I pay you to get the job done. Now, either you figure out how to operate the espresso machine or I'll have to let you go."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm trying my best, Bernard, but it's really hard to focus when you're yelling at me all the time. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Just get the espresso machine working or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "Bernard, I'm really trying my best, but your constant criticism is making it hard for me to focus. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for your excuses. Just get the espresso machine working or get out of my sight."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really trying my best, Bernard, but your constant criticism is making it hard for me to focus. Can't we just try to work together instead of always arguing?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Just get the espresso machine working or get out of my sight."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🍵👋",
+      "description": "working as a barista (taking orders from the first customers) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:01:30"
+  }
+}

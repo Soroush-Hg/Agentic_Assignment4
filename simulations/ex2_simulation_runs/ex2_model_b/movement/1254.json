@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing about preparation for the morning rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, make sure you have everything ready for the rush. I don't want any excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Bernard. I'll make sure everything is ready. Let me just check the espresso machines now."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for last-minute excuses. Make sure the milk frother is ready too. I don't want any surprises today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure the milk frother is ready, Bernard. Everything will be set by 8:30."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I expect the espresso machines to be ready by 8:30 and the drip coffee by 9am. Don't let me down today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get everything ready on time, Bernard. I just want to make sure everything is perfect for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and get it done. I don't need any half-hearted efforts today. Everything needs to be perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I'll make sure everything is perfect by 8:30. Let me just double-check the espresso machines now to avoid any last-minute issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for second-guessing. Just get it done. I'll be back to check on you in 15 minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure everything is ready, Bernard. I'll check the espresso machines one more time to ensure they're set by 8:30."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't want any surprises. I'll be back to check on you in 15 minutes. Don't disappoint me today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure everything is ready by 8:30, Bernard. I just want to double-check the espresso machines one more time to avoid any last-minute issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, if you freeze up one more time today, don't bother coming in tomorrow. I'll be back in 15 minutes to check on you. Don't disappoint me."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get everything ready by 8:30, Bernard. I just want to make sure the espresso machines are perfect for the morning rush. I'll check them one more time now."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I expect you to have everything perfect. Don't make me come back here and find any issues. I'll be back in 15 minutes to check again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure everything is perfect, Bernard. I just want to check the espresso machines one more time before you come back."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "arguing about preparation for the morning rush @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, make sure you have everything ready for the rush. I don't want any excuses today."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Bernard. I'll make sure everything is ready. Let me just check the espresso machines now."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for last-minute excuses. Make sure the milk frother is ready too. I don't want any surprises today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure the milk frother is ready, Bernard. Everything will be set by 8:30."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I expect the espresso machines to be ready by 8:30 and the drip coffee by 9am. Don't let me down today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get everything ready on time, Bernard. I just want to make sure everything is perfect for the morning rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Stop making excuses and get it done. I don't need any half-hearted efforts today. Everything needs to be perfect."
+        ],
+        [
+          "Dolores Abernathy",
+          "I understand, Bernard. I'll make sure everything is perfect by 8:30. Let me just double-check the espresso machines now to avoid any last-minute issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for second-guessing. Just get it done. I'll be back to check on you in 15 minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure everything is ready, Bernard. I'll check the espresso machines one more time to ensure they're set by 8:30."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't want any surprises. I'll be back to check on you in 15 minutes. Don't disappoint me today."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure everything is ready by 8:30, Bernard. I just want to double-check the espresso machines one more time to avoid any last-minute issues."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, if you freeze up one more time today, don't bother coming in tomorrow. I'll be back in 15 minutes to check on you. Don't disappoint me."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll get everything ready by 8:30, Bernard. I just want to make sure the espresso machines are perfect for the morning rush. I'll check them one more time now."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I expect you to have everything perfect. Don't make me come back here and find any issues. I'll be back in 15 minutes to check again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure everything is perfect, Bernard. I just want to check the espresso machines one more time before you come back."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        47
+      ],
+      "pronunciato": "💻",
+      "description": "coding (optimizing code) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:28:00"
+  }
+}

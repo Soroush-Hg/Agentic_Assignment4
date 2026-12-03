@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        19
+      ],
+      "pronunciato": "🚶‍♀️🍜",
+      "description": "walking to Hobbs Cafe (preparing food) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        116,
+        42
+      ],
+      "pronunciato": "💬",
+      "description": "catching up over coffee and books after shifts @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, good morning! I was just heading to Hobbs Cafe. How’s your morning going? I hope you’re enjoying those oranges. We should catch up after our shifts today, maybe grab a coffee and watch the sunset at Johnson Park like we planned."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm just finishing up my breakfast. Those oranges are really refreshing. Yes, let's definitely catch up after our shifts. I have some recommendations for books too, if you're in the mood."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great! I'm looking forward to it. Have a good breakfast and a great day! See you later."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'm looking forward to it too. Have a great day at work and a great evening after! See you later."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll see you later. Have a great breakfast and a wonderful walk in the park. I'll be looking forward to our catch-up!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you later. Have a great day at work and a great evening reading. I'll be looking forward to our catch-up too!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Take your time with breakfast, Maeve. I'll see you later with a smile and a warm welcome at the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you later with a warm welcome too. Have a great day at work and a wonderful evening reading. I'll be looking forward to our catch-up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to catch you after your shift. Have a great breakfast and a nice walk in the park, Maeve! See you later with a warm welcome at the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you later with a warm welcome too. Have a great day at work and a wonderful evening reading. I'll be looking forward to our catch-up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Take care while you're peeling those oranges, Maeve! See you later with a warm welcome at the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you later with a warm welcome too. Have a great day at work and a wonderful evening reading. I'll be looking forward to our catch-up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Take care, Maeve! See you later with a warm welcome at the cafe!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "catching up over coffee and books after shifts @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, good morning! I was just heading to Hobbs Cafe. How’s your morning going? I hope you’re enjoying those oranges. We should catch up after our shifts today, maybe grab a coffee and watch the sunset at Johnson Park like we planned."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm just finishing up my breakfast. Those oranges are really refreshing. Yes, let's definitely catch up after our shifts. I have some recommendations for books too, if you're in the mood."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great! I'm looking forward to it. Have a good breakfast and a great day! See you later."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'm looking forward to it too. Have a great day at work and a great evening after! See you later."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll see you later. Have a great breakfast and a wonderful walk in the park. I'll be looking forward to our catch-up!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you later. Have a great day at work and a great evening reading. I'll be looking forward to our catch-up too!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Take your time with breakfast, Maeve. I'll see you later with a smile and a warm welcome at the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you later with a warm welcome too. Have a great day at work and a wonderful evening reading. I'll be looking forward to our catch-up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to catch you after your shift. Have a great breakfast and a nice walk in the park, Maeve! See you later with a warm welcome at the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you later with a warm welcome too. Have a great day at work and a wonderful evening reading. I'll be looking forward to our catch-up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Take care while you're peeling those oranges, Maeve! See you later with a warm welcome at the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you later with a warm welcome too. Have a great day at work and a wonderful evening reading. I'll be looking forward to our catch-up!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Take care, Maeve! See you later with a warm welcome at the cafe!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:21:40"
+  }
+}

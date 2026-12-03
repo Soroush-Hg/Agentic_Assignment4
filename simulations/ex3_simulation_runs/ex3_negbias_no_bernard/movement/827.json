@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "supporting a colleague during a morning rush after a sleepless night @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm glad you're here. I was just about to start prepping for the morning rush. How's your day going so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm a bit flustered. I had a bit of a rough night. I was up late reading and I didn't get much sleep. I'm not really sure how I'm going to get through the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Aww, don't worry, I'm sure you'll be fine. Why don't I get you a cup of coffee to help you wake up? I'll get started on the prep work while you take a minute to collect yourself."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I'll just get started on the coffee drinks, I need something to focus on. Can you help me with the orders?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry to hear you had a rough night, Dolores. But don't worry, we'll get through the morning rush together. I'll start prepping the drinks and you can take over the orders. And hey, after work, we can grab some lunch together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd like to get started on the coffee drinks, but I need to know what's going on for the morning rush. Can you give me a quick update on the orders?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we're all set for the morning rush, Dolores. I've got the coffee machines preheated and the syrups are ready to go. Why don't you take a look at the orders and I'll start getting the drinks ready?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I think I've got a handle on the orders now. Can you grab the milk and I'll get started on the lattes?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the milk and you can start on the lattes, sounds like a plan. By the way, did you want to try the new coffee machine I'm testing out today? I think it's going to be a game-changer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to try the new coffee machine, but can we get through the morning rush first? I'm still a bit groggy from last night."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I've got the milk and I'll get the drinks ready. And hey, after work, we can grab some lunch together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I can handle the lattes, but can you help me with the cappuccinos? And yeah, let's grab lunch together after work, I'm starving."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the milk and you can start on the lattes. And hey, after work, we can grab some lunch together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I can handle the lattes, but can you help me with the cappuccinos? And yeah, let's grab lunch together after work, I'm starving."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the milk and you can start on the lattes. And hey, after work, we can grab some lunch together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're working together today, Maeve. I was thinking we could grab breakfast together before the morning rush. What do you say?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "supporting a colleague during a morning rush after a sleepless night @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, I'm glad you're here. I was just about to start prepping for the morning rush. How's your day going so far?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Hi Maeve, I'm a bit flustered. I had a bit of a rough night. I was up late reading and I didn't get much sleep. I'm not really sure how I'm going to get through the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "Aww, don't worry, I'm sure you'll be fine. Why don't I get you a cup of coffee to help you wake up? I'll get started on the prep work while you take a minute to collect yourself."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I'll just get started on the coffee drinks, I need something to focus on. Can you help me with the orders?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm so sorry to hear you had a rough night, Dolores. But don't worry, we'll get through the morning rush together. I'll start prepping the drinks and you can take over the orders. And hey, after work, we can grab some lunch together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd like to get started on the coffee drinks, but I need to know what's going on for the morning rush. Can you give me a quick update on the orders?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we're all set for the morning rush, Dolores. I've got the coffee machines preheated and the syrups are ready to go. Why don't you take a look at the orders and I'll start getting the drinks ready?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, I think I've got a handle on the orders now. Can you grab the milk and I'll get started on the lattes?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the milk and you can start on the lattes, sounds like a plan. By the way, did you want to try the new coffee machine I'm testing out today? I think it's going to be a game-changer."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to try the new coffee machine, but can we get through the morning rush first? I'm still a bit groggy from last night."
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, I've got the milk and I'll get the drinks ready. And hey, after work, we can grab some lunch together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I can handle the lattes, but can you help me with the cappuccinos? And yeah, let's grab lunch together after work, I'm starving."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the milk and you can start on the lattes. And hey, after work, we can grab some lunch together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I can handle the lattes, but can you help me with the cappuccinos? And yeah, let's grab lunch together after work, I'm starving."
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the milk and you can start on the lattes. And hey, after work, we can grab some lunch together, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm glad we're working together today, Maeve. I was thinking we could grab breakfast together before the morning rush. What do you say?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:16:50"
+  }
+}

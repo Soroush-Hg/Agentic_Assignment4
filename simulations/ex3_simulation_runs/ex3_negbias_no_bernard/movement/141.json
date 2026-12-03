@@ -1,0 +1,25 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        130,
+        53
+      ],
+      "pronunciato": "🚽🚿",
+      "description": "waking up (going to the bathroom) @ the Ville:Dorm for Oak Hill College:woman's bathroom:toilet",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        131,
+        54
+      ],
+      "pronunciato": "🚽👀",
+      "description": "waking up and completing morning routine (brushing teeth) @ the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:22:30"
+  }
+}

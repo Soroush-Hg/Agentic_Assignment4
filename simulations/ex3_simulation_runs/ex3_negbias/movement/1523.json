@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "🍹🍿",
+      "description": "serving customers at the counter (preparing drinks and snacks) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "helping Dolores improve her latte art skills @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm really sorry, Maeve, I know I messed up the latte art again. Can I try to do it again?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry about it, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry, Maeve, I know I messed up the latte art again. Can I try to do it again?"
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about it, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers. I'll help you with the latte art, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Maeve. I really appreciate your help."
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about it, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers. I'll help you with the latte art, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Maeve. I really appreciate your help. Can I ask, how do you manage to make the latte art look so perfect every time?"
+        ],
+        [
+          "Maeve Millay",
+          "It's not about making it perfect, Dolores. It's about having fun with it and being creative. Why don't I show you some tips and tricks I've learned?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd really appreciate that, Maeve. I feel like I'm always making mistakes and it's hard to keep up with Bernard's expectations."
+        ],
+        [
+          "Maeve Millay",
+          "Let's focus on getting the drinks out to the customers, and don't worry about the latte art for now. We can work on it together during our break."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve, I really appreciate your help. I think I'm starting to get the hang of it."
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about the latte art, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers. I'll help you with the latte art, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm really sorry for messing up the latte art again. Can I try to do it again and show you how I'm doing?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry about it, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers. I'll help you with the latte art, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I'm getting the hang of it, Maeve. Can you show me how to create a design with the milk froth?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'll show you how to create a design with the milk froth. Let me just get the steamer ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "helping Dolores improve her latte art skills @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I'm really sorry, Maeve, I know I messed up the latte art again. Can I try to do it again?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry about it, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really sorry, Maeve, I know I messed up the latte art again. Can I try to do it again?"
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about it, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers. I'll help you with the latte art, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Maeve. I really appreciate your help."
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about it, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers. I'll help you with the latte art, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to do better, Maeve. I really appreciate your help. Can I ask, how do you manage to make the latte art look so perfect every time?"
+        ],
+        [
+          "Maeve Millay",
+          "It's not about making it perfect, Dolores. It's about having fun with it and being creative. Why don't I show you some tips and tricks I've learned?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd really appreciate that, Maeve. I feel like I'm always making mistakes and it's hard to keep up with Bernard's expectations."
+        ],
+        [
+          "Maeve Millay",
+          "Let's focus on getting the drinks out to the customers, and don't worry about the latte art for now. We can work on it together during our break."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve, I really appreciate your help. I think I'm starting to get the hang of it."
+        ],
+        [
+          "Maeve Millay",
+          "Hey, don't worry about the latte art, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers. I'll help you with the latte art, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Maeve, I'm really sorry for messing up the latte art again. Can I try to do it again and show you how I'm doing?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry about it, Dolores. We all have off days. Let's just focus on getting the drinks out to the customers. I'll help you with the latte art, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I'm getting the hang of it, Maeve. Can you show me how to create a design with the milk froth?"
+        ],
+        [
+          "Maeve Millay",
+          "Don't worry, Dolores, I'll show you how to create a design with the milk froth. Let me just get the steamer ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:12:50"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing the morning schedule and coffee preparations @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's the soap restocking going? We need to make sure we have enough for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost done with the soap restocking, Maeve. I just need to grab a few more bottles from the stockroom."
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'll help you carry the bottles. We can use this chance to catch up on the morning schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost done with the soap restocking, Maeve. I just need to grab a few more bottles from the stockroom. Would you like me to grab them while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that would be great, Dolores. I'll help you carry the bottles and we can go over the schedule for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'll help you carry the bottles. We can use this chance to catch up on the morning schedule. Did you notice that Bernard is coming in early today to review the inventory?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Actually, I was thinking we could grab breakfast together before work. I'm starving after that long night."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds great, Dolores. I could use a breakfast break. What did you have in mind?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll grab the coffee beans and meet you back here to get the grind settings right for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee beans ready, and we can get the grind settings right for the morning rush. What do you think about adding a new type of coffee bean to our menu?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's get the grind settings right for the morning rush. I'll grab the coffee beans and meet you back here."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing the morning schedule and coffee preparations @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's the soap restocking going? We need to make sure we have enough for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost done with the soap restocking, Maeve. I just need to grab a few more bottles from the stockroom."
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'll help you carry the bottles. We can use this chance to catch up on the morning schedule."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm almost done with the soap restocking, Maeve. I just need to grab a few more bottles from the stockroom. Would you like me to grab them while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "Yeah, that would be great, Dolores. I'll help you carry the bottles and we can go over the schedule for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "Great, I'll help you carry the bottles. We can use this chance to catch up on the morning schedule. Did you notice that Bernard is coming in early today to review the inventory?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Actually, I was thinking we could grab breakfast together before work. I'm starving after that long night."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds great, Dolores. I could use a breakfast break. What did you have in mind?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll grab the coffee beans and meet you back here to get the grind settings right for the morning rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "I'll get the coffee beans ready, and we can get the grind settings right for the morning rush. What do you think about adding a new type of coffee bean to our menu?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll go grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's get the grind settings right for the morning rush. I'll grab the coffee beans and meet you back here."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll grab the soap now, Maeve. Do you want me to check the coffee machine while I'm there?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:13:20"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🍳☕️",
+      "description": "opening Hobbs Cafe and working (checking inventory) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        117,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "catching up over coffee and books after shifts @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! Ready for another day at the cafe? I hope you had a good breakfast. How about we grab a coffee after our shifts and catch the sunset at Johnson Park like we planned?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm ready for the day. And yes, I'm looking forward to our coffee and the sunset. It's always nice to catch up after work. What book are you reading these days?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning to you too! I'm just finishing up my shift, and I have a few recommendations for you. Have you read 'The Night Circus' by Erin Morgenstern? It's such a beautiful story with intricate details. Maybe we can discuss it over our coffee?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds great, Dolores! I've heard good things about 'The Night Circus'. I'm also reading 'The Silent Patient' by Alex Michaelides. Maybe we can swap notes and discuss our thoughts over our coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds perfect, Maeve! I'll make sure to have a copy of 'The Silent Patient' ready. Let's meet at the cafe after our shifts and compare notes. It'll be nice to catch up and discuss our books. See you then!"
+        ],
+        [
+          "Maeve Millay",
+          "Great! I'll have 'The Silent Patient' with me. See you at the cafe after our shifts, Dolores. It'll be nice to discuss our books and catch the sunset."
+        ],
+        [
+          "Dolores Abernathy",
+          "Absolutely! I'll have both of our books ready. See you after our shifts, Maeve. Enjoy your walk to the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you at the cafe after our shifts. I hope you have a great rest of your day, and we can discuss our books and enjoy the sunset together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll see you after our shifts. Have a nice walk to the cafe, and we'll catch up over coffee and books. See you soon!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you after our shifts. I hope our discussion of these books is as enjoyable as the sunset at Johnson Park."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course! I'll make sure to have both books ready. See you after our shifts, Maeve. Enjoy your walk to the cafe, and let's make our discussion as enjoyable as the sunset at Johnson Park!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you after our shifts. Let's make our discussion as enjoyable as the sunset at Johnson Park!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to have both books ready. See you after our shifts, Maeve. Enjoy your walk to the cafe, and let's make our discussion as enjoyable as the sunset at Johnson Park!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you after our shifts. I hope our discussion of these books is as enjoyable as the sunset at Johnson Park!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll see you after our shifts, Maeve. I'll make sure our discussion is as enjoyable as the sunset at Johnson Park. Have a great walk to the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you after our shifts. I hope our discussion of these books is as enjoyable as the sunset at Johnson Park!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        116,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "catching up over coffee and books after shifts @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve! Ready for another day at the cafe? I hope you had a good breakfast. How about we grab a coffee after our shifts and catch the sunset at Johnson Park like we planned?"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm ready for the day. And yes, I'm looking forward to our coffee and the sunset. It's always nice to catch up after work. What book are you reading these days?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning to you too! I'm just finishing up my shift, and I have a few recommendations for you. Have you read 'The Night Circus' by Erin Morgenstern? It's such a beautiful story with intricate details. Maybe we can discuss it over our coffee?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds great, Dolores! I've heard good things about 'The Night Circus'. I'm also reading 'The Silent Patient' by Alex Michaelides. Maybe we can swap notes and discuss our thoughts over our coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds perfect, Maeve! I'll make sure to have a copy of 'The Silent Patient' ready. Let's meet at the cafe after our shifts and compare notes. It'll be nice to catch up and discuss our books. See you then!"
+        ],
+        [
+          "Maeve Millay",
+          "Great! I'll have 'The Silent Patient' with me. See you at the cafe after our shifts, Dolores. It'll be nice to discuss our books and catch the sunset."
+        ],
+        [
+          "Dolores Abernathy",
+          "Absolutely! I'll have both of our books ready. See you after our shifts, Maeve. Enjoy your walk to the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you at the cafe after our shifts. I hope you have a great rest of your day, and we can discuss our books and enjoy the sunset together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll see you after our shifts. Have a nice walk to the cafe, and we'll catch up over coffee and books. See you soon!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you after our shifts. I hope our discussion of these books is as enjoyable as the sunset at Johnson Park."
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course! I'll make sure to have both books ready. See you after our shifts, Maeve. Enjoy your walk to the cafe, and let's make our discussion as enjoyable as the sunset at Johnson Park!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you after our shifts. Let's make our discussion as enjoyable as the sunset at Johnson Park!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll make sure to have both books ready. See you after our shifts, Maeve. Enjoy your walk to the cafe, and let's make our discussion as enjoyable as the sunset at Johnson Park!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you after our shifts. I hope our discussion of these books is as enjoyable as the sunset at Johnson Park!"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll see you after our shifts, Maeve. I'll make sure our discussion is as enjoyable as the sunset at Johnson Park. Have a great walk to the cafe!"
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores! I'll see you after our shifts. I hope our discussion of these books is as enjoyable as the sunset at Johnson Park!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:18:40"
+  }
+}

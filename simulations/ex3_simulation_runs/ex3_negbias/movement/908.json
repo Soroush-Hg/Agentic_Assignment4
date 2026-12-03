@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚪🍳",
+      "description": "opening Hobbs cafe and starting work (unlocking the door) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and adjusting the schedule to accommodate staff shortages @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I appreciate you walking with me to Hobbs Cafe, Dolores. It's always nice to have some company on my way to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve, I'm glad we're walking in together. I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a great idea, Dolores. I was thinking we could adjust the schedule to have more baristas on during peak hours. What do you think about that?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, maybe we could adjust the schedule to have more baristas on during peak hours. What do you think about that, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts."
+        ],
+        [
+          "Maeve Millay",
+          "I think that's a great idea, Dolores. Let's take a look at the schedule and see what we can do to adjust it. Maybe we can swap some shifts around or add some extra staff for the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts. What do you think about that?"
+        ],
+        [
+          "Maeve Millay",
+          "I think that's a great idea, Dolores. Let's take a look at the schedule and see what we can do to adjust it. Maybe we can swap some shifts around or add some extra staff for the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some staff to make sure we're covering all our shifts. What do you think, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think that's a great idea, Maeve. Let's take a look at the schedule and see what we can do to adjust it. Maybe we can swap some shifts around or add some extra staff for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some staff to make sure we're covering all our shifts. What do you think, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's take a look at the schedule together. I have an idea for adjusting the shifts to cover the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some staff to make sure we're covering all our shifts. What do you think, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also consider adjusting the shift times for some staff to make sure we're covering all our shifts. What do you think, Maeve?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and adjusting the schedule to accommodate staff shortages @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I appreciate you walking with me to Hobbs Cafe, Dolores. It's always nice to have some company on my way to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Hey, Maeve, I'm glad we're walking in together. I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a great idea, Dolores. I was thinking we could adjust the schedule to have more baristas on during peak hours. What do you think about that?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts."
+        ],
+        [
+          "Maeve Millay",
+          "I was thinking, maybe we could adjust the schedule to have more baristas on during peak hours. What do you think about that, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts."
+        ],
+        [
+          "Maeve Millay",
+          "I think that's a great idea, Dolores. Let's take a look at the schedule and see what we can do to adjust it. Maybe we can swap some shifts around or add some extra staff for the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts. What do you think about that?"
+        ],
+        [
+          "Maeve Millay",
+          "I think that's a great idea, Dolores. Let's take a look at the schedule and see what we can do to adjust it. Maybe we can swap some shifts around or add some extra staff for the morning rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking, maybe we could discuss the schedule for the week? I know we're short-staffed, and I want to make sure we're covering all our shifts."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some staff to make sure we're covering all our shifts. What do you think, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think that's a great idea, Maeve. Let's take a look at the schedule and see what we can do to adjust it. Maybe we can swap some shifts around or add some extra staff for the morning rush?"
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some staff to make sure we're covering all our shifts. What do you think, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Okay, let's take a look at the schedule together. I have an idea for adjusting the shifts to cover the morning rush."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also consider adjusting the shift times for some staff to make sure we're covering all our shifts. What do you think, Dolores?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also consider adjusting the shift times for some staff to make sure we're covering all our shifts. What do you think, Maeve?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:30:20"
+  }
+}

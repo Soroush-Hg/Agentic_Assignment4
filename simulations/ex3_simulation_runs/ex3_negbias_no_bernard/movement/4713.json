@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Dolores Abernathy": {
+      "movement": [
+        117,
+        47
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting the new coffee machine and morning schedule @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's your reading going? I'm glad I ran into you, I was thinking about asking Bernard if we could have a team meeting to discuss the morning schedule and coffee preparations. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think that's a great idea, Maeve. I've been feeling a bit overwhelmed with the morning rush lately, and a team meeting might help us iron out some of the kinks. Plus, I could use some advice on how to handle the pressure. Would it be okay if I brought my notes from the reading group to discuss some of the key terms I've been studying?"
+        ],
+        [
+          "Maeve Millay",
+          "I think that's a great idea, Dolores. Let's schedule the team meeting for tomorrow morning and I'll make sure to bring some notes on the morning schedule and coffee preparations. And feel free to bring your notes from the reading group, I'm sure we can all learn from each other's perspectives."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could discuss the new coffee machine, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it."
+        ],
+        [
+          "Maeve Millay",
+          "I've been trying to troubleshoot the espresso machine, but I couldn't get it to work properly. Maybe we can take a look at it together during the team meeting tomorrow?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been trying to get the coffee machine to work properly, but it's been giving me a lot of trouble. I was wondering if you could take a look at it with me during the team meeting tomorrow?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the espresso machine together during the team meeting tomorrow. I've been trying to troubleshoot it, and I'm sure we can figure it out together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could discuss the new coffee machine, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also discuss the new coffee machine, Dolores. I've been trying to get it to work properly, but it's been giving me a lot of trouble. Maybe we can take a look at it together during the team meeting tomorrow?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could discuss the new coffee machine, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we can discuss the new coffee machine together, Dolores. I was thinking maybe we could also discuss the morning schedule and coffee preparations. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could discuss the new coffee machine, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also discuss the new coffee machine, Dolores. I've been trying to get it to work properly, but it's been giving me a lot of trouble. Maybe we can take a look at it together during the team meeting tomorrow?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to discuss the new coffee machine with you, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it. Maybe we can take a look at it together during the team meeting tomorrow?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a great idea, Dolores. I'll make sure to bring my notes on the morning schedule and coffee preparations. And don't worry, we'll figure out the espresso machine together. Let's plan to meet at 9 am tomorrow to discuss everything."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also review the inventory and make sure we have enough supplies for the morning rush. I've been meaning to do that, but it keeps slipping my mind."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        119,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "discussing and troubleshooting the new coffee machine and morning schedule @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey Dolores, how's your reading going? I'm glad I ran into you, I was thinking about asking Bernard if we could have a team meeting to discuss the morning schedule and coffee preparations. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think that's a great idea, Maeve. I've been feeling a bit overwhelmed with the morning rush lately, and a team meeting might help us iron out some of the kinks. Plus, I could use some advice on how to handle the pressure. Would it be okay if I brought my notes from the reading group to discuss some of the key terms I've been studying?"
+        ],
+        [
+          "Maeve Millay",
+          "I think that's a great idea, Dolores. Let's schedule the team meeting for tomorrow morning and I'll make sure to bring some notes on the morning schedule and coffee preparations. And feel free to bring your notes from the reading group, I'm sure we can all learn from each other's perspectives."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could discuss the new coffee machine, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it."
+        ],
+        [
+          "Maeve Millay",
+          "I've been trying to troubleshoot the espresso machine, but I couldn't get it to work properly. Maybe we can take a look at it together during the team meeting tomorrow?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I've been trying to get the coffee machine to work properly, but it's been giving me a lot of trouble. I was wondering if you could take a look at it with me during the team meeting tomorrow?"
+        ],
+        [
+          "Maeve Millay",
+          "Let's take a look at the espresso machine together during the team meeting tomorrow. I've been trying to troubleshoot it, and I'm sure we can figure it out together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could discuss the new coffee machine, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also discuss the new coffee machine, Dolores. I've been trying to get it to work properly, but it's been giving me a lot of trouble. Maybe we can take a look at it together during the team meeting tomorrow?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could discuss the new coffee machine, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it."
+        ],
+        [
+          "Maeve Millay",
+          "I'm glad we can discuss the new coffee machine together, Dolores. I was thinking maybe we could also discuss the morning schedule and coffee preparations. What do you think?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I was thinking maybe we could discuss the new coffee machine, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it."
+        ],
+        [
+          "Maeve Millay",
+          "I think we should also discuss the new coffee machine, Dolores. I've been trying to get it to work properly, but it's been giving me a lot of trouble. Maybe we can take a look at it together during the team meeting tomorrow?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to discuss the new coffee machine with you, Maeve. I've been trying to figure out how to get it to work properly, and I was wondering if you've had any experience with it. Maybe we can take a look at it together during the team meeting tomorrow?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds like a great idea, Dolores. I'll make sure to bring my notes on the morning schedule and coffee preparations. And don't worry, we'll figure out the espresso machine together. Let's plan to meet at 9 am tomorrow to discuss everything."
+        ],
+        [
+          "Dolores Abernathy",
+          "I think we should also review the inventory and make sure we have enough supplies for the morning rush. I've been meaning to do that, but it keeps slipping my mind."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 20:04:30"
+  }
+}

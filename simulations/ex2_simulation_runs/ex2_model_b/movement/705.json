@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🚶‍♀️☕",
+      "description": "walking to Hobbs Cafe (opening the cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "planning a post-work meetup to discuss books and catch the sunset @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, good morning! I was just on my way to Hobbs Cafe. How are you doing this morning? I hope you have a nice breakfast!"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm doing well, thanks. I hope you had a good night. I just made myself a nice breakfast. Do you want to join me? We can catch up before you head to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning to you too, Maeve! I just had a cup of coffee, but I'm happy to join you. I've been looking forward to catching up with you after work today. Maybe we can plan to meet at Johnson Park to watch the sunset and grab a coffee?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds great, Dolores! I'd love to catch up with you after work. I've been meaning to discuss the new book I read about a barista's journey. Maybe we can share some recommendations?"
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds perfect, Maeve! I have a few books I've been meaning to discuss too. Let's make it happen. I'll see you at the cafe after your shift ends."
+        ],
+        [
+          "Maeve Millay",
+          "Absolutely, Dolores! I'll be free after my shift. Let's meet at Johnson Park and grab a coffee. I can't wait to hear your book recommendations too. Have a great day at work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll make sure to have a quick chat with Bernard before heading in. See you after work then. Have a great day too!"
+        ],
+        [
+          "Maeve Millay",
+          "Of course! I'll see you after my shift. Have a great day at work, Dolores!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll make sure to have a quick chat with Bernard before heading in. See you after work then. Have a great day too!"
+        ],
+        [
+          "Maeve Millay",
+          "Of course! I'll see you after my shift. Have a great day at work, Dolores! I'll catch up with Bernard and we can meet up after I finish."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll make sure to have a quick chat with Bernard before heading in. See you after work then. Have a great day too!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll make sure to have a quick chat with Bernard and we can meet up after I finish. See you later, Dolores!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure thing, Maeve! I'll see you after my shift. Have a great walk in the park, and I'll catch up with Bernard. See you then!"
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Dolores! I'll see you after my shift. Have a great day at work, and I'll catch up with Bernard. See you then!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Maeve! I'll see you after my shift. Have a great walk in the park, and I'll catch up with Bernard. See you then!"
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Dolores! I'll see you after my shift. Have a great day at work, and I'll catch up with Bernard. See you then!"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "planning a post-work meetup to discuss books and catch the sunset @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, good morning! I was just on my way to Hobbs Cafe. How are you doing this morning? I hope you have a nice breakfast!"
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores! I'm doing well, thanks. I hope you had a good night. I just made myself a nice breakfast. Do you want to join me? We can catch up before you head to work."
+        ],
+        [
+          "Dolores Abernathy",
+          "Good morning to you too, Maeve! I just had a cup of coffee, but I'm happy to join you. I've been looking forward to catching up with you after work today. Maybe we can plan to meet at Johnson Park to watch the sunset and grab a coffee?"
+        ],
+        [
+          "Maeve Millay",
+          "That sounds great, Dolores! I'd love to catch up with you after work. I've been meaning to discuss the new book I read about a barista's journey. Maybe we can share some recommendations?"
+        ],
+        [
+          "Dolores Abernathy",
+          "That sounds perfect, Maeve! I have a few books I've been meaning to discuss too. Let's make it happen. I'll see you at the cafe after your shift ends."
+        ],
+        [
+          "Maeve Millay",
+          "Absolutely, Dolores! I'll be free after my shift. Let's meet at Johnson Park and grab a coffee. I can't wait to hear your book recommendations too. Have a great day at work!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll make sure to have a quick chat with Bernard before heading in. See you after work then. Have a great day too!"
+        ],
+        [
+          "Maeve Millay",
+          "Of course! I'll see you after my shift. Have a great day at work, Dolores!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll make sure to have a quick chat with Bernard before heading in. See you after work then. Have a great day too!"
+        ],
+        [
+          "Maeve Millay",
+          "Of course! I'll see you after my shift. Have a great day at work, Dolores! I'll catch up with Bernard and we can meet up after I finish."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve! I'll make sure to have a quick chat with Bernard before heading in. See you after work then. Have a great day too!"
+        ],
+        [
+          "Maeve Millay",
+          "I'll make sure to have a quick chat with Bernard and we can meet up after I finish. See you later, Dolores!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure thing, Maeve! I'll see you after my shift. Have a great walk in the park, and I'll catch up with Bernard. See you then!"
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Dolores! I'll see you after my shift. Have a great day at work, and I'll catch up with Bernard. See you then!"
+        ],
+        [
+          "Dolores Abernathy",
+          "Of course, Maeve! I'll see you after my shift. Have a great walk in the park, and I'll catch up with Bernard. See you then!"
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Dolores! I'll see you after my shift. Have a great day at work, and I'll catch up with Bernard. See you then!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:56:30"
+  }
+}

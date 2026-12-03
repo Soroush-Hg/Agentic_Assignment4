@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to resolve a disagreement over job performance @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the espresso machine working? I have a stack of resumes in the back from people who can actually keep up."
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm sorry, Mr. Lowe. I'll try to do better. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, if you can't even get the espresso machine working, how do you expect to keep up with the lunch rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll try to do better. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, this is unacceptable. You're not even trying. I'm starting to think you're intentionally sabotaging the cafe. Get the espresso machine working now, or you're fired."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll try to get the espresso machine working. Can I get your coffee order to make up for the delay?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Get the espresso machine working now, or you're fired."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Mr. Lowe. I'll make sure to get your coffee order ready as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Get the espresso machine working now, or you're fired. And make sure to get my coffee order ready as soon as possible."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll try to get the espresso machine working right away. I'll make sure to get your coffee order ready as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear, if you can't even get the espresso machine working, I'll have to call in a replacement. You're a liability in this cafe."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Mr. Lowe. I'll make sure to get your coffee order ready as soon as possible. Can I get your coffee order now, please?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Get the espresso machine working now, or you're fired."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Mr. Lowe. Can I get your coffee order now, please?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Get the espresso machine working now, or you're fired. And make sure to get my coffee order ready as soon as possible."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Mr. Lowe. Can I get your coffee order now, please?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "struggling to resolve a disagreement over job performance @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "What's taking you so long to get the espresso machine working? I have a stack of resumes in the back from people who can actually keep up."
+        ],
+        [
+          "Dolores Abernathy",
+          "I-I'm sorry, Mr. Lowe. I'll try to do better. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, if you can't even get the espresso machine working, how do you expect to keep up with the lunch rush?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll try to do better. Can I get you a refill on your coffee?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, this is unacceptable. You're not even trying. I'm starting to think you're intentionally sabotaging the cafe. Get the espresso machine working now, or you're fired."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll try to get the espresso machine working. Can I get your coffee order to make up for the delay?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Get the espresso machine working now, or you're fired."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Mr. Lowe. I'll make sure to get your coffee order ready as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Get the espresso machine working now, or you're fired. And make sure to get my coffee order ready as soon as possible."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm sorry, Mr. Lowe. I'll try to get the espresso machine working right away. I'll make sure to get your coffee order ready as soon as possible."
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I swear, if you can't even get the espresso machine working, I'll have to call in a replacement. You're a liability in this cafe."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Mr. Lowe. I'll make sure to get your coffee order ready as soon as possible. Can I get your coffee order now, please?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Get the espresso machine working now, or you're fired."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Mr. Lowe. Can I get your coffee order now, please?"
+        ],
+        [
+          "Bernard Lowe",
+          "Dolores, I don't have time for this. Get the espresso machine working now, or you're fired. And make sure to get my coffee order ready as soon as possible."
+        ],
+        [
+          "Dolores Abernathy",
+          "I'll try to get the espresso machine working right away, Mr. Lowe. Can I get your coffee order now, please?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🍵💼",
+      "description": "working as a barista (serving the first customers) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:22:40"
+  }
+}

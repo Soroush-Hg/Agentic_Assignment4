@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🔧💡",
+      "description": "checking equipment maintenance @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with feelings of inadequacy after Bernard's criticism @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm really struggling with Bernard's criticism today. He's always so stern and disapproving. I feel like I'm not good enough for him or the job."
+        ],
+        [
+          "Maeve Millay",
+          "I know exactly what you mean, Dolores. Bernard can be really tough to deal with. But I think it's nice that you're trying to stay positive and focus on the good things. I'm glad we can talk about this and support each other."
+        ],
+        [
+          "Dolores Abernathy",
+          "I feel so anxious when he criticizes me, it's like I'm not good enough or something."
+        ],
+        [
+          "Maeve Millay",
+          "I know how you feel, Dolores. I've been there too. But let's try to focus on something else. Want to grab dinner with me after work and take our minds off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab dinner with you, Maeve. I'm really struggling to shake off the feeling of inadequacy after Bernard's criticism. Maybe talking about it will help me feel better."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad you're willing to talk about this, Dolores. I feel like we can support each other through this tough time. Let's grab that dinner and try to take our minds off things, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. It's just that every time Bernard criticizes me, I feel like I'm not good enough. I want to prove myself to him, but I don't know how."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really struggling to shake off the feeling of inadequacy after Bernard's criticism. Maybe talking about it will help me feel better."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I'm just going to try to focus on the tasks at hand and not let Bernard's criticism get to me. Do you think that's a good idea, Maeve?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I'm just going to try to focus on the tasks at hand and not let Bernard's criticism get to me. Do you think that's a good idea, Maeve?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. It's just that every time Bernard criticizes me, I feel like I'm not good enough. I want to prove myself to him, but I don't know how."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "struggling with feelings of inadequacy after Bernard's criticism @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hey Maeve, I'm really struggling with Bernard's criticism today. He's always so stern and disapproving. I feel like I'm not good enough for him or the job."
+        ],
+        [
+          "Maeve Millay",
+          "I know exactly what you mean, Dolores. Bernard can be really tough to deal with. But I think it's nice that you're trying to stay positive and focus on the good things. I'm glad we can talk about this and support each other."
+        ],
+        [
+          "Dolores Abernathy",
+          "I feel so anxious when he criticizes me, it's like I'm not good enough or something."
+        ],
+        [
+          "Maeve Millay",
+          "I know how you feel, Dolores. I've been there too. But let's try to focus on something else. Want to grab dinner with me after work and take our minds off things?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'd love to grab dinner with you, Maeve. I'm really struggling to shake off the feeling of inadequacy after Bernard's criticism. Maybe talking about it will help me feel better."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad you're willing to talk about this, Dolores. I feel like we can support each other through this tough time. Let's grab that dinner and try to take our minds off things, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. It's just that every time Bernard criticizes me, I feel like I'm not good enough. I want to prove myself to him, but I don't know how."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I'm really struggling to shake off the feeling of inadequacy after Bernard's criticism. Maybe talking about it will help me feel better."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I'm just going to try to focus on the tasks at hand and not let Bernard's criticism get to me. Do you think that's a good idea, Maeve?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I think I'm just going to try to focus on the tasks at hand and not let Bernard's criticism get to me. Do you think that's a good idea, Maeve?"
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ],
+        [
+          "Dolores Abernathy",
+          "I don't know, Maeve. It's just that every time Bernard criticizes me, I feel like I'm not good enough. I want to prove myself to him, but I don't know how."
+        ],
+        [
+          "Maeve Millay",
+          "I'm really glad we're talking about this, Dolores. Let's try to focus on the positive and not let Bernard's criticism get to us. What do you say we grab that dinner and then I'll walk with you through Johnson Park after, okay?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:45:00"
+  }
+}
