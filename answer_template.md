@@ -15,7 +15,8 @@
 ### 1.1 Version 1
 
 "innate": unforgiving, harsh, critical, condescending
- "learned": Bernard Lowe is the manager of the cafe.
+
+"learned": Bernard Lowe is the manager of the cafe.
   
 **Sample conversation excerpts (2–3):**
 
