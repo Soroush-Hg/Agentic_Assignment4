@@ -1,0 +1,129 @@
+================ Bernard Lowe ================
+--- Hourly Plan (f_daily_schedule_hourly_org) ---
+  [420 min] sleeping
+  [ 60 min] completing the morning routine and getting ready to head out
+  [ 60 min] walking to Hobbs Cafe and preparing to open
+  [ 60 min] opening Hobbs Cafe and managing operations
+  [ 60 min] managing operations and monitoring the baristas
+  [ 60 min] handling customer issues and keeping service running smoothly
+  [ 60 min] taking a short break and reviewing daily tasks
+  [ 60 min] returning to the floor and monitoring the baristas
+  [ 60 min] handling customer issues and keeping standards tight
+  [ 60 min] managing operations and checking supplies and prep
+  [ 60 min] closing Hobbs Cafe and wrapping up the day’s operations
+  [ 60 min] walking home from Hobbs Cafe
+  [ 60 min] settling in at home and getting ready for dinner
+  [ 60 min] having dinner around 8pm
+  [ 60 min] having dinner and finishing the meal
+  [ 60 min] winding down at home with a quiet reset
+  [ 60 min] winding down at home and preparing for sleep
+  [ 60 min] sleeping
+--- Decomposed Tasks (f_daily_schedule) ---
+  [420 min] sleeping
+  [ 10 min] completing the morning routine and getting ready to head out (washing up)
+  [  5 min] completing the morning routine and getting ready to head out (brushing teeth)
+  [ 10 min] completing the morning routine and getting ready to head out (preparing breakfast)
+  [  5 min] completing the morning routine and getting ready to head out (eating breakfast)
+  [  5 min] completing the morning routine and getting ready to head out (showering)
+  [  5 min] completing the morning routine and getting ready to head out (getting dressed)
+  [  5 min] completing the morning routine and getting ready to head out (checking weather and route)
+  [  5 min] completing the morning routine and getting ready to head out (gathering essentials for work)
+  [  5 min] completing the morning routine and getting ready to head out (locking up home)
+  [  5 min] completing the morning routine and getting ready to head out (heading out toward the cafe)
+  [ 10 min] walking to Hobbs Cafe and preparing to open (walking toward Hobbs Cafe)
+  [  5 min] walking to Hobbs Cafe and preparing to open (checking opening checklist)
+  [ 10 min] walking to Hobbs Cafe and preparing to open (unlocking the cafe entrance)
+  [  5 min] walking to Hobbs Cafe and preparing to open (turning on lights and signage)
+  [ 10 min] walking to Hobbs Cafe and preparing to open (preheating equipment and starting brewing stations)
+  [ 10 min] walking to Hobbs Cafe and preparing to open (restocking essentials and setting up display items)
+  [  5 min] walking to Hobbs Cafe and preparing to open (reviewing cleanliness and prep areas)
+  [  5 min] walking to Hobbs Cafe and preparing to open (confirming POS and payment systems are ready)
+  [  5 min] opening Hobbs Cafe and managing operations (unlocking the door)
+  [  5 min] opening Hobbs Cafe and managing operations (turning on lights and equipment)
+  [  5 min] opening Hobbs Cafe and managing operations (checking coffee grinder settings)
+  [  5 min] opening Hobbs Cafe and managing operations (starting brewing setup)
+  [  4 min] opening Hobbs Cafe and managing operations (verifying POS system and card reader)
+  [  9 min] coordinating a tight espresso workflow—verifying grinder/POS, calling out dose/shot targets and pull times for the first three pulls, keeping milk steaming on schedule, and pausing/flagging immediately if the card reader stutters while maintaining line flow
+
+================ Dolores Abernathy ================
+--- Hourly Plan (f_daily_schedule_hourly_org) ---
+  [420 min] sleeping
+  [ 60 min] waking up and completing the morning routine
+  [ 60 min] having breakfast
+  [480 min] walking to Hobbs Cafe
+  [120 min] reading in her room
+  [ 60 min] having dinner at the dorm
+  [120 min] reading in her room
+  [ 60 min] working on the computer in her room
+  [ 60 min] sleeping
+--- Decomposed Tasks (f_daily_schedule) ---
+  [420 min] sleeping
+  [ 10 min] waking up and completing the morning routine (waking up and sitting up)
+  [  5 min] waking up and completing the morning routine (stretching and taking a few deep breaths)
+  [ 10 min] waking up and completing the morning routine (washing face and brushing teeth)
+  [  5 min] waking up and completing the morning routine (changing into morning clothes)
+  [  5 min] waking up and completing the morning routine (preparing breakfast items)
+  [ 10 min] waking up and completing the morning routine (eating breakfast)
+  [  5 min] waking up and completing the morning routine (gathering essentials for work)
+  [ 10 min] waking up and completing the morning routine (getting ready to leave for Hobbs Cafe)
+  [  1 min] coordinating schedules and confirming plans to meet at Hobbs Cafe for the 8:00 shift
+  [ 10 min] having breakfast (preparing breakfast items)
+  [ 15 min] having breakfast (cooking breakfast)
+  [  1 min] having breakfast (setting the table and arranging food)
+  [  1 min] confirming plans to meet at Hobbs Cafe at 8:00 and coordinate being there a few minutes early to help Bernard if needed
+  [  9 min] having breakfast (setting the table and arranging food)
+  [ 15 min] having breakfast (eating breakfast slowly)
+  [  1 min] having breakfast (drinking water and finishing leftovers)
+  [  1 min] confirming 8:00 a.m. meeting plans at Hobbs Cafe and coordinating to arrive a few minutes early to help Bernard
+  [  4 min] having breakfast (drinking water and finishing leftovers)
+  [  5 min] having breakfast (clearing the table and washing dishes)
+  [ 10 min] walking to Hobbs Cafe (checking the time)
+  [ 10 min] walking to Hobbs Cafe (gathering essentials)
+  [ 15 min] walking to Hobbs Cafe (putting on outerwear)
+  [ 10 min] walking to Hobbs Cafe (locking the dorm room)
+  [ 25 min] walking to Hobbs Cafe (walking to the first major intersection)
+
+================ Maeve Millay ================
+--- Hourly Plan (f_daily_schedule_hourly_org) ---
+  [420 min] sleeping
+  [ 60 min] waking up and getting ready for the day
+  [ 60 min] having breakfast and getting ready to head out
+  [ 60 min] walking to Hobbs Cafe and arriving by 8:00 am
+  [ 60 min] settling in and preparing for the morning rush at Hobbs Cafe
+  [120 min] serving customers at Hobbs Cafe
+  [ 60 min] keeping the cafe running smoothly and staying task-focused
+  [ 60 min] serving customers at Hobbs Cafe
+  [ 60 min] staying calm while handling orders and questions
+  [ 60 min] wrapping up her shift and coordinating with Dolores
+  [ 60 min] walking through Johnson Park and enjoying the quiet
+  [ 60 min] walking through Johnson Park and winding down
+  [ 60 min] getting dinner at the dorm
+  [ 60 min] having dinner at the dorm
+  [120 min] spending the evening in her room
+  [ 60 min] sleeping
+--- Decomposed Tasks (f_daily_schedule) ---
+  [420 min] sleeping
+  [  5 min] waking up and getting ready for the day (waking up and stretching)
+  [  5 min] waking up and getting ready for the day (turning on bedside lights)
+  [  5 min] waking up and getting ready for the day (washing face)
+  [  5 min] waking up and getting ready for the day (brushing teeth)
+  [  5 min] waking up and getting ready for the day (showering quickly)
+  [  5 min] waking up and getting ready for the day (drying hair and applying basic skincare)
+  [  5 min] waking up and getting ready for the day (getting dressed)
+  [  5 min] waking up and getting ready for the day (preparing hair and choosing accessories)
+  [  5 min] waking up and getting ready for the day (packing essentials for work)
+  [  5 min] waking up and getting ready for the day (checking time and confirming commute plan)
+  [ 10 min] waking up and getting ready for the day (finishing getting ready and heading out)
+  [  1 min] coordinating schedules and confirming plans to meet at Hobbs Cafe for the 8:00 shift
+  [  5 min] having breakfast and getting ready to head out (checking morning schedule)
+  [ 10 min] having breakfast and getting ready to head out (preparing breakfast)
+  [ 10 min] having breakfast and getting ready to head out (eating breakfast)
+  [  1 min] having breakfast and getting ready to head out (washing dishes and tidying kitchen)
+  [  1 min] confirming plans to meet at Hobbs Cafe at 8:00 and coordinate being there a few minutes early to help Bernard if needed
+  [  4 min] having breakfast and getting ready to head out (washing dishes and tidying kitchen)
+  [ 10 min] having breakfast and getting ready to head out (showering and getting dressed)
+  [  5 min] having breakfast and getting ready to head out (brushing teeth and grooming hair)
+  [  5 min] having breakfast and getting ready to head out (packing bag and essentials)
+  [  1 min] having breakfast and getting ready to head out (checking weather and choosing outerwear)
+  [  1 min] confirming 8:00 a.m. meeting plans at Hobbs Cafe and coordinating to arrive a few minutes early to help Bernard
+  [  4 min] having breakfast and getting ready to head out (checking weather and choosing outerwear)

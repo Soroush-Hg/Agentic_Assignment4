@@ -1,0 +1,161 @@
+================ Bernard Lowe ================
+--- Hourly Plan (f_daily_schedule_hourly_org) ---
+  [420 min] sleeping
+  [ 60 min] completing the morning routine and getting ready to head out
+  [ 60 min] walking to Hobbs Cafe and arriving to start the day
+  [ 60 min] opening Hobbs Cafe and starting to manage operations
+  [120 min] monitoring the baristas and handling cafe operations
+  [ 60 min] having lunch while keeping an eye on the cafe
+  [120 min] checking inventory and prepping for afternoon service
+  [ 60 min] monitoring the baristas and managing operations
+  [ 60 min] closing Hobbs Cafe and wrapping up operations for the day
+  [ 60 min] walking home from Hobbs Cafe
+  [ 60 min] relaxing and unwinding after work
+  [ 60 min] doing personal time and light chores
+  [ 60 min] having dinner
+  [120 min] getting ready for bed and winding down
+  [ 60 min] sleeping
+--- Decomposed Tasks (f_daily_schedule) ---
+  [420 min] sleeping
+  [ 10 min] completing the morning routine and getting ready to head out (waking up and drinking water)
+  [ 10 min] completing the morning routine and getting ready to head out (showering and getting dressed)
+  [ 10 min] completing the morning routine and getting ready to head out (preparing breakfast and eating)
+  [ 10 min] completing the morning routine and getting ready to head out (gathering work essentials and checking bag contents)
+  [  5 min] completing the morning routine and getting ready to head out (taking a short break and stretching)
+  [  5 min] completing the morning routine and getting ready to head out (checking weather and choosing walking clothing)
+  [  5 min] completing the morning routine and getting ready to head out (locking up home and grabbing keys)
+  [  5 min] completing the morning routine and getting ready to head out (walking to Hobbs Cafe and arriving)
+  [ 10 min] walking to Hobbs Cafe and arriving to start the day (walking out of home toward Hobbs Cafe)
+  [ 10 min] walking to Hobbs Cafe and arriving to start the day (passing the corner near the cafe and checking the route)
+  [  5 min] walking to Hobbs Cafe and arriving to start the day (stopping at a nearby bench for a short breather)
+  [ 10 min] walking to Hobbs Cafe and arriving to start the day (continuing the walk to Hobbs Cafe and approaching the front entrance)
+  [ 10 min] walking to Hobbs Cafe and arriving to start the day (unlocking the front door and turning on exterior lights)
+  [  5 min] walking to Hobbs Cafe and arriving to start the day (stepping inside and assessing the counter area for supplies)
+  [  5 min] walking to Hobbs Cafe and arriving to start the day (filling the water station and setting out initial cups)
+  [  5 min] walking to Hobbs Cafe and arriving to start the day (starting opening checks at the register and preparing to greet customers)
+  [ 10 min] opening Hobbs Cafe and starting to manage operations (unlocking the front door at Hobbs Cafe)
+  [  5 min] opening Hobbs Cafe and starting to manage operations (turning on lights and powering up the POS system at Hobbs Cafe)
+  [  9 min] coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go
+  [ 10 min] opening Hobbs Cafe and starting to manage operations (checking refrigeration temperatures and restocking key items in the back room at Hobbs Cafe)
+  [  2 min] opening Hobbs Cafe and starting to manage operations (reviewing the day’s reservation and order notes on the cafe clipboard at Hobbs Cafe)
+  [  9 min] coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched
+  [  3 min] opening Hobbs Cafe and starting to manage operations (reviewing the day’s reservation and order notes on the cafe clipboard at Hobbs Cafe)
+  [  5 min] opening Hobbs Cafe and starting to manage operations (prepping the espresso station and grinding fresh beans at Hobbs Cafe)
+  [ 10 min] opening Hobbs Cafe and starting to manage operations (opening the register, running a test transaction, and verifying receipt printer output at Hobbs Cafe)
+  [  1 min] opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)
+  [  9 min] coordinating the start and rollout of the first promo batch by cross-checking promo POS button settings, promo-screen wording, and syrup pump/build order across the first two builds, issuing an all-clear to continue, and planning ongoing monitoring with stop-and-pivot contingencies
+  [  1 min] opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)
+  [ 10 min] coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds
+  [  1 min] opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)
+  [ 13 min] coordinating a morning promo readiness check by confirming register/receipt output, completing fridge-log and milk level verification, staging first-rush cups, validating promo POS button set and promo screen wording, then issuing “all set” for Maeve’s go/no-go and calling “stop” if any wording or build-order/syrup pump inconsistencies appear
+  [  2 min] opening Hobbs Cafe and starting to manage operations (taking a 5-minute break at the staff counter inside Hobbs Cafe)
+  [  5 min] opening Hobbs Cafe and starting to manage operations (welcoming first customers and monitoring the barista workflow at Hobbs Cafe)
+  [  5 min] opening Hobbs Cafe and starting to manage operations (logging opening checklist completion and confirming cash float at Hobbs Cafe)
+
+================ Dolores Abernathy ================
+--- Hourly Plan (f_daily_schedule_hourly_org) ---
+  [420 min] sleeping
+  [ 60 min] waking up and completing her morning routine
+  [ 60 min] having breakfast
+  [ 60 min] walking to Hobbs Cafe and getting ready for work
+  [ 60 min] arriving and getting ready for work at Hobbs Cafe
+  [180 min] serving customers at Hobbs Cafe
+  [ 60 min] preparing drinks and keeping the cafe running
+  [ 60 min] serving customers at Hobbs Cafe
+  [ 60 min] wrapping up her shift at Hobbs Cafe
+  [ 60 min] going straight back to her room and reading
+  [240 min] reading in her room
+  [120 min] working on the computer in her room
+--- Decomposed Tasks (f_daily_schedule) ---
+  [420 min] sleeping
+  [  5 min] waking up and completing her morning routine (waking up and sitting up in bed)
+  [  5 min] waking up and completing her morning routine (stretching and clearing sleep from eyes)
+  [ 10 min] waking up and completing her morning routine (completing morning hygiene in the dorm bathroom)
+  [  5 min] waking up and completing her morning routine (brushing teeth and rinsing mouth)
+  [  5 min] waking up and completing her morning routine (getting dressed in the dorm room)
+  [  5 min] waking up and completing her morning routine (preparing breakfast items in the dorm kitchen)
+  [  5 min] waking up and completing her morning routine (eating breakfast at the dorm dining area)
+  [  5 min] waking up and completing her morning routine (packing a small bag for work)
+  [  5 min] waking up and completing her morning routine (checking the time and grabbing a water bottle)
+  [  5 min] waking up and completing her morning routine (reviewing the day plan while standing by the dorm door)
+  [  5 min] waking up and completing her morning routine (leaving the dorm for Hobbs Cafe)
+  [  2 min] having breakfast (clearing the breakfast area on the dorm table)
+  [  5 min] coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady
+  [ 10 min] having breakfast (preparing a simple breakfast plate at the dorm kitchen)
+  [  6 min] having breakfast (eating breakfast at the dorm table)
+  [  4 min] coordinating a handoff to hobbs by texting urgent first-priority needs for drinks versus register if bernard is overwhelmed
+  [  4 min] having breakfast (eating breakfast at the dorm table)
+  [  5 min] having breakfast (drinking water and taking a short pause)
+  [ 10 min] having breakfast (washing dishes and wiping the dorm kitchen counter)
+  [  5 min] having breakfast (brushing teeth and freshening up in the dorm bathroom)
+  [  4 min] having breakfast (packing a small snack for work at the dorm room desk)
+  [  3 min] coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed
+  [  1 min] having breakfast (packing a small snack for work at the dorm room desk)
+  [  5 min] having breakfast (getting breakfast items ready for later and putting everything away)
+  [ 10 min] walking to Hobbs Cafe and getting ready for work (leaving the dorm room)
+  [  1 min] walking to Hobbs Cafe and getting ready for work (walking along the street toward Hobbs Cafe)
+  [  9 min] coordinating opening prep by assigning fridge-log checks, espresso calibration, milk and first-rush cup staging, and POS promo-drink verification with Dolores starting the first batch only after Bernard’s go
+  [  9 min] walking to Hobbs Cafe and getting ready for work (walking along the street toward Hobbs Cafe)
+  [  3 min] walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)
+  [  9 min] coordinating a promo-batch rollout by verifying fridge log, milk level, and first-rush cup staging, then running the first two builds under close watch of the promo screen and syrup pump count/build order and proceeding green after both matched
+  [  7 min] walking to Hobbs Cafe and getting ready for work (arriving at Hobbs Cafe and scanning the entrance area)
+  [  1 min] walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)
+  [ 10 min] coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building
+  [  1 min] walking to Hobbs Cafe and getting ready for work (unlocking the staff door and stepping inside)
+
+================ Maeve Millay ================
+--- Hourly Plan (f_daily_schedule_hourly_org) ---
+  [420 min] sleeping
+  [ 60 min] waking up and completing her morning routine
+  [ 60 min] having breakfast
+  [ 60 min] walking to Hobbs Cafe and arriving by 8:00 am
+  [ 60 min] serving customers at the counter and making drinks
+  [ 60 min] staying focused while working through orders
+  [ 60 min] serving customers at the counter and making drinks
+  [ 60 min] keeping the cafe running smoothly and staying task-oriented
+  [ 60 min] making espresso drinks and handling customer requests
+  [ 60 min] staying calm while Bernard Lowe checks in on the floor
+  [ 60 min] finishing up her shift duties and preparing for handoff
+  [ 60 min] walking through Johnson Park after work
+  [ 60 min] continuing her walk through Johnson Park
+  [ 60 min] winding down before dinner in her room
+  [ 60 min] having dinner at the dorm
+  [ 60 min] spending time in her room and keeping to herself
+  [ 60 min] getting ready for bed
+  [ 60 min] sleeping
+--- Decomposed Tasks (f_daily_schedule) ---
+  [420 min] sleeping
+  [  5 min] waking up and completing her morning routine (sitting up in bed)
+  [  5 min] waking up and completing her morning routine (stretching and taking a few deep breaths)
+  [  5 min] waking up and completing her morning routine (walking to the bathroom)
+  [ 10 min] waking up and completing her morning routine (brushing teeth and washing face)
+  [  5 min] waking up and completing her morning routine (showering quickly)
+  [  5 min] waking up and completing her morning routine (getting dressed in morning clothes)
+  [  5 min] waking up and completing her morning routine (making the bed and tidying the room)
+  [  5 min] waking up and completing her morning routine (gathering essentials for Hobbs Cafe)
+  [  5 min] waking up and completing her morning routine (checking the time and reviewing the morning plan)
+  [ 10 min] waking up and completing her morning routine (preparing breakfast in the dorm room)
+  [  2 min] having breakfast (choosing breakfast items)
+  [  5 min] coordinating a shift handoff for Hobbs Cafe, confirming quick orders and readiness to cover Bernard’s workload while keeping things calm and steady
+  [  8 min] having breakfast (choosing breakfast items)
+  [  8 min] having breakfast (preparing breakfast in dorm kitchen)
+  [  4 min] coordinating a handoff to hobbs by texting urgent first-priority needs for drinks versus register if bernard is overwhelmed
+  [  2 min] having breakfast (preparing breakfast in dorm kitchen)
+  [ 10 min] having breakfast (eating breakfast at dining table)
+  [  5 min] having breakfast (clearing dishes from table)
+  [  5 min] having breakfast (washing dishes in dorm kitchen)
+  [  5 min] having breakfast (breathing and stretching during short break)
+  [  1 min] having breakfast (packing a to-go snack for cafe shift)
+  [  3 min] coordinating the Hobbs shift handoff by texting on arrival to assign the most urgent tasks and cover for Bernard if he’s overwhelmed
+  [  9 min] having breakfast (packing a to-go snack for cafe shift)
+  [  5 min] having breakfast (getting ready to leave dorm for Hobbs Cafe)
+  [ 10 min] walking to Hobbs Cafe and arriving by 8:00 am (checking route to Hobbs Cafe)
+  [ 10 min] walking to Hobbs Cafe and arriving by 8:00 am (packing essentials for the walk)
+  [ 10 min] walking to Hobbs Cafe and arriving by 8:00 am (leaving dorm and starting the walk to Hobbs Cafe)
+  [ 10 min] walking to Hobbs Cafe and arriving by 8:00 am (walking along the street toward Hobbs Cafe)
+  [  1 min] walking to Hobbs Cafe and arriving by 8:00 am (pausing briefly at a nearby sidewalk bench)
+  [ 10 min] coordinating early opening setup—dolores completing fridge-log, milk-level check, promo POS verification, and staging first-rush cups by the register while maeve clocks in and restocks cups/lids, with both ready to pivot to drinks or register if the line/tickets start building
+  [  4 min] walking to Hobbs Cafe and arriving by 8:00 am (pausing briefly at a nearby sidewalk bench)
+  [  3 min] walking to Hobbs Cafe and arriving by 8:00 am (continuing the walk toward Hobbs Cafe)
+  [  4 min] serving customers at the counter and making drinks (checking espresso machine steam pressure)
+  [ 10 min] coordinating opening-day staffing by having Maeve stock cups/lids and monitor tickets/register while Bernard completes register checks and waits for Dolores’s fridge log, milk level, and staging all-clear before issuing promo batch go/no-go and pivoting instantly if the first rush builds
