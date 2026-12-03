@@ -13,7 +13,7 @@
 ## Exercise 1: Shaping Agent Personalities
 
 ### 1.1 Version 1
-Prompting style used (e.g., adjectives only, full sentences, concrete examples):
+
 "innate": unforgiving, harsh, critical, condescending
  "learned": Bernard Lowe is the manager of the cafe.
   
