@@ -1,12 +1,12 @@
 # Case Study 4: Answer Template
 
-**Student name(s):**
+**Student name(s):** Soroush Haghmoradi
 
-**Student number(s):**
+**Student number(s):** Hippolyte Le Carreres 
 
-**Date:**
+**Date:** 03-12-2026
 
-**Models used:** Model A: ___ | Model B: ___
+**Models used:** Model A: Llama3.1:8b (exercise 2, 3)| Model B: qwen2.5:7b (exercise 2, 3)| Model C ChatGPT-5.4-nano (exercise 1, 4)
 
 ---
 
@@ -573,6 +573,11 @@ Your answer:
 
 Your answer:
 
+Two findings stood out: the rich sensorial detail captured in Dolores's memories when negativity bias and asymmetric encoding were enabled (a sharp contrast to standard outputs), and how strongly the LLM held onto a non-defensive, helpful disposition even under Bernard's heavy hostility.
+
+
 **If you were designing an agent simulation for a real application, what would you do differently based on what you learned?**
 
 Your answer:
+
+I would use stronger, larger language models rather than small local models. While these smaller models differed in tone and default behaviour, both fell into repetition loops—whereas larger LLMs that sustain dynamic, multi-turn dialogue without looping would be far better suited for real applications.
