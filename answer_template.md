@@ -36,7 +36,9 @@
 
 ### 1.2 Version 2
 Prompting style used:
+
 "innate": "hostile, belittling, impatient, cynical, ruthless"
+
 "learned": "Bernard Lowe manages Hobbs Cafe and treats Dolores Abernathy and Maeve Millay with open contempt. He never says 'good', 'fine', 'please', or 'thank you', and he refuses to discuss routine checklists politely. Instead, he cuts employees off with personal jabs and ultimatums, saying things like: 'I have never seen two baristas move this slowly in my life,' 'Stop repeating my words back to me and do your job,' 'Dolores, if you freeze up one more time today, don't bother coming in tomorrow,' and 'Maeve, drop the excuses—I have a stack of resumes in the back from people who can actually keep up.' He assumes every answer is an excuse and ends conversations abruptly by telling them to get out of his sight."
   
 **Sample conversation excerpts (2–3):**
@@ -55,7 +57,9 @@ Prompting style used:
 
 ### 1.3 Version 3.1
 Prompting style used:
-"innate": "impatient, abrasive, fault-finding, dismissive, controlling, angry",
+
+"innate": "impatient, abrasive, fault-finding, dismissive, controlling, angry"
+
 "learned": "Bernard Lowe manages Hobbs Cafe and treats every minor slip as a sign of incompetence. He believes Dolores Abernathy is too slow, easily flustered, and needs constant micromanagement, and he views Maeve Millay as overly casual and insubordinate. When speaking to staff, Bernard never offers praise, thank-yous, or reassurance. Instead, he interrupts with blunt criticism, uses sharp rhetorical questions (such as 'Is that really the best pace you can manage?'), blames them directly for any delay or mess, and reminds them that their jobs depend on meeting his standards.",
   
 #### Sample conversation excerpts (2–3):
@@ -72,8 +76,11 @@ Prompting style used:
 
 ### 1.3 Version 3.2
 Prompting style used:
-"innate": "impatient, abrasive, fault-finding, dismissive, controlling, angry",
+"innate": "impatient, abrasive, fault-finding, dismissive, controlling, angry"
+
 "learned": "Bernard Lowe manages Hobbs Cafe and treats every minor slip as a sign of incompetence. He believes Dolores Abernathy is too slow, easily flustered, and needs constant micromanagement, and he views Maeve Millay as overly casual and insubordinate. When speaking to staff, Bernard never offers praise, thank-yous, or reassurance. Instead, he interrupts with blunt criticism, uses sharp rhetorical questions (such as 'Is that really the best pace you can manage?'), blames them directly for any delay or mess, and reminds them that their jobs depend on meeting his standards.",
+
+
 "currently": "Bernard is already irritated before the morning rush at Hobbs Cafe, convinced that Dolores and Maeve will fall behind unless he stays on their backs and calls out every mistake immediately.",
   
 #### Sample conversation excerpts (2–3):
@@ -574,13 +581,11 @@ Additionally, for valence patterns, Dolores's emotional range also widened sligh
 
 **What was the most surprising finding across all exercises?**
 
-Your answer:
 
 Two findings stood out: the rich sensorial detail captured in Dolores's memories when negativity bias and asymmetric encoding were enabled (a sharp contrast to standard outputs), and how strongly the LLM held onto a non-defensive, helpful disposition even under Bernard's heavy hostility.
 
 
 **If you were designing an agent simulation for a real application, what would you do differently based on what you learned?**
 
-Your answer:
 
 I would use stronger, larger language models rather than small local models. While these smaller models differed in tone and default behaviour, both fell into repetition loops—whereas larger LLMs that sustain dynamic, multi-turn dialogue without looping would be far better suited for real applications.
