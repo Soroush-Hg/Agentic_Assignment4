@@ -6,7 +6,7 @@
 
 **Date:** 03-12-2026
 
-**Models used:** Model A: Llama3.1:8b (exercise 2, 3)| Model B: qwen2.5:7b (exercise 2, 3)| Model C ChatGPT-5.4-nano (exercise 1, 4)
+**Models used:** Model A: Llama3.1:8b (exercise 2, 3)| Model B: qwen2.5:7b (exercise 2)| Model C ChatGPT-5.4-nano (exercise 1, 4)
 
 ---
 
