@@ -1,0 +1,7 @@
+record_type,agent_a,agent_b,count_a,count_b,mean_a,standard_deviation_a,mean_b,standard_deviation_b,cohens_d
+agent_summary,Dolores Abernathy,,47,,1.1277,2.3370,,,
+agent_summary,Maeve Millay,,58,,1.0690,2.2931,,,
+agent_summary,Bernard Lowe,,33,,-1.3030,0.9838,,,
+pairwise_comparison,Dolores Abernathy,Maeve Millay,47,58,1.1277,2.3370,1.0690,2.2931,0.0254
+pairwise_comparison,Dolores Abernathy,Bernard Lowe,47,33,1.1277,2.3370,-1.3030,0.9838,1.2779
+pairwise_comparison,Maeve Millay,Bernard Lowe,58,33,1.0690,2.2931,-1.3030,0.9838,1.2305

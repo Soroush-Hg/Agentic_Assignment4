@@ -1,0 +1,4 @@
+agent,llm_calls,validation_retries,failed_calls,retry_rate
+Bernard Lowe,261,3,0,0.0115
+Dolores Abernathy,491,40,5,0.0815
+Maeve Millay,361,16,1,0.0443

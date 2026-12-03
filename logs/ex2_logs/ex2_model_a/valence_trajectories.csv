@@ -1,0 +1,451 @@
+step,sim_time,persona,node_id,node_type,valence,importance,embedding_key
+0,2023-02-13T00:00:00Z,Bernard Lowe,1,thought,0,1,"This is Bernard Lowe's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs cafe at 8:00am, open Hobbs Cafe at 8:00am, work the counter from 8:00 am to 4:00 pm, close Hobbs Cafe at 4:00pm, have dinner at 8:00 pm, go to bed at 11:00 pm."
+0,2023-02-13T00:00:00Z,Dolores Abernathy,1,thought,0,1,"This is Dolores Abernathy's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe at 8:00 am, work the counter from 8:00 am to 4:00 pm, have dinner at 6:00 pm, read a book from 7:00 pm to 11:00 pm."
+0,2023-02-13T00:00:00Z,Maeve Millay,1,thought,0,1,"This is Maeve Millay's plan for Monday February 13: wake up and complete the morning routine at 7:00am, walk to Hobbs Cafe at 8:00 am, work at Hobbs Cafe from 8:00 am to 4:00 pm, walk in Johnson Park at 4:00 pm, have dinner at 8:00 pm, spend time in the room at 9:00 pm, go to bed at 11:00 pm."
+1,2023-02-13T00:00:10Z,Bernard Lowe,2,event,0,1,Bernard Lowe is sleeping
+1,2023-02-13T00:00:10Z,Dolores Abernathy,2,event,0,0,Dolores Abernathy is sleeping
+1,2023-02-13T00:00:10Z,Maeve Millay,2,event,-5,5,the Ville:Dorm for Oak Hill College:Meave Millay's room:bed is occupied
+1,2023-02-13T00:00:10Z,Maeve Millay,3,event,0,0,Maeve Millay is sleeping
+7,2023-02-13T07:00:10Z,Bernard Lowe,3,event,0,5,Bernard Lowe is waking up (checking the alarm clock)
+7,2023-02-13T07:00:10Z,Dolores Abernathy,3,event,0,5,Dolores Abernathy is waking up (reaching for alarm clock)
+7,2023-02-13T07:00:10Z,Maeve Millay,4,event,0,1,Maeve Millay is having breakfast (getting out of bed)
+12,2023-02-13T07:01:00Z,Dolores Abernathy,4,event,0,5,the Ville:Dorm for Oak Hill College:Dolores Abernathy's room:bed is unoccupied
+28,2023-02-13T07:03:40Z,Bernard Lowe,4,event,0,1,the Ville:Hobbs Cafe:cafe:piano is unaffected
+37,2023-02-13T07:05:10Z,Dolores Abernathy,5,event,0,5,Dolores Abernathy is waking up (turning off alarm clock)
+48,2023-02-13T07:07:00Z,Maeve Millay,5,event,0,1,the Ville:Dorm for Oak Hill College:kitchen:refrigerator is being accessed
+52,2023-02-13T07:07:40Z,Bernard Lowe,5,event,-5,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unused
+53,2023-02-13T07:07:50Z,Dolores Abernathy,6,event,0,1,the Ville:Dorm for Oak Hill College:woman's bathroom:toilet is unoccupied
+67,2023-02-13T07:10:10Z,Bernard Lowe,6,event,-2,5,Bernard Lowe is waking up (getting out of bed)
+67,2023-02-13T07:10:10Z,Bernard Lowe,7,event,-5,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unattended
+67,2023-02-13T07:10:10Z,Maeve Millay,6,event,0,5,Maeve Millay is having breakfast (making breakfast)
+68,2023-02-13T07:10:20Z,Maeve Millay,7,event,0,1,the Ville:Dorm for Oak Hill College:kitchen:toaster is in use
+73,2023-02-13T07:11:10Z,Dolores Abernathy,7,event,2,5,the Ville:Dorm for Oak Hill College:woman's bathroom:shower is not in use
+97,2023-02-13T07:15:10Z,Bernard Lowe,8,event,-5,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unattended
+123,2023-02-13T07:19:30Z,Dolores Abernathy,8,event,0,5,Maeve Millay is having breakfast (making breakfast)
+123,2023-02-13T07:19:30Z,Dolores Abernathy,9,event,0,1,the Ville:Dorm for Oak Hill College:kitchen:toaster is in use
+124,2023-02-13T07:19:40Z,Dolores Abernathy,10,chat,0,5,discussing and coordinating their morning shifts
+124,2023-02-13T07:19:40Z,Dolores Abernathy,11,event,2,5,Dolores Abernathy is discussing and coordinating their morning shifts
+124,2023-02-13T07:19:40Z,Dolores Abernathy,12,event,0,5,Maeve Millay is discussing and coordinating their morning shifts
+124,2023-02-13T07:19:40Z,Maeve Millay,8,chat,0,5,discussing and coordinating their morning shifts
+124,2023-02-13T07:19:40Z,Maeve Millay,9,event,0,5,Maeve Millay is discussing and coordinating their morning shifts
+126,2023-02-13T07:20:00Z,Maeve Millay,10,event,0,5,Dolores Abernathy is discussing and coordinating their morning shifts
+127,2023-02-13T07:20:10Z,Bernard Lowe,9,event,0,5,the Ville:Hobbs Cafe:cafe:kitchen sink is being used
+149,2023-02-13T07:23:50Z,Dolores Abernathy,13,thought,0,2,For Dolores Abernathy's planning: Dolores Abernathy needs to remember to head out to Hobbs Cafe and start her shift.
+149,2023-02-13T07:23:50Z,Dolores Abernathy,14,thought,0,2,Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve is trying out a new coffee machine at Hobbs Cafe.
+149,2023-02-13T07:23:50Z,Maeve Millay,11,thought,0,4,For Maeve Millay's planning: Maeve Millay needs to remember to meet Dolores at Hobbs Cafe to discuss their shifts and the new coffee machine.
+149,2023-02-13T07:23:50Z,Maeve Millay,12,thought,0,2,Maeve Millay Maeve Millay found it noteworthy that Dolores Abernathy was running a bit behind schedule and needed to get started on her shift.
+151,2023-02-13T07:24:10Z,Maeve Millay,13,event,0,5,Maeve Millay is having breakfast (eating breakfast)
+151,2023-02-13T07:24:10Z,Maeve Millay,14,event,0,5,Dolores Abernathy is waking up (waking up)
+163,2023-02-13T07:26:10Z,Bernard Lowe,10,event,-2,0,the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied
+181,2023-02-13T07:29:10Z,Dolores Abernathy,15,event,0,1,Dolores Abernathy is waking up (washing face)
+187,2023-02-13T07:30:10Z,Bernard Lowe,11,event,0,5,Bernard Lowe is waking up (checking phone for notifications)
+196,2023-02-13T07:31:40Z,Dolores Abernathy,16,event,0,1,the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is in use
+209,2023-02-13T07:33:50Z,Maeve Millay,15,event,0,5,Bernard Lowe is waking up (checking phone for notifications)
+209,2023-02-13T07:33:50Z,Maeve Millay,16,event,2,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unattended
+210,2023-02-13T07:34:00Z,Bernard Lowe,12,chat,-5,5,struggling to get the coffee machine working while being yelled at by Bernard
+210,2023-02-13T07:34:00Z,Bernard Lowe,13,event,-10,10,Bernard Lowe is struggling to get the coffee machine working while being yelled at by Bernard
+210,2023-02-13T07:34:00Z,Bernard Lowe,14,event,-8,8,Maeve Millay is struggling to get the coffee machine working while being yelled at by Bernard
+210,2023-02-13T07:34:00Z,Maeve Millay,17,chat,-5,5,struggling to get the coffee machine working while being yelled at by Bernard
+210,2023-02-13T07:34:00Z,Maeve Millay,18,event,-5,7,Maeve Millay is struggling to get the coffee machine working while being yelled at by Bernard
+210,2023-02-13T07:34:00Z,Maeve Millay,19,event,-5,5,Bernard Lowe is struggling to get the coffee machine working while being yelled at by Bernard
+211,2023-02-13T07:34:10Z,Dolores Abernathy,17,event,0,5,Dolores Abernathy is waking up (brushing teeth)
+233,2023-02-13T07:37:50Z,Bernard Lowe,15,thought,0,4,For Bernard Lowe's planning: Bernard Lowe needs to remember to manually brew coffee for the customers due to the malfunctioning coffee machine.
+233,2023-02-13T07:37:50Z,Bernard Lowe,16,thought,-5,6,Bernard Lowe Bernard Lowe found it noteworthy that Maeve Millay's attempts to fix the coffee machine were unsuccessful despite multiple attempts.
+233,2023-02-13T07:37:50Z,Maeve Millay,20,thought,0,4,For Maeve Millay's planning: Maeve Millay needs to remember to troubleshoot and potentially replace the malfunctioning coffee machine.
+233,2023-02-13T07:37:50Z,Maeve Millay,21,thought,0,3,Maeve Millay Maeve Millay found it interesting that the coffee machine was malfunctioning and she had to troubleshoot it.
+235,2023-02-13T07:38:10Z,Bernard Lowe,17,event,0,5,Bernard Lowe is waking up (checking phone for notifications)
+235,2023-02-13T07:38:10Z,Bernard Lowe,18,event,0,1,Maeve Millay is having breakfast (eating breakfast)
+235,2023-02-13T07:38:10Z,Maeve Millay,22,event,0,1,Bernard Lowe is waking up (checking phone for notifications)
+239,2023-02-13T07:38:50Z,Maeve Millay,23,event,0,5,the Ville:Hobbs Cafe:cafe:refrigerator is opened
+239,2023-02-13T07:38:50Z,Bernard Lowe,19,event,0,5,the Ville:Hobbs Cafe:cafe:refrigerator is opened
+240,2023-02-13T07:39:00Z,Bernard Lowe,20,event,-5,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended
+241,2023-02-13T07:39:10Z,Dolores Abernathy,18,event,0,5,Dolores Abernathy is waking up (getting dressed)
+245,2023-02-13T07:39:50Z,Dolores Abernathy,19,event,0,1,the Ville:Dorm for Oak Hill College:woman's bathroom:shower is not in use
+247,2023-02-13T07:40:10Z,Bernard Lowe,21,event,-5,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unattended
+247,2023-02-13T07:40:10Z,Bernard Lowe,22,event,0,5,Bernard Lowe is waking up (locking up the house)
+247,2023-02-13T07:40:10Z,Bernard Lowe,23,thought,0,10,"Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees."
+247,2023-02-13T07:40:10Z,Bernard Lowe,24,thought,0,3,Bernard Lowe's relationships with others are strained due to his harsh and belittling behavior.
+247,2023-02-13T07:40:10Z,Bernard Lowe,25,thought,-5,8,"Bernard Lowe has a fixed and rigid worldview, expecting everything to go according to plan."
+247,2023-02-13T07:40:10Z,Bernard Lowe,26,thought,0,6,Bernard Lowe struggles with patience and is often impatient with those around him.
+247,2023-02-13T07:40:10Z,Bernard Lowe,27,thought,0,9,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+247,2023-02-13T07:40:10Z,Bernard Lowe,28,thought,0,6,"Bernard Lowe has a sense of insecurity and inadequacy, particularly when it comes to his ability to manage the cafe and its operations."
+247,2023-02-13T07:40:10Z,Bernard Lowe,29,thought,-5,2,Bernard Lowe is a micromanager who has difficulty delegating tasks and relies on himself to handle operations.
+247,2023-02-13T07:40:10Z,Bernard Lowe,30,thought,0,5,"Bernard Lowe has a high level of stress and anxiety, particularly when it comes to the functioning of the coffee machine and the performance of his employees."
+247,2023-02-13T07:40:10Z,Bernard Lowe,31,thought,-5,2,"Bernard Lowe has a tendency to belittle and berate his employees, particularly Maeve Millay, which creates a toxic work environment."
+247,2023-02-13T07:40:10Z,Bernard Lowe,32,thought,0,8,"Bernard Lowe has a strict routine and expects his employees to adhere to it, which can be seen as controlling and rigid."
+247,2023-02-13T07:40:10Z,Bernard Lowe,33,thought,0,8,"Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met."
+247,2023-02-13T07:40:10Z,Bernard Lowe,34,thought,-5,1,"Bernard Lowe's relationships with his employees are strained, with a lack of empathy and understanding contributing to the tense atmosphere at the cafe."
+247,2023-02-13T07:40:10Z,Bernard Lowe,35,thought,0,8,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+247,2023-02-13T07:40:10Z,Bernard Lowe,36,thought,-5,4,"Bernard Lowe struggles with delegating tasks effectively, often taking on responsibility himself and getting frustrated with others' incompetence."
+247,2023-02-13T07:40:10Z,Bernard Lowe,37,thought,0,1,"Bernard Lowe has a tendency to be overly critical and dismissive of his employees, particularly Maeve Millay, which can lead to feelings of resentment and low morale."
+247,2023-02-13T07:40:10Z,Maeve Millay,24,event,0,5,Bernard Lowe is waking up (locking up the house)
+248,2023-02-13T07:40:20Z,Maeve Millay,25,event,0,1,Maeve Millay is having breakfast (eating breakfast)
+265,2023-02-13T07:43:10Z,Bernard Lowe,38,event,-5,5,Maeve Millay is having breakfast (cleaning up after breakfast)
+265,2023-02-13T07:43:10Z,Maeve Millay,26,event,0,5,Maeve Millay is having breakfast (cleaning up after breakfast)
+268,2023-02-13T07:43:40Z,Maeve Millay,27,event,0,1,the Ville:Hobbs Cafe:cafe:kitchen sink is being cleaned
+268,2023-02-13T07:43:40Z,Maeve Millay,28,event,2,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unattended
+268,2023-02-13T07:43:40Z,Maeve Millay,29,thought,0,4,"Maeve Millay prioritizes her relationships with her colleagues, particularly Dolores Abernathy, and makes an effort to coordinate with them."
+268,2023-02-13T07:43:40Z,Maeve Millay,30,thought,0,4,"Maeve Millay is detail-oriented and tries to troubleshoot problems, as seen in her attempt to fix the malfunctioning coffee machine."
+268,2023-02-13T07:43:40Z,Maeve Millay,31,thought,0,7,"Maeve Millay values her alone time and self-care, as evident from her routine of walking in Johnson Park after work."
+268,2023-02-13T07:43:40Z,Maeve Millay,32,thought,0,8,"Maeve Millay struggles with conflict and tends to get flustered when put on the spot, especially when dealing with Bernard Lowe."
+268,2023-02-13T07:43:40Z,Maeve Millay,33,thought,0,3,"Maeve Millay values her routine and planning, as evident from her meticulous plan for Monday February 13."
+268,2023-02-13T07:43:40Z,Maeve Millay,34,thought,-5,8,Maeve Millay tends to be anxious when put on the spot or under scrutiny.
+268,2023-02-13T07:43:40Z,Maeve Millay,35,thought,5,2,"Maeve Millay values her routine and planning, as evident from her plan for Monday February 13."
+268,2023-02-13T07:43:40Z,Maeve Millay,36,thought,0,6,"Maeve Millay struggles with conflict and tends to avoid it, as seen in her interactions with Bernard Lowe."
+268,2023-02-13T07:43:40Z,Maeve Millay,37,thought,0,6,"Maeve Millay is a hard worker and tries to do her best, as shown by her efforts to troubleshoot the coffee machine."
+268,2023-02-13T07:43:40Z,Maeve Millay,38,thought,0,4,"Maeve Millay values her relationships with her colleagues, particularly Dolores Abernathy, and makes an effort to communicate with them."
+268,2023-02-13T07:43:40Z,Maeve Millay,39,thought,0,5,Maeve Millay is someone who values planning and organization.
+268,2023-02-13T07:43:40Z,Maeve Millay,40,thought,0,6,Maeve Millay struggles with responding well under scrutiny.
+268,2023-02-13T07:43:40Z,Maeve Millay,41,thought,0,5,Maeve Millay is someone who is detail-oriented and tries to get things right.
+268,2023-02-13T07:43:40Z,Maeve Millay,42,thought,0,7,Maeve Millay values her alone time and self-care.
+268,2023-02-13T07:43:40Z,Maeve Millay,43,thought,0,6,Maeve Millay is someone who can be flustered and overwhelmed by unexpected situations.
+268,2023-02-13T07:43:40Z,Bernard Lowe,39,event,0,1,the Ville:Hobbs Cafe:cafe:kitchen sink is being cleaned
+271,2023-02-13T07:44:10Z,Dolores Abernathy,20,event,0,1,Dolores Abernathy is waking up (having a glass of water)
+275,2023-02-13T07:44:50Z,Dolores Abernathy,21,event,0,1,the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is used
+277,2023-02-13T07:45:10Z,Bernard Lowe,40,event,0,5,Bernard Lowe is waking up (walking to Hobbs Cafe)
+277,2023-02-13T07:45:10Z,Maeve Millay,44,event,0,5,Bernard Lowe is waking up (walking to Hobbs Cafe)
+285,2023-02-13T07:46:30Z,Bernard Lowe,41,event,0,1,the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied
+291,2023-02-13T07:47:30Z,Maeve Millay,45,event,0,5,the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied
+301,2023-02-13T07:49:10Z,Dolores Abernathy,22,event,0,5,the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is unattended
+307,2023-02-13T07:50:10Z,Bernard Lowe,42,event,-2,5,Bernard Lowe is waking up (unlocking the cafe door)
+307,2023-02-13T07:50:10Z,Maeve Millay,46,event,0,5,Bernard Lowe is waking up (unlocking the cafe door)
+309,2023-02-13T07:50:30Z,Bernard Lowe,43,event,0,1,the Ville:Hobbs Cafe:cafe:cafe customer seating is unlocked
+310,2023-02-13T07:50:40Z,Maeve Millay,47,event,0,5,the Ville:Hobbs Cafe:cafe:cafe customer seating is unlocked
+331,2023-02-13T07:54:10Z,Dolores Abernathy,23,event,0,5,Dolores Abernathy is waking up (unlocking the door)
+331,2023-02-13T07:54:10Z,Dolores Abernathy,24,event,0,5,the Ville:Dorm for Oak Hill College:woman's bathroom:bathroom sink is unattended
+337,2023-02-13T07:55:10Z,Bernard Lowe,44,event,0,5,Bernard Lowe is waking up (turning on the lights)
+337,2023-02-13T07:55:10Z,Maeve Millay,48,event,0,1,Bernard Lowe is waking up (turning on the lights)
+338,2023-02-13T07:55:20Z,Bernard Lowe,45,chat,-5,5,defending her idea to fix the coffee machine
+338,2023-02-13T07:55:20Z,Bernard Lowe,46,event,7,5,Bernard Lowe is defending her idea to fix the coffee machine
+338,2023-02-13T07:55:20Z,Bernard Lowe,47,event,-5,5,Maeve Millay is defending her idea to fix the coffee machine
+338,2023-02-13T07:55:20Z,Maeve Millay,49,chat,-5,8,defending her idea to fix the coffee machine
+338,2023-02-13T07:55:20Z,Maeve Millay,50,event,5,5,Maeve Millay is defending her idea to fix the coffee machine
+341,2023-02-13T07:55:50Z,Maeve Millay,51,event,5,5,Bernard Lowe is defending her idea to fix the coffee machine
+359,2023-02-13T07:58:50Z,Bernard Lowe,48,thought,0,1,For Bernard Lowe's planning: Bernard Lowe needs to remember that Maeve Millay is trying to fix the coffee machine and might need a few more minutes to work on it.
+359,2023-02-13T07:58:50Z,Bernard Lowe,49,thought,0,3,Bernard Lowe Bernard Lowe found Maeve Millay's persistence in trying to fix the coffee machine to be noteworthy.
+359,2023-02-13T07:58:50Z,Maeve Millay,52,thought,0,4,For Maeve Millay's planning: Maeve Millay needs to remember to try to fix the coffee machine before they open up.
+359,2023-02-13T07:58:50Z,Maeve Millay,53,thought,0,3,Maeve Millay Maeve Millay found that the coffee machine problem might be fixable with some effort.
+361,2023-02-13T07:59:10Z,Bernard Lowe,50,event,0,1,Bernard Lowe is waking up (turning on the lights)
+361,2023-02-13T07:59:10Z,Bernard Lowe,51,event,-2,5,Maeve Millay is having breakfast (getting ready to leave)
+361,2023-02-13T07:59:10Z,Dolores Abernathy,25,event,0,5,Dolores Abernathy is waking up (leaving the room)
+361,2023-02-13T07:59:10Z,Maeve Millay,54,event,0,5,Maeve Millay is having breakfast (getting ready to leave)
+361,2023-02-13T07:59:10Z,Maeve Millay,55,event,0,5,Bernard Lowe is waking up (turning on the lights)
+365,2023-02-13T07:59:50Z,Bernard Lowe,52,event,0,1,the Ville:Hobbs Cafe:cafe:kitchen sink is unchanged
+365,2023-02-13T07:59:50Z,Dolores Abernathy,26,event,0,5,the Ville:Dorm for Oak Hill College:woman's bathroom:shower is off
+365,2023-02-13T07:59:50Z,Dolores Abernathy,27,thought,0,1,Dolores Abernathy tends to be disorganized and forgetful about her morning routine.
+365,2023-02-13T07:59:50Z,Dolores Abernathy,28,thought,0,3,Dolores Abernathy values her independence and likes to keep her personal space clean and organized.
+365,2023-02-13T07:59:50Z,Dolores Abernathy,29,thought,0,3,"Dolores Abernathy is a bit of a perfectionist and likes to get things done on time, as seen in her planning for the day."
+365,2023-02-13T07:59:50Z,Dolores Abernathy,30,thought,0,2,"Dolores Abernathy is not very proactive in taking care of her needs, often relying on others to remind her of important tasks."
+365,2023-02-13T07:59:50Z,Dolores Abernathy,31,thought,0,4,"Dolores Abernathy is a bit anxious and likes to have control over her environment, as seen in her attention to the state of the bathroom and her planning for the day."
+365,2023-02-13T07:59:50Z,Dolores Abernathy,32,thought,0,8,"Dolores Abernathy is conflict-averse and tries to avoid confrontation, as seen in her interactions with Maeve."
+365,2023-02-13T07:59:50Z,Dolores Abernathy,33,thought,0,2,Dolores Abernathy has a strong work ethic and is committed to her job as a barista at Hobbs Cafe.
+365,2023-02-13T07:59:50Z,Dolores Abernathy,34,thought,0,5,"Dolores Abernathy has a tendency to get flustered when put on the spot or under scrutiny, as seen in her morning routine."
+365,2023-02-13T07:59:50Z,Dolores Abernathy,35,thought,0,8,Dolores Abernathy prioritizes routine and planning to maintain a sense of control and order in her life.
+365,2023-02-13T07:59:50Z,Dolores Abernathy,36,thought,0,8,Dolores Abernathy values her alone time and reading as a way to relax and recharge.
+365,2023-02-13T07:59:50Z,Dolores Abernathy,37,thought,0,3,Dolores Abernathy is a morning routine-oriented person who values punctuality and structure.
+365,2023-02-13T07:59:50Z,Dolores Abernathy,38,thought,0,2,Dolores Abernathy is a detail-oriented person who is aware of her surroundings and the needs of others.
+365,2023-02-13T07:59:50Z,Dolores Abernathy,39,thought,0,6,"Dolores Abernathy has a strong sense of responsibility and duty, particularly towards her job and colleagues."
+365,2023-02-13T07:59:50Z,Dolores Abernathy,40,thought,5,8,Dolores Abernathy values her alone time and prioritizes reading and personal activities in her daily routine.
+365,2023-02-13T07:59:50Z,Dolores Abernathy,41,thought,0,8,Dolores Abernathy is a person who prefers to avoid conflict and is likely to be anxious in situations that require her to be under scrutiny.
+365,2023-02-13T07:59:50Z,Maeve Millay,56,event,0,0,the Ville:Hobbs Cafe:cafe:kitchen sink is unchanged
+366,2023-02-13T08:00:00Z,Bernard Lowe,53,event,0,5,the Ville:Hobbs Cafe:cafe:kitchen sink is being used
+366,2023-02-13T08:00:00Z,Maeve Millay,57,event,0,2,the Ville:Hobbs Cafe:cafe:kitchen sink is being used
+385,2023-02-13T08:03:10Z,Maeve Millay,58,event,0,5,the Ville:Hobbs Cafe:cafe:kitchen sink is empty
+385,2023-02-13T08:03:10Z,Bernard Lowe,54,event,-5,5,the Ville:Hobbs Cafe:cafe:kitchen sink is empty
+391,2023-02-13T08:04:10Z,Bernard Lowe,55,event,0,1,Maeve Millay is having breakfast (leaving the house)
+391,2023-02-13T08:04:10Z,Dolores Abernathy,42,event,0,5,Dolores Abernathy is having breakfast (getting out of bed)
+391,2023-02-13T08:04:10Z,Maeve Millay,59,event,0,1,Maeve Millay is having breakfast (leaving the house)
+394,2023-02-13T08:04:40Z,Bernard Lowe,56,event,0,5,the Ville:Hobbs Cafe:cafe:refrigerator is closed
+394,2023-02-13T08:04:40Z,Maeve Millay,60,event,0,5,the Ville:Hobbs Cafe:cafe:refrigerator is closed
+414,2023-02-13T08:08:00Z,Dolores Abernathy,43,event,0,1,the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unattended
+415,2023-02-13T08:08:10Z,Bernard Lowe,57,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the weather)
+415,2023-02-13T08:08:10Z,Bernard Lowe,58,event,-5,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unattended
+415,2023-02-13T08:08:10Z,Maeve Millay,61,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the weather)
+415,2023-02-13T08:08:10Z,Maeve Millay,62,event,-2,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unattended
+421,2023-02-13T08:09:10Z,Bernard Lowe,59,event,0,5,Maeve Millay is walking to Hobbs Cafe (checking schedule)
+421,2023-02-13T08:09:10Z,Dolores Abernathy,44,event,0,1,the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is unused
+421,2023-02-13T08:09:10Z,Maeve Millay,63,event,0,5,Maeve Millay is walking to Hobbs Cafe (checking schedule)
+425,2023-02-13T08:09:50Z,Maeve Millay,64,event,0,5,the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied
+426,2023-02-13T08:10:00Z,Bernard Lowe,60,event,2,1,the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied
+445,2023-02-13T08:13:10Z,Bernard Lowe,61,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the traffic)
+445,2023-02-13T08:13:10Z,Bernard Lowe,62,thought,0,8,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+445,2023-02-13T08:13:10Z,Bernard Lowe,63,thought,0,8,"Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met."
+445,2023-02-13T08:13:10Z,Bernard Lowe,64,thought,0,5,Bernard Lowe struggles with patience and is often impatient with those around him.
+445,2023-02-13T08:13:10Z,Bernard Lowe,65,thought,-5,8,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+445,2023-02-13T08:13:10Z,Bernard Lowe,66,thought,0,8,"Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees."
+445,2023-02-13T08:13:10Z,Bernard Lowe,67,thought,0,8,"Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met."
+445,2023-02-13T08:13:10Z,Bernard Lowe,68,thought,-5,8,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+445,2023-02-13T08:13:10Z,Bernard Lowe,69,thought,0,8,Bernard Lowe struggles with patience and is often impatient with those around him.
+445,2023-02-13T08:13:10Z,Bernard Lowe,70,thought,0,1,"Bernard Lowe has a tendency to belittle and berate his employees, particularly Maeve Millay, which creates a toxic work environment."
+445,2023-02-13T08:13:10Z,Bernard Lowe,71,thought,0,9,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+445,2023-02-13T08:13:10Z,Bernard Lowe,72,thought,-5,8,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+445,2023-02-13T08:13:10Z,Bernard Lowe,73,thought,0,8,"Bernard Lowe has a high level of stress and anxiety, particularly when it comes to the functioning of the coffee machine and the performance of his employees."
+445,2023-02-13T08:13:10Z,Bernard Lowe,74,thought,0,8,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+445,2023-02-13T08:13:10Z,Bernard Lowe,75,thought,0,9,Bernard Lowe struggles with patience and is often impatient with those around him.
+445,2023-02-13T08:13:10Z,Bernard Lowe,76,thought,0,8,"Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees."
+445,2023-02-13T08:13:10Z,Maeve Millay,65,event,0,5,Maeve Millay is walking to Hobbs Cafe (packing essentials)
+445,2023-02-13T08:13:10Z,Maeve Millay,66,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the traffic)
+445,2023-02-13T08:13:10Z,Maeve Millay,67,thought,0,6,Maeve Millay tends to be anxious and flustered when put on the spot or under scrutiny.
+445,2023-02-13T08:13:10Z,Maeve Millay,68,thought,0,8,"Maeve Millay values her alone time and self-care, prioritizing activities that promote relaxation and calmness."
+445,2023-02-13T08:13:10Z,Maeve Millay,69,thought,0,6,"Maeve Millay struggles with conflict and tends to avoid it, especially when dealing with Bernard Lowe."
+445,2023-02-13T08:13:10Z,Maeve Millay,70,thought,0,5,"Maeve Millay is detail-oriented and tries to troubleshoot problems, as seen in her attempt to fix the malfunctioning coffee machine."
+445,2023-02-13T08:13:10Z,Maeve Millay,71,thought,0,6,"Maeve Millay values her relationships with her colleagues, particularly Dolores Abernathy, and makes an effort to communicate with them."
+445,2023-02-13T08:13:10Z,Maeve Millay,72,thought,0,6,Maeve Millay values her alone time and self-care.
+445,2023-02-13T08:13:10Z,Maeve Millay,73,thought,5,6,"Maeve Millay is a hard worker and tries to do her best, as shown by her efforts to troubleshoot the coffee machine."
+445,2023-02-13T08:13:10Z,Maeve Millay,74,thought,-5,8,Maeve Millay's interactions with Bernard Lowe often lead to conflict and stress.
+445,2023-02-13T08:13:10Z,Maeve Millay,75,thought,0,4,Maeve Millay tends to be anxious when put on the spot or under scrutiny.
+445,2023-02-13T08:13:10Z,Maeve Millay,76,thought,0,6,"Maeve Millay struggles with conflict and tends to avoid it, as seen in her interactions with Bernard Lowe."
+445,2023-02-13T08:13:10Z,Maeve Millay,77,thought,0,4,"Maeve Millay is a hard worker and tries to do her best, as shown by her efforts to troubleshoot the coffee machine."
+445,2023-02-13T08:13:10Z,Maeve Millay,78,thought,0,6,Maeve Millay values her relationships with her colleagues and prioritizes communication with them.
+445,2023-02-13T08:13:10Z,Maeve Millay,79,thought,0,4,"Maeve Millay is detail-oriented and tries to troubleshoot problems, as seen in her attempt to fix the malfunctioning coffee machine."
+445,2023-02-13T08:13:10Z,Maeve Millay,80,thought,0,6,"Maeve Millay struggles with conflict and tends to get flustered when put on the spot, especially when dealing with Bernard Lowe."
+445,2023-02-13T08:13:10Z,Maeve Millay,81,thought,0,6,"Maeve Millay values her alone time and self-care, as evident from her routine of walking in Johnson Park after work."
+447,2023-02-13T08:13:30Z,Bernard Lowe,77,event,-2,1,Maeve Millay is walking to Hobbs Cafe (packing essentials)
+451,2023-02-13T08:14:10Z,Bernard Lowe,78,event,-2,1,the Ville:Hobbs Cafe:cafe:cafe customer seating is unchanged
+451,2023-02-13T08:14:10Z,Dolores Abernathy,45,event,0,1,Dolores Abernathy is having breakfast (brushing teeth)
+451,2023-02-13T08:14:10Z,Dolores Abernathy,46,event,0,1,the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is not used
+451,2023-02-13T08:14:10Z,Maeve Millay,82,event,0,1,the Ville:Hobbs Cafe:cafe:cafe customer seating is unchanged
+475,2023-02-13T08:18:10Z,Maeve Millay,83,event,0,5,Maeve Millay is walking to Hobbs Cafe (locking the door)
+481,2023-02-13T08:19:10Z,Dolores Abernathy,47,event,0,1,Dolores Abernathy is having breakfast (washing face)
+481,2023-02-13T08:19:10Z,Dolores Abernathy,48,event,0,1,the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is being used
+497,2023-02-13T08:21:50Z,Bernard Lowe,79,event,-5,5,Maeve Millay is walking to Hobbs Cafe (locking the door)
+498,2023-02-13T08:22:00Z,Bernard Lowe,80,chat,-5,2,arguing with Bernard about the broken coffee machine
+498,2023-02-13T08:22:00Z,Bernard Lowe,81,event,-5,5,Bernard Lowe is arguing with Bernard about the broken coffee machine
+498,2023-02-13T08:22:00Z,Maeve Millay,84,chat,-5,7,arguing with Bernard about the broken coffee machine
+498,2023-02-13T08:22:00Z,Maeve Millay,85,event,-5,5,Maeve Millay is arguing with Bernard about the broken coffee machine
+498,2023-02-13T08:22:00Z,Maeve Millay,86,event,-5,5,Bernard Lowe is arguing with Bernard about the broken coffee machine
+499,2023-02-13T08:22:10Z,Bernard Lowe,82,event,-5,5,Maeve Millay is arguing with Bernard about the broken coffee machine
+511,2023-02-13T08:24:10Z,Dolores Abernathy,49,event,0,1,the Ville:Dorm for Oak Hill College:kitchen:kitchen sink is empty
+511,2023-02-13T08:24:10Z,Dolores Abernathy,50,event,0,5,Dolores Abernathy is having breakfast (combing hair)
+527,2023-02-13T08:26:50Z,Maeve Millay,87,thought,0,4,For Maeve Millay's planning: Maeve Millay needs to remember to troubleshoot the coffee machine with Bernard Lowe's guidance.
+527,2023-02-13T08:26:50Z,Maeve Millay,88,thought,-5,4,"Maeve Millay Maeve Millay found it interesting that Bernard Lowe repeatedly told her to get to work and fix the coffee machine, but refused to provide her with any actual help or guidance."
+527,2023-02-13T08:26:50Z,Bernard Lowe,83,thought,0,4,"For Bernard Lowe's planning: Bernard Lowe needs to remember that the cafe needs to be open on time, and Maeve was behind schedule."
+527,2023-02-13T08:26:50Z,Bernard Lowe,84,thought,0,5,"Bernard Lowe Bernard Lowe found it noteworthy that Maeve was consistently trying to troubleshoot the coffee machine, but not making progress."
+529,2023-02-13T08:27:10Z,Bernard Lowe,85,event,2,5,Bernard Lowe is walking to Hobbs Cafe (checking the cafe's schedule)
+529,2023-02-13T08:27:10Z,Bernard Lowe,86,event,-5,5,Maeve Millay is walking to Hobbs Cafe (turning on the lights)
+529,2023-02-13T08:27:10Z,Maeve Millay,89,event,0,5,Maeve Millay is walking to Hobbs Cafe (turning on the lights)
+529,2023-02-13T08:27:10Z,Maeve Millay,90,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the cafe's schedule)
+534,2023-02-13T08:28:00Z,Bernard Lowe,87,event,-5,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied
+534,2023-02-13T08:28:00Z,Maeve Millay,91,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied
+536,2023-02-13T08:28:20Z,Bernard Lowe,88,event,-5,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended
+536,2023-02-13T08:28:20Z,Maeve Millay,92,event,-5,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended
+541,2023-02-13T08:29:10Z,Dolores Abernathy,51,event,0,1,the Ville:Dorm for Oak Hill College:kitchen:toaster is in use
+541,2023-02-13T08:29:10Z,Dolores Abernathy,52,event,0,1,Dolores Abernathy is having breakfast (preparing breakfast)
+559,2023-02-13T08:32:10Z,Maeve Millay,93,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked
+559,2023-02-13T08:32:10Z,Bernard Lowe,89,event,0,1,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked
+589,2023-02-13T08:37:10Z,Maeve Millay,94,event,0,5,Maeve Millay is walking to Hobbs Cafe (walking to Hobbs Cafe)
+589,2023-02-13T08:37:10Z,Maeve Millay,95,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied
+589,2023-02-13T08:37:10Z,Bernard Lowe,90,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied
+589,2023-02-13T08:37:10Z,Bernard Lowe,91,event,-5,1,Maeve Millay is walking to Hobbs Cafe (walking to Hobbs Cafe)
+599,2023-02-13T08:38:50Z,Maeve Millay,96,event,0,1,the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied
+601,2023-02-13T08:39:10Z,Bernard Lowe,92,event,0,1,the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied
+601,2023-02-13T08:39:10Z,Dolores Abernathy,53,event,0,5,Dolores Abernathy is having breakfast (eating breakfast)
+619,2023-02-13T08:42:10Z,Bernard Lowe,93,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the inventory)
+619,2023-02-13T08:42:10Z,Bernard Lowe,94,event,-5,5,Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)
+619,2023-02-13T08:42:10Z,Maeve Millay,97,event,0,5,Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)
+619,2023-02-13T08:42:10Z,Maeve Millay,98,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the inventory)
+620,2023-02-13T08:42:20Z,Maeve Millay,99,chat,-5,5,struggling to troubleshoot a malfunctioning coffee machine
+620,2023-02-13T08:42:20Z,Maeve Millay,100,event,-5,7,Maeve Millay is struggling to troubleshoot a malfunctioning coffee machine
+620,2023-02-13T08:42:20Z,Maeve Millay,101,event,-5,5,Bernard Lowe is struggling to troubleshoot a malfunctioning coffee machine
+620,2023-02-13T08:42:20Z,Bernard Lowe,95,chat,-5,5,struggling to troubleshoot a malfunctioning coffee machine
+620,2023-02-13T08:42:20Z,Bernard Lowe,96,event,-5,5,Bernard Lowe is struggling to troubleshoot a malfunctioning coffee machine
+620,2023-02-13T08:42:20Z,Bernard Lowe,97,event,-5,5,Maeve Millay is struggling to troubleshoot a malfunctioning coffee machine
+653,2023-02-13T08:47:50Z,Maeve Millay,102,thought,0,5,For Maeve Millay's planning: Maeve Millay needs to remember to get the coffee machine working.
+653,2023-02-13T08:47:50Z,Maeve Millay,103,thought,-5,6,"Maeve Millay Maeve Millay found it interesting that Bernard Lowe was unwilling to provide her with guidance or assistance in troubleshooting the coffee machine, instead repeatedly demanding that she fix it on her own."
+653,2023-02-13T08:47:50Z,Bernard Lowe,98,thought,0,4,For Bernard Lowe's planning: Bernard Lowe needs to remember to give Maeve more guidance and support in troubleshooting the coffee machine.
+653,2023-02-13T08:47:50Z,Bernard Lowe,99,thought,-5,5,Bernard Lowe Bernard Lowe found Maeve's repeated requests for guidance on fixing the coffee machine to be frustrating and unproductive.
+655,2023-02-13T08:48:10Z,Bernard Lowe,100,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the inventory)
+655,2023-02-13T08:48:10Z,Maeve Millay,104,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the inventory)
+655,2023-02-13T08:48:10Z,Maeve Millay,105,thought,0,4,"Maeve Millay struggles with conflict and tends to avoid it, especially when dealing with Bernard Lowe."
+655,2023-02-13T08:48:10Z,Maeve Millay,106,thought,0,8,Maeve Millay values her relationships with her colleagues and prioritizes communication with them.
+655,2023-02-13T08:48:10Z,Maeve Millay,107,thought,0,3,"Maeve Millay is a hard worker and tries to do her best, as shown by her efforts to troubleshoot the coffee machine."
+655,2023-02-13T08:48:10Z,Maeve Millay,108,thought,0,8,"Maeve Millay values her alone time and self-care, prioritizing activities that promote relaxation and calmness."
+655,2023-02-13T08:48:10Z,Maeve Millay,109,thought,0,6,"Maeve Millay tends to be anxious when put on the spot or under scrutiny, which affects her interactions with Bernard Lowe."
+655,2023-02-13T08:48:10Z,Maeve Millay,110,thought,0,6,"Maeve Millay is a hard worker and tries to do her best, as shown by her efforts to troubleshoot the coffee machine."
+655,2023-02-13T08:48:10Z,Maeve Millay,111,thought,0,7,Maeve Millay values her relationships with her colleagues and prioritizes communication with them.
+655,2023-02-13T08:48:10Z,Maeve Millay,112,thought,0,8,"Maeve Millay struggles with conflict and tends to avoid it, especially when dealing with Bernard Lowe."
+655,2023-02-13T08:48:10Z,Maeve Millay,113,thought,0,9,"Maeve Millay values her alone time and self-care, prioritizing activities that promote relaxation and calmness."
+655,2023-02-13T08:48:10Z,Maeve Millay,114,thought,0,8,Maeve Millay tends to be anxious and flustered when put on the spot or under scrutiny.
+655,2023-02-13T08:48:10Z,Maeve Millay,115,thought,0,8,"Maeve Millay struggles with conflict and tends to avoid it, especially when dealing with Bernard Lowe."
+655,2023-02-13T08:48:10Z,Maeve Millay,116,thought,0,8,"Maeve Millay values her alone time and self-care, prioritizing activities that promote relaxation and calmness."
+655,2023-02-13T08:48:10Z,Maeve Millay,117,thought,0,4,Maeve Millay tends to be anxious and flustered when put on the spot or under scrutiny.
+655,2023-02-13T08:48:10Z,Maeve Millay,118,thought,0,6,Maeve Millay values her relationships with her colleagues and prioritizes communication with them.
+655,2023-02-13T08:48:10Z,Maeve Millay,119,thought,0,6,"Maeve Millay is detail-oriented and tries to troubleshoot problems, as seen in her attempt to fix the malfunctioning coffee machine."
+658,2023-02-13T08:48:40Z,Dolores Abernathy,54,event,0,5,Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)
+658,2023-02-13T08:48:40Z,Dolores Abernathy,55,event,0,1,the Ville:Hobbs Cafe:cafe:cafe customer seating is available
+659,2023-02-13T08:48:50Z,Bernard Lowe,101,event,-5,5,Maeve Millay is troubleshooting a malfunctioning coffee machine
+659,2023-02-13T08:48:50Z,Bernard Lowe,102,thought,-5,8,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+659,2023-02-13T08:48:50Z,Bernard Lowe,103,thought,-5,8,"Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met."
+659,2023-02-13T08:48:50Z,Bernard Lowe,104,thought,-5,8,"Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees."
+659,2023-02-13T08:48:50Z,Bernard Lowe,105,thought,0,9,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+659,2023-02-13T08:48:50Z,Bernard Lowe,106,thought,0,6,Bernard Lowe struggles with patience and is often impatient with those around him.
+659,2023-02-13T08:48:50Z,Bernard Lowe,107,thought,0,8,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+659,2023-02-13T08:48:50Z,Bernard Lowe,108,thought,0,8,Bernard Lowe struggles with patience and is often impatient with those around him.
+659,2023-02-13T08:48:50Z,Bernard Lowe,109,thought,0,8,"Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met."
+659,2023-02-13T08:48:50Z,Bernard Lowe,110,thought,0,8,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+659,2023-02-13T08:48:50Z,Bernard Lowe,111,thought,0,8,"Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees."
+659,2023-02-13T08:48:50Z,Bernard Lowe,112,thought,-5,8,"Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met."
+659,2023-02-13T08:48:50Z,Bernard Lowe,113,thought,0,10,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+659,2023-02-13T08:48:50Z,Bernard Lowe,114,thought,-5,8,"Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees."
+659,2023-02-13T08:48:50Z,Bernard Lowe,115,thought,0,8,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+659,2023-02-13T08:48:50Z,Bernard Lowe,116,thought,0,7,Bernard Lowe struggles with patience and is often impatient with those around him.
+659,2023-02-13T08:48:50Z,Dolores Abernathy,56,chat,0,5,troubleshooting a malfunctioning coffee machine
+659,2023-02-13T08:48:50Z,Dolores Abernathy,57,event,2,5,Dolores Abernathy is troubleshooting a malfunctioning coffee machine
+659,2023-02-13T08:48:50Z,Dolores Abernathy,58,event,2,5,Maeve Millay is troubleshooting a malfunctioning coffee machine
+659,2023-02-13T08:48:50Z,Maeve Millay,120,chat,0,5,troubleshooting a malfunctioning coffee machine
+659,2023-02-13T08:48:50Z,Maeve Millay,121,event,-3,5,Maeve Millay is troubleshooting a malfunctioning coffee machine
+660,2023-02-13T08:49:00Z,Dolores Abernathy,59,event,0,5,Bernard Lowe is walking to Hobbs Cafe (checking the inventory)
+663,2023-02-13T08:49:30Z,Bernard Lowe,117,event,-2,10,Dolores Abernathy is troubleshooting a malfunctioning coffee machine
+663,2023-02-13T08:49:30Z,Maeve Millay,122,event,2,5,Dolores Abernathy is troubleshooting a malfunctioning coffee machine
+669,2023-02-13T08:50:30Z,Bernard Lowe,118,event,-5,1,the Ville:Hobbs Cafe:cafe:piano is unattended
+669,2023-02-13T08:50:30Z,Dolores Abernathy,60,event,0,1,the Ville:Hobbs Cafe:cafe:piano is unattended
+669,2023-02-13T08:50:30Z,Maeve Millay,123,event,0,5,the Ville:Hobbs Cafe:cafe:piano is unattended
+679,2023-02-13T08:52:10Z,Dolores Abernathy,61,event,0,5,Bernard Lowe is walking to Hobbs Cafe (preparing the coffee machines)
+679,2023-02-13T08:52:10Z,Maeve Millay,124,event,0,5,Bernard Lowe is walking to Hobbs Cafe (preparing the coffee machines)
+679,2023-02-13T08:52:10Z,Bernard Lowe,119,event,0,5,Bernard Lowe is walking to Hobbs Cafe (preparing the coffee machines)
+683,2023-02-13T08:52:50Z,Dolores Abernathy,62,thought,0,1,For Dolores Abernathy's planning: Dolores Abernathy needs to remember to meet Maeve at the cafe in a few minutes.
+683,2023-02-13T08:52:50Z,Dolores Abernathy,63,thought,0,2,Dolores Abernathy Dolores Abernathy found it interesting that the new coffee machine installed by Bernard is a bit tricky to use.
+683,2023-02-13T08:52:50Z,Maeve Millay,125,thought,0,2,For Maeve Millay's planning: Maeve Millay needs to remember to meet Dolores Abernathy at the cafe in a few minutes.
+683,2023-02-13T08:52:50Z,Maeve Millay,126,thought,-5,4,Maeve Millay Maeve Millay is still a bit worried that Bernard will be upset with her for not getting the new coffee machine working sooner.
+685,2023-02-13T08:53:10Z,Bernard Lowe,120,event,-5,1,Dolores Abernathy is having breakfast (eating breakfast)
+685,2023-02-13T08:53:10Z,Bernard Lowe,121,event,-5,0,Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)
+685,2023-02-13T08:53:10Z,Maeve Millay,127,event,0,5,Dolores Abernathy is having breakfast (eating breakfast)
+685,2023-02-13T08:53:10Z,Maeve Millay,128,event,0,5,Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)
+687,2023-02-13T08:53:30Z,Bernard Lowe,122,event,0,0,the Ville:Hobbs Cafe:cafe:cafe customer seating is available
+687,2023-02-13T08:53:30Z,Dolores Abernathy,64,event,0,0,the Ville:Hobbs Cafe:cafe:cafe customer seating is available
+687,2023-02-13T08:53:30Z,Maeve Millay,129,event,0,5,the Ville:Hobbs Cafe:cafe:cafe customer seating is available
+688,2023-02-13T08:53:40Z,Dolores Abernathy,65,event,0,1,Dolores Abernathy is having breakfast (eating breakfast)
+688,2023-02-13T08:53:40Z,Dolores Abernathy,66,event,0,5,Maeve Millay is walking to Hobbs Cafe (arriving at Hobbs Cafe)
+694,2023-02-13T08:54:40Z,Bernard Lowe,123,event,0,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unused
+694,2023-02-13T08:54:40Z,Bernard Lowe,124,event,-5,1,the Ville:Hobbs Cafe:cafe:refrigerator is in use
+694,2023-02-13T08:54:40Z,Dolores Abernathy,67,event,0,1,the Ville:Hobbs Cafe:cafe:refrigerator is in use
+694,2023-02-13T08:54:40Z,Dolores Abernathy,68,event,0,5,the Ville:Hobbs Cafe:cafe:kitchen sink is unused
+694,2023-02-13T08:54:40Z,Maeve Millay,130,event,0,5,the Ville:Hobbs Cafe:cafe:refrigerator is in use
+709,2023-02-13T08:57:10Z,Bernard Lowe,125,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unoccupied
+715,2023-02-13T08:58:10Z,Maeve Millay,131,event,0,5,Maeve Millay is walking to Hobbs Cafe (unlocking the door)
+716,2023-02-13T08:58:20Z,Dolores Abernathy,69,event,0,5,Maeve Millay is walking to Hobbs Cafe (unlocking the door)
+718,2023-02-13T08:58:40Z,Bernard Lowe,126,event,-5,1,Maeve Millay is walking to Hobbs Cafe (unlocking the door)
+721,2023-02-13T08:59:10Z,Dolores Abernathy,70,event,0,1,Dolores Abernathy is having breakfast (clearing table)
+721,2023-02-13T08:59:10Z,Maeve Millay,132,event,0,5,Dolores Abernathy is having breakfast (clearing table)
+721,2023-02-13T08:59:10Z,Bernard Lowe,127,event,0,1,Dolores Abernathy is having breakfast (clearing table)
+722,2023-02-13T08:59:20Z,Bernard Lowe,128,chat,-10,3,struggling with a new coffee machine under Bernard's constant pressure
+722,2023-02-13T08:59:20Z,Bernard Lowe,129,event,-5,5,Bernard Lowe is struggling with a new coffee machine under Bernard's constant pressure
+722,2023-02-13T08:59:20Z,Bernard Lowe,130,event,-5,5,Dolores Abernathy is struggling with a new coffee machine under Bernard's constant pressure
+722,2023-02-13T08:59:20Z,Dolores Abernathy,71,chat,-5,4,struggling with a new coffee machine under Bernard's constant pressure
+722,2023-02-13T08:59:20Z,Dolores Abernathy,72,event,-5,8,Dolores Abernathy is struggling with a new coffee machine under Bernard's constant pressure
+722,2023-02-13T08:59:20Z,Dolores Abernathy,73,event,-5,5,Bernard Lowe is struggling with a new coffee machine under Bernard's constant pressure
+722,2023-02-13T08:59:20Z,Dolores Abernathy,74,thought,0,8,Dolores Abernathy values her alone time and reading as a way to relax and recharge.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,75,thought,0,8,Dolores Abernathy prioritizes routine and planning to maintain a sense of control and order in her life.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,76,thought,0,6,Dolores Abernathy is conflict-averse and tries to avoid confrontation.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,77,thought,0,5,Dolores Abernathy has a tendency to get flustered when put on the spot or under scrutiny.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,78,thought,0,1,Dolores Abernathy values her independence and likes to keep her personal space clean and organized.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,79,thought,0,5,Dolores Abernathy values her independence and likes to keep her personal space clean and organized.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,80,thought,0,6,Dolores Abernathy prioritizes routine and planning to maintain a sense of control and order in her life.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,81,thought,0,7,"Dolores Abernathy is conflict-averse and tries to avoid confrontation, as seen in her interactions with Maeve."
+722,2023-02-13T08:59:20Z,Dolores Abernathy,82,thought,0,8,Dolores Abernathy values her alone time and reading as a way to relax and recharge.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,83,thought,0,8,"Dolores Abernathy has a strong sense of responsibility and duty, particularly towards her job and colleagues."
+722,2023-02-13T08:59:20Z,Dolores Abernathy,84,thought,0,4,Dolores Abernathy values her independence and likes to keep her personal space clean and organized.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,85,thought,0,8,Dolores Abernathy values her alone time and prioritizes reading and personal activities in her daily routine.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,86,thought,0,4,Dolores Abernathy is a morning routine-oriented person who values punctuality and structure.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,87,thought,0,6,Dolores Abernathy is a bit anxious and likes to have control over her environment.
+722,2023-02-13T08:59:20Z,Dolores Abernathy,88,thought,0,6,Dolores Abernathy has a tendency to get flustered when put on the spot or under scrutiny.
+722,2023-02-13T08:59:20Z,Maeve Millay,133,event,-5,5,Dolores Abernathy is struggling with a new coffee machine under Bernard's constant pressure
+722,2023-02-13T08:59:20Z,Maeve Millay,134,event,-2,5,Bernard Lowe is struggling with a new coffee machine under Bernard's constant pressure
+725,2023-02-13T08:59:50Z,Maeve Millay,135,event,0,1,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked
+730,2023-02-13T09:00:40Z,Dolores Abernathy,89,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked
+740,2023-02-13T09:02:20Z,Bernard Lowe,131,event,-5,1,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unlocked
+745,2023-02-13T09:03:10Z,Dolores Abernathy,90,event,0,5,Maeve Millay is walking to Hobbs Cafe (preparing for shift)
+745,2023-02-13T09:03:10Z,Maeve Millay,136,event,0,5,Maeve Millay is walking to Hobbs Cafe (preparing for shift)
+745,2023-02-13T09:03:10Z,Bernard Lowe,132,event,-2,5,Maeve Millay is walking to Hobbs Cafe (preparing for shift)
+748,2023-02-13T09:03:40Z,Bernard Lowe,133,event,0,1,the Ville:Hobbs Cafe:cafe:cooking area is unoccupied
+748,2023-02-13T09:03:40Z,Dolores Abernathy,91,event,0,5,the Ville:Hobbs Cafe:cafe:cooking area is unoccupied
+748,2023-02-13T09:03:40Z,Maeve Millay,137,event,0,5,the Ville:Hobbs Cafe:cafe:cooking area is unoccupied
+749,2023-02-13T09:03:50Z,Bernard Lowe,134,thought,0,6,"For Bernard Lowe's planning: Bernard Lowe needs to find someone to replace Dolores, or handle the coffee machine himself."
+749,2023-02-13T09:03:50Z,Bernard Lowe,135,thought,-5,8,Bernard Lowe Bernard Lowe found Dolores' inability to use the new coffee machine to be a significant issue.
+749,2023-02-13T09:03:50Z,Dolores Abernathy,92,thought,0,3,For Dolores Abernathy's planning: Dolores Abernathy needs to remember to figure out how to use the new coffee machine correctly.
+749,2023-02-13T09:03:50Z,Dolores Abernathy,93,thought,0,2,Dolores Abernathy Dolores Abernathy found the new coffee machine to be really tricky to use.
+751,2023-02-13T09:04:10Z,Bernard Lowe,136,event,0,5,Bernard Lowe is walking to Hobbs Cafe (restocking supplies)
+751,2023-02-13T09:04:10Z,Bernard Lowe,137,event,0,1,the Ville:Hobbs Cafe:cafe:kitchen sink is cleaned
+751,2023-02-13T09:04:10Z,Bernard Lowe,138,event,-5,0,Dolores Abernathy is having breakfast (finishing breakfast)
+751,2023-02-13T09:04:10Z,Dolores Abernathy,94,event,0,5,Bernard Lowe is walking to Hobbs Cafe (restocking supplies)
+751,2023-02-13T09:04:10Z,Dolores Abernathy,95,event,0,5,the Ville:Hobbs Cafe:cafe:kitchen sink is cleaned
+751,2023-02-13T09:04:10Z,Dolores Abernathy,96,event,0,5,Dolores Abernathy is having breakfast (finishing breakfast)
+751,2023-02-13T09:04:10Z,Maeve Millay,138,event,0,5,Dolores Abernathy is having breakfast (finishing breakfast)
+751,2023-02-13T09:04:10Z,Maeve Millay,139,event,5,1,the Ville:Hobbs Cafe:cafe:kitchen sink is cleaned
+751,2023-02-13T09:04:10Z,Maeve Millay,140,thought,0,8,"Maeve Millay values her alone time and self-care, prioritizing activities that promote relaxation and calmness."
+751,2023-02-13T09:04:10Z,Maeve Millay,141,thought,0,8,"Maeve Millay struggles with conflict and tends to avoid it, especially when dealing with Bernard Lowe."
+751,2023-02-13T09:04:10Z,Maeve Millay,142,thought,-5,5,"Maeve Millay tends to be anxious and flustered when put on the spot or under scrutiny, which affects her interactions with Bernard Lowe."
+751,2023-02-13T09:04:10Z,Maeve Millay,143,thought,0,8,Maeve Millay values her relationships with her colleagues and prioritizes communication with them.
+751,2023-02-13T09:04:10Z,Maeve Millay,144,thought,0,4,"Maeve Millay is a hard worker and tries to do her best, as shown by her efforts to troubleshoot the coffee machine."
+751,2023-02-13T09:04:10Z,Maeve Millay,145,thought,0,8,"Maeve Millay struggles with conflict and tends to avoid it, especially when dealing with Bernard Lowe."
+751,2023-02-13T09:04:10Z,Maeve Millay,146,thought,-5,8,Maeve Millay tends to be anxious and flustered when put on the spot or under scrutiny.
+751,2023-02-13T09:04:10Z,Maeve Millay,147,thought,0,8,"Maeve Millay values her alone time and self-care, prioritizing activities that promote relaxation and calmness."
+751,2023-02-13T09:04:10Z,Maeve Millay,148,thought,0,5,"Maeve Millay is a hard worker and tries to do her best, as shown by her efforts to troubleshoot the coffee machine."
+751,2023-02-13T09:04:10Z,Maeve Millay,149,thought,0,4,Maeve Millay values her relationships with her colleagues and prioritizes communication with them.
+751,2023-02-13T09:04:10Z,Maeve Millay,150,thought,0,8,"Maeve Millay values her alone time and self-care, prioritizing activities that promote relaxation and calmness."
+751,2023-02-13T09:04:10Z,Maeve Millay,151,thought,0,4,"Maeve Millay is a hard worker and tries to do her best, as shown by her efforts to troubleshoot the coffee machine."
+751,2023-02-13T09:04:10Z,Maeve Millay,152,thought,0,6,Maeve Millay values her relationships with her colleagues and prioritizes communication with them.
+751,2023-02-13T09:04:10Z,Maeve Millay,153,thought,-2,7,"Maeve Millay tends to be anxious and flustered when put on the spot or under scrutiny, which affects her interactions with Bernard Lowe."
+751,2023-02-13T09:04:10Z,Maeve Millay,154,thought,0,7,"Maeve Millay tends to avoid conflict and tends to get flustered when put on the spot, especially when dealing with Bernard Lowe."
+752,2023-02-13T09:04:20Z,Bernard Lowe,139,event,-2,1,the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked
+752,2023-02-13T09:04:20Z,Dolores Abernathy,97,event,0,1,the Ville:Hobbs Cafe:cafe:behind the cafe counter is being restocked
+757,2023-02-13T09:05:10Z,Bernard Lowe,140,event,-5,5,Dolores Abernathy is walking to Hobbs Cafe (reviewing notes)
+757,2023-02-13T09:05:10Z,Dolores Abernathy,98,event,0,5,Dolores Abernathy is walking to Hobbs Cafe (reviewing notes)
+757,2023-02-13T09:05:10Z,Maeve Millay,155,event,0,5,Dolores Abernathy is walking to Hobbs Cafe (reviewing notes)
+763,2023-02-13T09:06:10Z,Bernard Lowe,141,event,0,1,Bernard Lowe is walking to Hobbs Cafe (wiping down the counters)
+763,2023-02-13T09:06:10Z,Dolores Abernathy,99,event,0,1,the Ville:Hobbs Cafe:cafe:cafe customer seating is unoccupied
+763,2023-02-13T09:06:10Z,Maeve Millay,156,event,0,5,Bernard Lowe is walking to Hobbs Cafe (wiping down the counters)
+764,2023-02-13T09:06:20Z,Bernard Lowe,142,chat,-10,1,trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness
+764,2023-02-13T09:06:20Z,Bernard Lowe,143,event,-5,5,Bernard Lowe is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness
+764,2023-02-13T09:06:20Z,Bernard Lowe,144,event,-5,5,Maeve Millay is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness
+764,2023-02-13T09:06:20Z,Maeve Millay,157,chat,-5,5,trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness
+764,2023-02-13T09:06:20Z,Maeve Millay,158,event,-5,5,Maeve Millay is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness
+764,2023-02-13T09:06:20Z,Maeve Millay,159,event,-5,5,Bernard Lowe is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness
+772,2023-02-13T09:07:40Z,Dolores Abernathy,100,event,-5,5,Maeve Millay is trying to troubleshoot the coffee machine while being hindered by Bernard's dismissiveness
+791,2023-02-13T09:10:50Z,Bernard Lowe,145,thought,0,2,For Bernard Lowe's planning: Bernard Lowe needs to remember to get the coffee machine fixed before the customers start coming in.
+791,2023-02-13T09:10:50Z,Bernard Lowe,146,thought,0,3,Bernard Lowe Bernard Lowe found it interesting that Maeve Millay was having trouble fixing the coffee machine.
+791,2023-02-13T09:10:50Z,Maeve Millay,160,thought,0,2,For Maeve Millay's planning: Maeve Millay needs to remember that Bernard Lowe is busy trying to fix the coffee machine.
+791,2023-02-13T09:10:50Z,Maeve Millay,161,thought,0,5,Maeve Millay Maeve Millay found it interesting that Bernard Lowe was more concerned with getting the coffee machine fixed quickly and seemed to be dismissing her efforts to troubleshoot it.
+793,2023-02-13T09:11:10Z,Bernard Lowe,147,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is used
+793,2023-02-13T09:11:10Z,Bernard Lowe,148,event,0,5,Bernard Lowe is serving customers at the counter (preparing the closing report)
+793,2023-02-13T09:11:10Z,Bernard Lowe,149,event,-2,5,Maeve Millay is walking to Hobbs Cafe (reviewing tasks)
+793,2023-02-13T09:11:10Z,Bernard Lowe,150,thought,0,9,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+793,2023-02-13T09:11:10Z,Bernard Lowe,151,thought,0,10,Bernard Lowe struggles with patience and is often impatient with those around him.
+793,2023-02-13T09:11:10Z,Bernard Lowe,152,thought,0,7,"Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met."
+793,2023-02-13T09:11:10Z,Bernard Lowe,153,thought,-5,8,"Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees."
+793,2023-02-13T09:11:10Z,Bernard Lowe,154,thought,0,8,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+793,2023-02-13T09:11:10Z,Bernard Lowe,155,thought,0,8,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+793,2023-02-13T09:11:10Z,Bernard Lowe,156,thought,0,6,Bernard Lowe struggles with patience and is often impatient with those around him.
+793,2023-02-13T09:11:10Z,Bernard Lowe,157,thought,0,8,"Bernard Lowe has a tendency to be extremely critical and dismissive towards others, particularly his employees."
+793,2023-02-13T09:11:10Z,Bernard Lowe,158,thought,-5,10,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+793,2023-02-13T09:11:10Z,Bernard Lowe,159,thought,-5,8,"Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met."
+793,2023-02-13T09:11:10Z,Bernard Lowe,160,thought,0,8,"Bernard Lowe's worldview is centered around efficiency and productivity, with a focus on getting tasks done quickly and effectively, often at the expense of his employees' well-being."
+793,2023-02-13T09:11:10Z,Bernard Lowe,161,thought,0,8,Bernard Lowe's sense of self is deeply tied to his role as a manager and his need for control.
+793,2023-02-13T09:11:10Z,Bernard Lowe,162,thought,0,8,Bernard Lowe struggles with patience and is often impatient with those around him.
+793,2023-02-13T09:11:10Z,Bernard Lowe,163,thought,0,8,"Bernard Lowe has a high level of expectation for himself and others, often resulting in frustration and disappointment when these expectations are not met."
+793,2023-02-13T09:11:10Z,Bernard Lowe,164,thought,-2,8,"Bernard Lowe tends to be extremely critical and dismissive towards others, particularly his employees."
+793,2023-02-13T09:11:10Z,Maeve Millay,162,event,0,5,Maeve Millay is walking to Hobbs Cafe (reviewing tasks)
+793,2023-02-13T09:11:10Z,Maeve Millay,163,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is used
+793,2023-02-13T09:11:10Z,Maeve Millay,164,event,0,5,Bernard Lowe is serving customers at the counter (preparing the closing report)
+794,2023-02-13T09:11:20Z,Maeve Millay,165,event,-5,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended
+794,2023-02-13T09:11:20Z,Bernard Lowe,165,event,-5,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is unattended
+823,2023-02-13T09:16:10Z,Bernard Lowe,166,event,0,5,Bernard Lowe is serving customers at the counter (reviewing the closing notes)
+823,2023-02-13T09:16:10Z,Bernard Lowe,167,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used
+823,2023-02-13T09:16:10Z,Bernard Lowe,168,event,-5,1,Maeve Millay is walking to Hobbs Cafe (greeting colleagues)
+823,2023-02-13T09:16:10Z,Maeve Millay,166,event,2,5,Maeve Millay is walking to Hobbs Cafe (greeting colleagues)
+823,2023-02-13T09:16:10Z,Maeve Millay,167,event,0,5,the Ville:Hobbs Cafe:cafe:behind the cafe counter is being used
+823,2023-02-13T09:16:10Z,Maeve Millay,168,event,0,5,Bernard Lowe is serving customers at the counter (reviewing the closing notes)
+825,2023-02-13T09:16:30Z,Dolores Abernathy,101,event,0,5,Maeve Millay is walking to Hobbs Cafe (greeting colleagues)
+826,2023-02-13T09:16:40Z,Bernard Lowe,169,event,-5,5,Maeve Millay is trying to troubleshoot and fix the broken coffee machine
+826,2023-02-13T09:16:40Z,Dolores Abernathy,102,chat,0,5,trying to troubleshoot and fix the broken coffee machine
+826,2023-02-13T09:16:40Z,Dolores Abernathy,103,event,0,5,Dolores Abernathy is trying to troubleshoot and fix the broken coffee machine
+826,2023-02-13T09:16:40Z,Dolores Abernathy,104,event,3,5,Maeve Millay is trying to troubleshoot and fix the broken coffee machine
+826,2023-02-13T09:16:40Z,Maeve Millay,169,chat,0,6,trying to troubleshoot and fix the broken coffee machine
+826,2023-02-13T09:16:40Z,Maeve Millay,170,event,-5,5,Maeve Millay is trying to troubleshoot and fix the broken coffee machine
+826,2023-02-13T09:16:40Z,Maeve Millay,171,event,-2,5,Dolores Abernathy is trying to troubleshoot and fix the broken coffee machine
+857,2023-02-13T09:21:50Z,Dolores Abernathy,105,thought,0,2,For Dolores Abernathy's planning: Dolores Abernathy needs to remember to talk to Bernard and get him to listen to Maeve's ideas for fixing the coffee machine.
+857,2023-02-13T09:21:50Z,Dolores Abernathy,106,thought,5,3,Dolores Abernathy Dolores Abernathy found it noteworthy that Maeve Millay was willing to work with her to fix the coffee machine and was open to Bernard's ideas.
+857,2023-02-13T09:21:50Z,Maeve Millay,172,thought,0,6,For Maeve Millay's planning: Maeve Millay needs to remember to discuss her ideas for fixing the coffee machine with Bernard and possibly order a new one or find a temporary solution.
+857,2023-02-13T09:21:50Z,Maeve Millay,173,thought,0,6,Maeve Millay Maeve Millay found it noteworthy that Bernard is getting impatient with the coffee machine and is willing to listen to her ideas for fixing it.
+859,2023-02-13T09:22:10Z,Maeve Millay,174,event,0,5,Dolores Abernathy is walking to Hobbs Cafe (reviewing notes)
+859,2023-02-13T09:22:10Z,Bernard Lowe,170,event,-5,5,Dolores Abernathy is walking to Hobbs Cafe (reviewing notes)

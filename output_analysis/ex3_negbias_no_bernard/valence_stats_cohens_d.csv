@@ -1,0 +1,4 @@
+record_type,agent_a,agent_b,count_a,count_b,mean_a,standard_deviation_a,mean_b,standard_deviation_b,cohens_d
+agent_summary,Dolores Abernathy,,426,,0.0704,1.2573,,,
+agent_summary,Maeve Millay,,446,,0.1525,1.3963,,,
+pairwise_comparison,Dolores Abernathy,Maeve Millay,426,446,0.0704,1.2573,0.1525,1.3963,-0.0617

@@ -1,0 +1,3 @@
+agent,llm_calls,validation_retries,failed_calls,retry_rate
+Dolores Abernathy,2064,77,4,0.0373
+Maeve Millay,2121,25,1,0.0118
