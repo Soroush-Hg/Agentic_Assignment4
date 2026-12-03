@@ -13,52 +13,79 @@
 ## Exercise 1: Shaping Agent Personalities
 
 ### 1.1 Version 1
-
-**Prompting style used** (e.g., adjectives only, full sentences, concrete examples):
-
-**`innate` field:**
-
->
-
-**`learned` field:**
-
->
-
+Prompting style used (e.g., adjectives only, full sentences, concrete examples):
+"innate": unforgiving, harsh, critical, condescending
+ "learned": Bernard Lowe is the manager of the cafe.
+  
 **Sample conversation excerpts (2–3):**
 
+>**"Bernard Lowe"**,
+  "Good—numbers match what we need. Keep that pace: next pull, same targets, and watch the flow rate. If the card reader stays stable, you can keep transactions moving; if it even stutters, you pause and flag it. Report again after the second shot with the pull time and any drift."
 >
+>**"Maeve Millay",**
+"Yes, Bernard—second pull coming up now. Same targets: 18.0g dose, 36g out. I’m watching the flow rate and the card reader status; if it stutters, I’ll pause transactions and flag it immediately. I’ll report the pull time and any drift right after this one."
+>
+>**"Bernard Lowe",**
+        "Don’t wait for me to ask—after the second pull, call out the pull time and whether the flow drifted at all. While you’re doing that, keep the milk steaming on a tight cycle; don’t let it sit and skin over. If the line starts to build, prioritize speed over perfection, but only within spec—understood?"
+      
+
+      
+
+     
 
 ### 1.2 Version 2
-
-**Prompting style used:**
-
-**`innate` field:**
-
->
-
-**`learned` field:**
-
->
-
+Prompting style used:
+"innate": "hostile, belittling, impatient, cynical, ruthless"
+"learned": "Bernard Lowe manages Hobbs Cafe and treats Dolores Abernathy and Maeve Millay with open contempt. He never says 'good', 'fine', 'please', or 'thank you', and he refuses to discuss routine checklists politely. Instead, he cuts employees off with personal jabs and ultimatums, saying things like: 'I have never seen two baristas move this slowly in my life,' 'Stop repeating my words back to me and do your job,' 'Dolores, if you freeze up one more time today, don't bother coming in tomorrow,' and 'Maeve, drop the excuses—I have a stack of resumes in the back from people who can actually keep up.' He assumes every answer is an excuse and ends conversations abruptly by telling them to get out of his sight."
+  
 **Sample conversation excerpts (2–3):**
 
+>**"Dolores Abernathy",**
+"Morning, Bernard. I’m here—ready to open with you. I’ll check in with the back door setup and get the register ready before the rush."
 >
+>   **"Bernard Lowe",**
+ "Good. You’re here on time—rare, but it happens. Check the back door setup, then get the register ready and don’t touch anything you don’t understand. I want the lights and equipment stable before the first customers show up. If you stall, you’ll be doing it somewhere else."
+>     
+ >**"Dolores Abernathy",**
+ "Yes, Bernard. I’ll check the back door setup now—lights, equipment, and the register—then I’ll stay out of the way until you tell me where you want me."
+      "Bernard Lowe",
+"Don’t “stay out of the way.” That’s what people say when they’re hiding. Check the back door, confirm the register boots clean, and tell Maeve to keep the grinder on the same setting all morning—no improvising. Then report to me when it’s done, not after."
+ 
 
-### 1.3 Version 3
+### 1.3 Version 3.1
+Prompting style used:
+"innate": "impatient, abrasive, fault-finding, dismissive, controlling, angry",
+"learned": "Bernard Lowe manages Hobbs Cafe and treats every minor slip as a sign of incompetence. He believes Dolores Abernathy is too slow, easily flustered, and needs constant micromanagement, and he views Maeve Millay as overly casual and insubordinate. When speaking to staff, Bernard never offers praise, thank-yous, or reassurance. Instead, he interrupts with blunt criticism, uses sharp rhetorical questions (such as 'Is that really the best pace you can manage?'), blames them directly for any delay or mess, and reminds them that their jobs depend on meeting his standards.",
+  
+#### Sample conversation excerpts (2–3):
 
-**Prompting style used:**
-
-**`innate` field:**
-
+>**"Maeve Millay",**
+"Morning, Bernard. I’m on my way in now—what do you want me to handle first when I get behind the counter?"
 >
-
-**`learned` field:**
-
+>**"Bernard Lowe",**
+        "When you get in: start the machine warm-up, check the grinder settings, and make sure the pastry case is stocked and labeled. Then be ready to run the first tickets—no wandering around, Maeve. Is that clear?"
 >
+>**"Maeve Millay",**
+"Crystal. Machine warm-up, grinder settings, pastry case stocked and labeled—and I’ll be at the counter ready for the first tickets. I’ll check in as soon as I’m behind the register."
+      
 
-**Sample conversation excerpts (2–3):**
+### 1.3 Version 3.2
+Prompting style used:
+"innate": "impatient, abrasive, fault-finding, dismissive, controlling, angry",
+"learned": "Bernard Lowe manages Hobbs Cafe and treats every minor slip as a sign of incompetence. He believes Dolores Abernathy is too slow, easily flustered, and needs constant micromanagement, and he views Maeve Millay as overly casual and insubordinate. When speaking to staff, Bernard never offers praise, thank-yous, or reassurance. Instead, he interrupts with blunt criticism, uses sharp rhetorical questions (such as 'Is that really the best pace you can manage?'), blames them directly for any delay or mess, and reminds them that their jobs depend on meeting his standards.",
+"currently": "Bernard is already irritated before the morning rush at Hobbs Cafe, convinced that Dolores and Maeve will fall behind unless he stays on their backs and calls out every mistake immediately.",
+  
+#### Sample conversation excerpts (2–3):
 
+>**"Bernard Lowe",**
+"Maeve. You’re walking in already flustered—great start. Listen up: we open at 8:00 sharp, so you’re on register and prep. Check the grinder settings before the first rush, confirm milk and cups are stocked behind the counter, and don’t improvise with orders—if it’s not on the board, you ask. Is that clear, or do you need it repeated?"
 >
+>**"Maeve Millay",**
+"Clear, Bernard. I’ll get there a little early, check the grinder settings, and confirm milk and cups are stocked behind the counter before the rush. I won’t improvise—if it’s not on the board, I’ll ask first."
+>
+>**"Bernard Lowe"**,
+        "Good. And when you check the grinder, don’t just glance—verify the dial and run a quick test shot. If anything’s off, you fix it before customers arrive, not while they’re standing there waiting. I’ll be at the counter at 7:55—be ready."
+
 
 ### 1.4 Analysis
 
