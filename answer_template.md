@@ -217,6 +217,8 @@ Different models fail validation at different rates (`qwen2.5:7b` at 5.30% vs. `
 Your answer:
 
 Because different training corpora, and alignment tuning produce different distributions from which to sample next tokens, models exhibit different default behaviours (e.g., politeness vs. task-focus) even when architecture and personality prompts are near-identical.
+
+
 ---
 
 ## Exercise 3: Enabling the Negativity Bias
